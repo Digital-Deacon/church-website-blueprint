@@ -35,6 +35,8 @@ Example:
 
 You can paste that without adding a church name or website URL. The agent will ask for the church name, project type, current site, goals, people, source materials, constraints, workspace location, and interview setup as part of initialization.
 
+Using T3 Code? Follow the [T3 project kickoff](playbook/README.md#t3-project-kickoff) for the private Git workspace, client email intake, and handoff between threads.
+
 ### I want to create a private church workspace
 
 ```bash

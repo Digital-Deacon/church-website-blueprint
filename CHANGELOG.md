@@ -6,6 +6,10 @@ The project follows semantic versioning.
 
 ## [Unreleased]
 
+### Added
+
+- Documented the T3 kickoff for private church repositories, client email intake, and handoff between threads.
+
 ### Changed
 
 - Polished and distilled the interview runbook UI so the default starting point and later-stage options are always visible, the seven-step path is consistent, and the active section is identified while scrolling.

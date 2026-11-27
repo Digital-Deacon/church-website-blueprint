@@ -199,6 +199,18 @@ Classify every current page as `KEEP`, `IMPROVE`, `MERGE`, `REMOVE`, or `DECIDE`
 
 **Gate 0:** project type, scope, approvers, primary contact, and target launch window are recorded.
 
+### T3 project kickoff
+
+Use one private T3 project per church. Start the kickoff in the Blueprint project, then continue in the church's own checkout.
+
+1. **Create the workspace.** Confirm the church name and folder during the kickoff. Run the [project initializer](../scripts/create-church-project.mjs) in the Blueprint checkout with a separate, empty destination outside that checkout. Initialize Git on `main`, commit the generated starter files, and add the existing folder as a T3 project. If the team uses GitHub, connect a private repository once push access is available. Local Git is enough to start.
+2. **Gather client materials.** If the client sent materials by email, use the connected Gmail account with the project owner's authorization. Narrow the search by church name, sender or domain, and a date range or subject when useful. Index relevant messages, attachments, and shared links in `01-sources/` with the sender, date, and original link or file location. Keep credentials and sensitive originals out of Git. If Gmail is unavailable, use the materials the project owner shares directly.
+3. **Write the handoff.** In the church's T3 project, use the current checkout for kickoff and discovery. Follow its `AGENTS.md` and the Blueprint version in `workflow-lock.yml`. Record the current phase, blockers, and next action with an owner in `00-admin/project-state.md`. Capture brand direction and open design decisions in `06-design/design.md`. Once the stack is chosen, record dependency versions and install, run, and check commands in the app README or under `07-build/`. Update the decision and approval records as the work progresses. Use a new T3 worktree when a task needs a separate Git branch and checkout.
+
+**Kickoff prompt**
+
+> Use the Church Website Blueprint to start a private website project with me in T3. Lead me through a short kickoff, initialize the church's folder and Git repository, and add the folder as a T3 project. If I have client materials in Gmail, ask who sent them and what to look for, then index the relevant sources in the church workspace. Record where we are, any brand or local setup already underway, and who owns the next action.
+
 ## Phase 1 — Source collection and pre-interview audit
 
 Create an immutable source set before writing. If the church arrives with nothing, create the source set from the first transcript and mark every other source category as unknown rather than blocking progress.
