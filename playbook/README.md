@@ -15,21 +15,22 @@ The central rule is **source fidelity**: AI may organize, clarify, condense, and
 
 The workflow assumes **zero preparation is acceptable**. A knowledgeable representative may arrive with no documents, research, or completed questionnaire. The facilitator begins with a short launch conversation, determines whether the project is new or existing, and lets each interview generate the next best questions. Existing sources improve speed and confidence, but they are not prerequisites.
 
-The research behind this workflow recommends a simple, visitor-friendly site, usually with 7–10 core pages. It also suggests prioritizing first-time visitors, making service times and location obvious, using one primary call to action, and giving someone explicit responsibility for keeping the site current. Those are defaults, not facts about a particular church.
+The [essential website map](07-essential-website-map.md) starts with Home, Plan Your Visit, About, and Contact for a church with an active gathering. Add destinations where people have a distinct task and the church can support it.
 
 This is a website point of view, not an ecclesial one. The workflow does not rank theologies, denominations, worship styles, ministry models, or programs. It uses the church's approved truth to help visitors understand identity, practical experience, fit, and next steps without manipulation or generic promises.
 
-## The content model
+## From conversation to website
 
-```text
-Orient → Gather/Assess → Interview → Extract → Find Gaps → Interview Again
-                                      ↓
-                           Approved DNA Documents
-                                      ↓
-                 Site Strategy → Page Copy → design.md → Build → Launch
-```
+1. **Scope the smallest useful site.** Start with the [essential website map](07-essential-website-map.md). Choose launch questions and a provisional sitemap. Use the [project timebox](07-essential-website-map.md#choose-a-project-timebox) to decide what can be gathered, built, and reviewed. Confirm separately what the church actually does, who keeps its information current, and which steps belong on the [public site or member experience](07-essential-website-map.md#public-website-and-member-experience). A church that connects people through conversation may only need a clear invitation and a reliable contact.
+2. **Gather and verify.** Check what already exists, then interview around the gaps. Use the ledger to retain source references and the coverage matrix to identify which answers still need an owner or decision.
+3. **Distill the church’s answers into DNA.** Write a clear internal account of each subject in language the church recognizes. Keep its characteristic phrases, distinctions, and concrete examples. Remove repetition and conversational detours. The church approves meaning, accuracy, and public-use boundaries.
+4. **Write the web copy.** Confirm the sitemap and give each page a job. Use its brief to order the visitor’s questions. Draft a headline, the shortest helpful answers, and a clear next action from approved DNA. Keep the source map outside the public copy.
+5. **Lay it out in grayscale.** Use real draft copy to decide what appears first on a phone, what belongs together, and where the primary action goes. A reusable wireframe establishes reading order, emphasis, and space for useful images before brand styling.
+6. **Apply the church’s brand and launch.** Inventory logo, colors, type, and photography during discovery. Apply the approved visual system to the layout, revisit it where typography or imagery changes the hierarchy, and check the result on mobile and desktop. Build, test the visitor tasks and handoffs, and assign ongoing ownership.
 
-Discovery is a loop, not a single intake event. It ends only when launch-critical subjects are confirmed, explicitly deferred, or marked not applicable.
+The church leads the interview and approves its facts, voice, and decisions. The [agent workflow](04-adaptive-skill-architecture.md#one-workflow-one-or-more-agents) takes over from the transcript and routes the work through the same steps a human can perform or revise. Build from verified answers while tracking material gaps in Open Questions. A gap holds up the work that depends on it. Launch waits on unresolved gaps that affect accuracy, safety, an essential visitor task, or the agreed launch scope. Copy and layout can be refined together. If a revision changes the meaning or adds a public claim, check it against the approved source and return it for review.
+
+The three content layers are **Source material → Church DNA → Web copy**. Keep the original evidence and the fact ledger for verification. Distill a subject once into concise Church DNA, then reuse the relevant approved document for new pages and revisions. The same material can also support emails, social posts, and other formats. In this blueprint, the output is writing tailored to a web page and the person using it. Return to the source material when resolving discrepancies, checking a consequential claim, or incorporating new evidence.
 
 Each layer has a different job:
 
@@ -40,7 +41,8 @@ Each layer has a different job:
 | DNA documents | Create the canonical internal record | No unsourced claims | Yes |
 | Site strategy | Decide audiences, outcomes, sitemap, and page jobs | Yes, clearly labeled | Yes |
 | Page copy | Distill approved DNA into visitor-facing language | Editorial choices only | Yes |
-| `design.md` | Define visual language and interaction rules | Yes | Yes |
+| Wireframe | Set reading order, relative emphasis, and action placement with real copy | Yes | Reviewed with representative layouts |
+| `design.md` | Define approved brand application, visual language, and interaction rules | Yes | Yes |
 | Build | Implement approved copy and design | Technical choices only | Yes at staging |
 
 ## Non-negotiable editorial rules
@@ -225,7 +227,7 @@ When a website already exists, run the [Existing-Site Visitor-Fit Assessment](./
 
 ## Phase 2 — Conduct the interviews
 
-Use the companion [Interview Guide](./01-interview-guide.md) as a question library, not as a script that must be completed in one sitting. The system should generate a Conversation Brief from the highest-priority unknowns. Two 90-minute conversations plus a 30–45 minute verification call is a useful default, not a requirement.
+Use the companion [Interview Guide](./01-interview-guide.md) as a question library, not as a script that must be completed in one sitting. The system should generate a Conversation Brief from the highest-priority unknowns. Use the [project timeboxes](07-essential-website-map.md#choose-a-project-timebox) to choose between one focused interview, a workshop, or several conversations.
 
 ### Session A — Identity and visitor promise
 
@@ -340,21 +342,13 @@ The site strategy translates internal truth into a purposeful visitor experience
 - integrations, forms, and data destinations;
 - launch scope versus later phases.
 
-### Research-derived default sitemap
+### Map the questions before choosing the sitemap
 
-Use only as a starting point:
+Start with the [essential website map](07-essential-website-map.md) for a provisional sitemap and to define the church’s minimum launch scope. For a redesign, use the current-site assessment to identify the useful jobs the replacement needs to carry forward. Use verified interview answers to confirm scope and populate the page briefs.
 
-1. Home
-2. Plan Your Visit / New Here
-3. About
-4. Beliefs
-5. Ministries / Groups
-6. Sermons / Media
-7. Events
-8. Give
-9. Contact
+Use the [church and faith journeys](06-church-and-faith-journeys.md) to decide which steps the site can support directly and which need a handoff to someone at the church.
 
-Services, Leadership, Next Steps, Church Online, a school/preschool, counseling, or community ministries may be separate pages when their content and user journey justify it.
+Identify what newcomers, returning attendees, members, and other audiences need to learn or do. For each priority question, agree on what a successful outcome looks like and what answers support it. Use the [question hierarchy and page planning reference](05-page-planning.md#start-with-the-persons-question) to choose a page, section, form, or maintained destination. Carry the agreed placement into the sitemap and page briefs.
 
 ### Content matrix
 
@@ -389,7 +383,7 @@ Suggested order: Plan Your Visit, Home, About, Beliefs, Ministries/Next Steps, S
 
 ## Phase 7 — Create `design.md` and layouts
 
-Content strategy determines what a page must accomplish; visual design determines how a person experiences it.
+Start with a grayscale wireframe for a representative page where layout needs exploration. Place the actual headline, practical answers, media role, and next action in mobile reading order, then check desktop. Review what the reader can understand at a glance. Use approved brand assets to bring the layout to life and check that the hierarchy survives.
 
 `design.md` should include:
 

@@ -6,9 +6,26 @@ Implement the workflow as small, composable skills rather than one enormous “b
 
 Impeccable is an **architectural reference only** for the critique concept. The reusable ideas are stable target resolution, separate evidence passes, synthesized findings, consequence-based priorities, persisted assessments, and explicit next-step routing. The church-site critique has its own rubric, visitor lenses, outputs, and source-fidelity rules; it does not inherit Impeccable's frontend heuristics or require Impeccable to run.
 
+## One workflow, one or more agents
+
+The portable `run-church-website-project` skill is the working entry point. The named jobs below describe how to split the work when the environment supports delegation. A single agent can run the same jobs in order. A human can supply or revise the output of any job using the same source, review, and completion criteria. This contract can guide an agent team today. It also provides a starting point for implementing a transcript-triggered runner.
+
+A human usually leads and records the interview. Start processing when an authorized transcript arrives in the private workspace, along with participant roles and the project's launch scope. The coordinating agent runs the next ready job and prepares the next useful review or targeted question. It continues with work that has sufficient inputs while a blocked page or claim waits for evidence.
+
+| Job | Ready when | Handoff and completion |
+|---|---|---|
+| Extract and assess gaps | Transcript or source is indexed and scope is known | Ledger with source locations, coverage updates, and a concise What We Heard + Open Questions. Every launch question has evidence, a follow-up, or a recorded scope decision. |
+| Distill DNA | Usable evidence exists for a topic | Source-mapped internal writing in the church’s voice, ready for the church to approve. Capture unavailable or disputed information in project records. |
+| Plan and write | Relevant DNA and strategy are approved for the task | Page brief and source-mapped public copy, ready for the copy reviewer. Parallel page writers can use the same approved facts. |
+| Wireframe | Page job and representative draft copy are available | Editable mobile and desktop grayscale layouts with real copy, clear reading order, and the next action. Mark any copy or sections still under review. |
+| Apply brand and build | Layout, approved copy, brand direction, and platform access are available | Branded views and an authorized staging implementation, or an implementation-ready handoff when access is pending. Keep listing data in its maintained source where practical. |
+| Verify and prepare launch | Staging and real destinations are available | QA findings and owner handoff. Test public and signed-in paths as scoped. Publish only after the existing launch approval and explicit authorization. |
+
+Each delegated job gets a bounded scope, its source and approved artifact paths, the output it owns, and a completion test. Give workers only the private material they are authorized to use. Run dependencies in order and parallelize independent jobs with separate output ownership. The coordinating agent reconciles changes, updates shared state, and records actual human approvals. If an approved fact changes, identify and revisit the affected copy, layout, and implementation. Use the milestone packet to show the people involved what needs their review.
+
 ## Shared project state
 
-Every skill reads and updates:
+Use these shared project records. Workers read the records relevant to their job, and the coordinating agent integrates changes:
 
 - `project-state.md` — current phase, project path, milestone, risks, and next action;
 - `coverage-matrix.md` — topic-by-topic discovery completeness;
@@ -26,13 +43,14 @@ No skill should rely only on chat memory. A project may span people, agents, and
 | `church-site-init` | “Start a church website project” | Conduct launch conversation and choose project path | Launch Sheet + project state |
 | `church-site-capture` | Existing site detected | Inventory pages, claims, assets, URLs, and integrations | Site inventory + candidate ledger items |
 | `church-site-critique` | Existing site detected or reassessment requested | Test visitor fit, hierarchy, and next-step clarity | Existing-Site Findings Brief |
-| `church-site-interview` | Discovery gaps exist | Generate and facilitate the next best conversation | Conversation Brief + transcript |
+| `church-site-interview` | Discovery gaps exist | Prepare the next best conversation for the human facilitator | Conversation Brief + human-provided transcript |
 | `church-site-extract` | New transcript/source arrives | Convert evidence to atomic classified claims | Updated fact ledger |
 | `church-site-gaps` | After extraction | Update coverage and select the correct next action | What We Heard + gap report |
 | `church-site-dna` | Topic coverage sufficient | Build or update canonical DNA documents | DNA drafts + source maps |
 | `church-site-strategy` | DNA approved | Define audience, outcomes, sitemap, page jobs, and CTA | Strategy review packet |
 | `church-site-copy` | Page brief approved | Create source-faithful public copy | Page-copy review packet |
-| `church-site-design` | Copy and brand evidence ready | Create `design.md` and representative layouts | Visual-direction packet |
+| `church-site-wireframe` | Page job and representative copy ready | Arrange real copy in grayscale mobile and desktop layouts | Editable wireframes |
+| `church-site-design` | Wireframe direction and brand evidence ready | Apply approved brand and record design decisions in `design.md` | Visual-direction packet |
 | `church-site-qa` | Staging site ready | Validate fidelity, visitor journeys, accessibility, and function | Launch-readiness packet |
 | `church-site-maintain` | Site launched | Check freshness, ownership, and broken journeys | Maintenance report + updates |
 
@@ -71,7 +89,7 @@ church-site-init
              next interview/document/decision           ↓
                          └────────────────────────────── dna
                                                          ↓
-                                             strategy → copy → design
+                                             strategy → copy → wireframe → design
                                                          ↓
                                                    build → qa
                                                          ↓
@@ -194,7 +212,7 @@ It does not produce polished public copy.
 ### Chooses one next action per gap
 
 - ask in the next interview;
-- send to a named specialist;
+- ask the current contact or identify who can verify the answer;
 - request an existing document or asset;
 - require a church decision;
 - verify an existing-site claim;
@@ -233,7 +251,7 @@ Store research separately from church-source material and label every recommenda
 The orchestrator should surface one milestone at a time:
 
 1. **Project understood** — path, scope, roles, constraints.
-2. **Discovery sufficient** — launch-critical topics covered or explicitly deferred.
+2. **Discovery sufficient** — evidence supports the next work in scope. Track remaining material gaps, and resolve launch blockers before publication.
 3. **Foundation approved** — DNA is canonical and source-faithful.
 4. **Visitor strategy approved** — audience, journeys, sitemap, pages, CTA.
 5. **Copy approved** — public wording is faithful and understandable.

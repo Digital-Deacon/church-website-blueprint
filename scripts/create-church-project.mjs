@@ -117,7 +117,7 @@ Toolkit version: ${version}
 Project slug: ${slug}
 
 Next steps:
-1. Initialize this directory as a private Git repository.
+1. Keep this workspace private. If you use Git, initialize a separate private repository.
 2. Read AGENTS.md.
 3. Complete 00-admin/project-brief.md through a launch conversation.`);
 } catch (error) {

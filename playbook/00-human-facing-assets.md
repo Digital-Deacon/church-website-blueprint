@@ -183,7 +183,7 @@ The approver receives:
 - flagged statements requiring special approval;
 - unresolved questions that will affect public content.
 
-Approval question: **Does this accurately and completely represent the church's current reality within this subject?**
+Approval question: **Does this accurately represent the church’s current reality in language the church would recognize?**
 
 ### Packet B — Visitor strategy and sitemap
 
@@ -207,14 +207,14 @@ The approver receives:
 - labeled editorial alternatives;
 - remaining legal, privacy, theological, or operational reviews.
 
-Approval question: **Is this faithful to the approved DNA, understandable to an outsider, and safe to publish?**
+Approval question: **Does this sound like the church, answer the visitor’s questions clearly, and stay within the approved facts and public-use boundaries?**
 
 ### Packet D — Visual direction
 
 The approver receives:
 
 - a concise design concept;
-- representative mobile and desktop views;
+- representative mobile and desktop views, with a grayscale wireframe when it helps review the reading order and key action;
 - typography, color, imagery, and interaction examples;
 - real asset requirements and gaps;
 - accessibility implications;
@@ -292,7 +292,7 @@ The workflow adapts along four dimensions:
 
 - One knowledgeable leader can complete the core discovery.
 - Multiple leaders can be interviewed separately when subjects or perspectives differ.
-- Specialists should answer only their areas: theology, children, care, technology, finance, or operations.
+- Ask whoever can verify the open question. The primary contact may cover several topics, and another person can help when needed.
 - Disagreement becomes a visible decision, not silently blended prose.
 
 ### 3. Number of interviews
@@ -307,11 +307,10 @@ New websites, full redesigns, and targeted improvements share the same truth mod
 
 For the smallest possible project, the full human process can be:
 
-1. one 30-minute launch conversation;
-2. one 90-minute discovery interview;
-3. one What We Heard response;
-4. one follow-up conversation for gaps;
-5. four milestone approvals: foundation, structure, copy, design/launch.
+1. a short launch conversation and one 60–120 minute discovery interview;
+2. one What We Heard response with questions that matter to the scope;
+3. focused follow-up where needed while the agent advances ready work;
+4. scoped approvals for the material being released, including explicit launch authorization.
 
 The system may create many supporting files, but the church experiences a guided series of conversations and clear decisions.
 

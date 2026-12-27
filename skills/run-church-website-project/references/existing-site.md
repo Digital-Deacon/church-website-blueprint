@@ -4,7 +4,7 @@
 
 Determine what the current site already communicates and where visitors cannot confidently understand the church, determine fit, or act.
 
-Do not score whether the church matches a reviewer's preferences. Score clarity and journey performance.
+Assess whether the site makes the church’s actual practices and opportunities clear. Record ministry or operations opportunities separately when they are relevant.
 
 ## Pass 1: capture evidence
 
@@ -32,7 +32,7 @@ Test whether a visitor can find and understand:
 - sermons or online participation when offered;
 - contact and next steps.
 
-Assess findability, clarity, completeness, confidence, fit transparency, hierarchy, and next-step continuity on a 0–4 scale. Preserve evidence for every finding.
+For each important task, record whether someone can answer the question or act, how clear and accurate the information is, and the smallest useful fix. Preserve evidence for every finding. For Return, check site support such as a clear next gathering or contact route. The in-person visit and follow-up are context for interpreting website claims.
 
 Use relevant lenses: exploring Christianity, Christian new to the area, young-child household, school-age/youth household, theology-conscious visitor, and accessibility/care needs.
 
@@ -47,8 +47,7 @@ Create an Existing-Site Findings Brief containing:
 - scope and limitations;
 - what is already clear;
 - highest-impact gaps;
-- visitor-lens results;
-- task scorecard with evidence;
+- brief task findings with evidence and relevant visitor lenses;
 - reusable assets and candidate facts;
 - conflicts and stale signals;
 - recommended interview questions.

@@ -91,8 +91,8 @@ entire internal file tree.
   <div><strong>Project memory</strong><span>Current phase, coverage, open questions, decisions, approvals, risks, and next action</span></div>
   <div><strong>Source fidelity</strong><span>Transcripts, supplied documents, individual claims, source locations, conflicts, privacy, and confidence</span></div>
   <div><strong>Discovery</strong><span>Existing-site assessment, adaptive interview briefs, post-interview summaries, and follow-up routing</span></div>
-  <div><strong>Website foundation</strong><span>Atomic DNA documents for identity, beliefs, experience, ministries, operations, brand, technology, and ownership</span></div>
-  <div><strong>Production</strong><span>Visitor strategy, sitemap, page briefs, copy, `design.md`, implementation guidance, and review packets</span></div>
+  <div><strong>Church DNA</strong><span>Reusable internal documents for identity, beliefs, experience, ministries, operations, brand, technology, and ownership</span></div>
+  <div><strong>Production</strong><span>Visitor strategy, sitemap, page briefs, copy, grayscale layouts, brand application, and review packets</span></div>
   <div><strong>Launch</strong><span>Visitor journeys, accessibility, search fundamentals, factual checks, privacy, redirects, integrations, and maintenance ownership</span></div>
 </div>
 
@@ -118,7 +118,7 @@ node scripts/create-church-project.mjs \
   --out ../grace-church-website
 ```
 
-The generated workspace contains project state, source storage, the fact ledger, DNA library, strategy, copy, design, build, and launch areas. Initialize that new workspace as a separate **private** repository.
+The generated workspace contains project state, source storage, the fact ledger, DNA library, strategy, copy, design, build, and launch areas. Keep it private, and use a private repository if you track it with Git.
 
 If the agent cannot run the initializer, it may reproduce the same structure from `templates/church-project/` in a private workspace. The file names and state contracts should remain unchanged.
 
@@ -130,7 +130,7 @@ If the agent cannot run the initializer, it may reproduce the same structure fro
   <a href="https://github.com/Digital-Deacon/church-website-blueprint/tree/main/templates/church-project"><span>Files</span><strong>Private Project Template</strong><em>The stable workspace structure the agent reads and updates throughout the project.</em><b>Open ↗</b></a>
 </div>
 
-## Optional: build and deploy through B1.church
+## Our primary build platform: B1.church
 
 If the church chooses B1.church, an MCP-aware agent can connect to B1’s authenticated MCP server, discover the current REST routes, load the page-builder guide, and work with website pages through the API.
 
@@ -138,7 +138,7 @@ Use a church-scoped API key with only the permissions the agent needs. The agent
 
 <div class="b1-note">
   <strong>Why it fits this workflow</strong>
-  <p>B1 combines the hosted public website with the church’s member portal, giving, sermons, livestreaming, events, groups, forms, people, attendance, and check-in. The framework remains platform-independent; B1 is simply an optional path with unusually direct agent access.</p>
+  <p>B1 combines the hosted public website with the church’s member portal, giving, sermons, livestreaming, events, groups, forms, people, attendance, and check-in. Use the public site for information anyone needs and route recurring member tasks to the app where it helps. The framework also works with other platforms.</p>
   <p><a href="https://www.b1.church/">Explore B1.church ↗</a> <a href="https://support.churchapps.org/docs/developer/api/mcp/">Open the official MCP guide ↗</a></p>
 </div>
 

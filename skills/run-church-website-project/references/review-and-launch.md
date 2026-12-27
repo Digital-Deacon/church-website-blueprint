@@ -24,6 +24,8 @@ Validate separately:
 6. redirects, metadata, indexing, analytics, backup, and rollback;
 7. ownership and maintenance.
 
+For advertised next steps that depend on a person, verify delivery to the responsible owner and the follow-up described on the site.
+
 Prioritize findings:
 
 - `P0`: dangerous, materially misleading, privacy/security issue, or essential action blocked;
@@ -33,11 +35,15 @@ Prioritize findings:
 
 ## Launch
 
+Agree which existing tasks the replacement needs to carry forward. Test those routes on staging and flag links that are broken or may be outdated. When current use is unclear and affects scope, ask a focused question and keep other work moving. If a required route is broken at launch, restore it or confirm an approved alternative before publishing. Optional photos and other polish can follow launch when the page already does its job.
+
 Require recorded launch approval. Verify production forms, integrations, maps, giving, events, sermons, analytics, and redirects after publishing.
 
 ## Ownership
 
 Complete the Launch and Ownership Sheet with primary and backup administrators, content sources, owners, review cadence, form recipients, external systems, escalation paths, and transition plan.
+
+Hand over the private shared archive to the named church administrator. Verify that they can open the source index and its linked originals, manage access, and export the archive independently of the builder’s account. Record the handoff in the Launch and Ownership Sheet.
 
 ## Maintenance
 

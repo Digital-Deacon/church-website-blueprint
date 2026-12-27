@@ -44,7 +44,7 @@ Capture:
 - reusable text and media assets;
 - status: `KEEP`, `IMPROVE`, `MERGE`, `REMOVE`, or `DECIDE`.
 
-Do not make final keep/remove decisions during automated inventory. Record a preliminary recommendation and the evidence behind it.
+Check whether public links reach their expected destination when feasible. Record technical behavior and current use as separate observations. For example, a registration page can load after an event has ended, and a broken link can point to a process the church still uses. Ask whether to carry a route forward only when the answer affects the new site. Record a preliminary recommendation and evidence for the church’s decision.
 
 ## Step 2 — Test the universal visitor questions
 
@@ -52,40 +52,61 @@ The site should let a visitor answer these without extensive research:
 
 1. Who is this church?
 2. Where is it?
-3. When does it meet?
+3. When does it meet, and if there are several gatherings, can I tell which one to attend?
 4. What should I expect at a service?
 5. What is available for my children or teenagers?
-6. What does the church believe and, when relevant, what tradition or affiliation does it belong to?
+6. Can I find the church’s approved beliefs, see its tradition or affiliation where relevant, and understand how it relates to any statement it links to?
 7. What is the worship/service environment like?
 8. What accessibility, language, or special-arrival information matters?
-9. How can I watch or listen before attending, if available?
-10. What should I do next if I want to visit, ask a question, or become involved?
+9. Can I get a feel for teaching or worship before attending? Check how readily a visitor can find a recent sermon or service recording when published. If there is a livestream, also check that a visitor can find the live link, schedule, and off-air option.
+10. What should I do next if I want to visit, ask a question, or become involved? For questions, look for a clear invitation and a working public contact route. A monitored email address or phone number passes.
 
-Not every answer belongs on the homepage. The test is whether the path is obvious and the answer is proportionate to its importance.
+Not every answer belongs on the homepage. The test is whether the path is obvious and the answer is proportionate to its importance. Use the [first-visit questions](05-page-planning.md#first-visit-questions-to-answer) to test whether a newcomer can go from choosing a gathering through arrival and participation, including families and people with access needs.
 
-## Step 3 — Score each visitor task
+### Check for essential blockers first
 
-Use a 0–4 scale for each dimension. Scores create comparability across iterations; evidence and consequences matter more than the total.
+Start every assessment with the same typical expectations in the [Website Foundation](07-essential-website-map.md#website-foundation). Apply them as written unless a specific circumstance warrants an exception. Record any exception, why it applies, and what the visitor needs to accomplish instead, if applicable. For example, a church plant with no public services yet should clearly say when gatherings are expected, if known, and offer a working way to ask or get updates.
 
-| Score | Meaning |
-|---:|---|
-| 0 | Absent or impossible to complete |
-| 1 | Present only through guesswork, external searching, or conflicting information |
-| 2 | Findable, but incomplete, unclear, poorly placed, or difficult on common devices |
-| 3 | Clear and complete with minor friction |
-| 4 | Immediate, specific, confidence-building, and connected to the next step |
+The site passes the essentials when people can complete the required tasks. If an essential task is blocked or materially misleading, record the blocker and the smallest fix that restores the task. A high score elsewhere cannot offset that failure. If evidence is inconclusive, record what still needs to be tested.
 
-### Dimensions
+Report independent strengths worth preserving. For example, a site with clear mobile navigation and strong photography can still fail the first-visit task if it shows the wrong service time. Record the strengths alongside the schedule fix, then retest the task after correction.
 
-| Dimension | Test |
+## Step 3 — Record what the site helps people do
+
+For each relevant question, record whether someone can answer it or take the next step, how clear the answer is, and what needs fixing or verification. Use **clear**, **unclear**, **missing**, or **needs verification** as descriptive notes when helpful. Cite the page, listing, or destination that supports the finding.
+
+Assess how accurately the website represents the church's current practices and opportunities. A church that connects people through a conversation after worship can communicate that as clearly as a church with a group directory. If the church would need to create or change a ministry or process to offer something more, raise that separately only when useful to the project. Assess the clarity and accuracy of what it offers today.
+
+### Use the church journey as a lens
+
+| Step | What to assess |
 |---|---|
-| Findability | Can the visitor locate the answer from a plausible entry point? |
-| Clarity | Can an outsider understand the language and meaning? |
-| Completeness | Is there enough information to make the relevant decision? |
-| Confidence | Does the information appear specific, current, consistent, and trustworthy? |
-| Fit transparency | Can the visitor understand the church's actual identity, practices, and offerings without promotional fog? |
-| Hierarchy | Is the most important information presented before secondary detail? |
-| Next-step continuity | After learning the answer, is the appropriate action obvious and functional? |
+| **Find** | Can someone discover and identify the church from a plausible local or name search? Check whether the official site and any relevant public listings, such as its Google Business Profile, are findable and agree on basic details. |
+| **Come** | From a search result, listing, or site entry point, can a newcomer choose a gathering and find what they need to arrive and take part? |
+| **Return** | Check whether the site makes the next gathering or contact route easy to find and sets accurate expectations using the evidence already available. The visit itself, welcome, and follow-up primarily shape whether someone returns. |
+| **Belong** | Can a regular attendee find out how people become part of the community or explore membership? |
+| **Deepen** | Can someone find and act on a real opportunity to grow or build relationships, such as a group, class, mentoring relationship, or service team? |
+| **Serve** | Can someone find a real way to contribute and understand the next step? |
+| **Lead** | Can someone find a clear person or process for learning how the church develops and supports leaders? |
+
+**Assessment boundary.** Knowing whether a visit matched someone’s expectations would require firsthand observation or visitor feedback. Use that evidence if it is already available and helps clarify a website claim. The website assessment needs only the public checks and ordinary verification of published details. It requires no shadow visit, visitor interview, or review of the church’s follow-up performance.
+
+**Overall foundation result.** Find, Come, and the website’s support for Return guide the core checks. If an essential website task fails, report the blocker even when other tasks are clear. Summarize the result in words and point to the first useful fix.
+
+### Report progress by area
+
+Distinguish a **website improvement** from a **ministry or operations opportunity**. First make an existing route easy to understand. The site can also make that route easier to use with a direct link, registration, or a reliable handoff where the church can support it. If the next improvement requires the church to offer something new or change a ministry practice, surface it as a separate decision. For example, publish how to contact existing group leaders, simplify sign-up if leaders can receive it, or separately discuss creating a group for an underserved audience. Assess the website against what the church actually offers today.
+
+Keep the whole-site pass and any essential blockers visible. For each area reviewed, also record what the site can currently do, the next useful improvement, and the evidence. A stronger result in one area remains worth preserving even when another task blocks the overall pass.
+
+For **experiencing the church before a visit and keeping up afterward**, use this progression. It describes the media experience and does not set the overall pass threshold.
+
+| Current capability | Next useful improvement |
+|---|---|
+| No way to experience teaching or worship online. | Publish or link to one representative sermon or service recording. Make it easy to find from the visit journey. |
+| A visitor can play a representative recording. | Give people a reliable way to find recent and past services or sermons. Label the format and date and assign ownership for regular updates. |
+| People can reliably catch up on missed services or messages. | If the church can sustain live participation, give people a visible live link, accurate schedule, and a clear replay route between services. |
+| People can join live and catch up later. | Check playback, captions where available, and any supported ways to participate or ask for prayer. Keep recordings and navigation usable outside broadcast hours. |
 
 ## Step 4 — Run the visitor lenses
 
@@ -202,9 +223,12 @@ Publicly visible information is still `NEEDS_CONFIRMATION` until the church veri
 - Date:
 - Devices/viewports:
 - Known limitations:
+- Exceptions to the typical expectations and why they apply:
 
 ## Executive finding
 [Can visitors understand the church, determine fit, and take a next step?]
+- Essential tasks: pass, blocked, or still to verify.
+- First fix and retest: [Smallest change that restores a blocked task and how to verify it.]
 
 ## What is communicated clearly
 - [Finding + evidence]
@@ -213,13 +237,12 @@ Publicly visible information is still `NEEDS_CONFIRMATION` until the church veri
 | Priority | Visitor task | Finding | Evidence | Consequence | Interview question/action |
 |---|---|---|---|---|---|
 
-## Visitor-lens results
-| Lens | Can determine fit? | Main evidence | Main uncertainty | Journey-breaking issue |
-|---|---|---|---|---|
+## Task findings
 
-## Universal question scorecard
-| Question/task | Findability | Clarity | Completeness | Confidence | Fit | Hierarchy | Next step | Evidence |
-|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Visitor question or task | Can they answer it or act? | Evidence | First useful improvement, if any |
+|---|---|---|---|
+
+[Note any relevant visitor lens or congregational step within the finding.]
 
 ## Existing content and assets to reuse
 - [Asset/page + likely DNA destination]
@@ -246,5 +269,5 @@ Publicly visible information is still `NEEDS_CONFIRMATION` until the church veri
 
 ## Reassessment
 
-Persist each assessment. After redesign, run the same tasks and lenses again. Compare dimension scores, but also report whether previous journey-breaking issues have actually disappeared. A higher visual-quality score does not compensate for missing service, belief, children, or next-step information.
+Persist each assessment. After redesign, run the same tasks and lenses again. Compare what a visitor can understand and do, and report whether previous journey-breaking issues have cleared. A higher visual-quality score does not compensate for missing service, belief, children, or next-step information.
 

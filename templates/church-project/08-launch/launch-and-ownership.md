@@ -14,6 +14,12 @@
 | Area | Source of truth | Primary owner | Backup | Update trigger | Review cadence |
 |---|---|---|---|---|---|
 
+## Shared archive handoff
+
+- Archive and source index locations:
+- Church administrator and handoff date:
+- Church administrator verified access to originals, permission management, and export:
+
 ## Forms and responses
 
 | Form | Recipient | Backup | Expected response | Test cadence |

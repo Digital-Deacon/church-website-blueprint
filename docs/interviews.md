@@ -19,7 +19,7 @@ permalink: /interviews/
   <p class="route-divider">Or continue from a later stage</p>
   <div class="route-options">
     <a href="#step-3"><strong>Project setup is complete</strong><span>Begin Session A: identity and audience.</span><b aria-hidden="true">→</b></a>
-    <a href="#step-4"><strong>Discovery is underway</strong><span>Continue with Session B or a specialist follow-up.</span><b aria-hidden="true">→</b></a>
+    <a href="#step-4"><strong>Discovery is underway</strong><span>Continue with the visitor experience or a targeted follow-up.</span><b aria-hidden="true">→</b></a>
     <a href="#step-7"><strong>Answers need review</strong><span>Go to the verification meeting.</span><b aria-hidden="true">→</b></a>
   </div>
   <p class="route-note"><strong>Existing website?</strong> Ask your agent to assess it before Session A. Bring the findings into the conversation so people verify what is already known instead of repeating it.</p>
@@ -99,7 +99,7 @@ permalink: /interviews/
       <li><span>03</span><p>Why is this project happening now? What should become easier or clearer because of it?</p></li>
       <li><span>04</span><p>What already exists: a website, domain, documents, brand files, photography, analytics, or connected systems?</p></li>
       <li><span>05</span><p>Who knows the church well enough to help, and who approves facts, theology, design, technology, and launch?</p></li>
-      <li><span>06</span><p>What constraints are already known: timing, budget, platform, staffing, privacy, or access?</p></li>
+      <li><span>06</span><p>How much time is available for discovery, building, and review? What systems and people already keep church information current?</p></li>
       <li><span>07</span><p>What is the next concrete action after this conversation, who owns it, and what should it produce?</p></li>
     </ol>
   </div>
@@ -123,7 +123,7 @@ permalink: /interviews/
 <section class="runbook-step" id="step-3">
   <header class="step-header">
     <span class="step-number">3</span>
-    <div><p class="step-type">Session A · 75–90 minutes</p><h2>Understand who the church is and who the site serves.</h2></div>
+    <div><p class="step-type">Session A · Identity and audience</p><h2>Understand who the church is and who the site serves.</h2></div>
   </header>
   <p class="step-intro">Work through these modules in order. Ask the first question in each module, listen, then use the remaining questions only to complete what is missing.</p>
 
@@ -187,7 +187,7 @@ permalink: /interviews/
 <section class="runbook-step" id="step-4">
   <header class="step-header">
     <span class="step-number">4</span>
-    <div><p class="step-type">Session B · 75–90 minutes</p><h2>Walk through the visitor experience and the church’s next steps.</h2></div>
+    <div><p class="step-type">Session B · Visitor experience</p><h2>Walk through the visitor experience and the church’s next steps.</h2></div>
   </header>
   <p class="step-intro">Start with a real Sunday journey. Concrete narration produces better website material than asking what a welcome page should say.</p>
 
@@ -312,14 +312,14 @@ permalink: /interviews/
 
   <div class="read-aloud compact-script">
     <span>Close with this</span>
-    <p>We will preserve this transcript, extract individual claims, and organize confirmed material into focused source documents. We will not fill missing information or settle contradictions. You will receive a summary of what we heard, open questions, and anything that needs approval before public copy or design begins.</p>
+    <p>We will preserve this transcript, extract individual claims, and organize confirmed material into focused source documents. We will not fill missing information or settle contradictions. You will receive a summary and a short list of questions that affect the site. The agent can move ready sections forward while you resolve those gaps.</p>
   </div>
 
   <ol class="handoff-list">
     <li><strong>Save</strong><span>Put the recording and full transcript in the private project source folder.</span></li>
     <li><strong>Send</strong><span>Give the transcript to the project agent with the speaker names, date, purpose, and privacy notes.</span></li>
     <li><strong>Review</strong><span>Have the agent extract claims, mark uncertainty and contradictions, and update coverage.</span></li>
-    <li><strong>Correct</strong><span>Send participants a short “What We Heard + Open Questions” summary.</span></li>
+    <li><strong>Correct</strong><span>Send participants a short “What We Heard + Open Questions” summary and share that call’s transcript with the participants who can access it.</span></li>
     <li><strong>Route</strong><span>Let the agent choose the next interview, document request, decision, or approval.</span></li>
   </ol>
 
@@ -332,12 +332,12 @@ permalink: /interviews/
     <span class="step-number">7</span>
     <div><p class="step-type">Verification · 30–45 minutes</p><h2>Correct facts, make decisions, and record approvals.</h2></div>
   </header>
-  <p class="step-intro">Send the summary, exceptions, and draft source documents before the meeting. Use this call for corrections and decisions, not another open-ended interview.</p>
+  <p class="step-intro">Send the summary, exceptions, and draft source documents before the meeting. Use this review for corrections and decisions. A short written follow-up can resolve a small set of questions.</p>
 
   <ol class="verification-list">
     <li><span>1</span><div><strong>Confirm exact facts</strong><p>Names, titles, addresses, service times, contact routes, and official links.</p></div></li>
     <li><span>2</span><div><strong>Resolve contradictions</strong><p>Decide which source is correct, or assign the person who will.</p></div></li>
-    <li><span>3</span><div><strong>Handle required decisions</strong><p>Decide or deliberately defer every launch-critical item.</p></div></li>
+    <li><span>3</span><div><strong>Handle required decisions</strong><p>Resolve what matters to the agreed launch scope. Defer optional work and keep verified sections moving.</p></div></li>
     <li><span>4</span><div><strong>Separate truth from aspiration</strong><p>Mark what is true now and what describes a desired future.</p></div></li>
     <li><span>5</span><div><strong>Protect private information</strong><p>Confirm what must remain internal and remove it from public-facing work.</p></div></li>
     <li><span>6</span><div><strong>Approve sensitive language</strong><p>Mission, values, beliefs, care, safety, giving, and other consequential wording.</p></div></li>
@@ -352,7 +352,7 @@ permalink: /interviews/
 <section class="runbook-finish">
   <p class="eyebrow">Interview complete</p>
   <h2>Give the agent the transcript. Let the next gap determine the next conversation.</h2>
-  <p>Do not schedule another broad interview by default. The agent should update project coverage, identify the highest-value missing evidence, and prepare the next short Conversation Brief.</p>
+  <p>Have the agent update coverage and move ready sections forward. Use a focused follow-up for the remaining questions. Prepare another Conversation Brief when a conversation would be useful.</p>
   <div>
     <a class="button primary" href="{{ '/agents/' | relative_url }}">Review the agent workflow</a>
     <a class="button outline" href="{{ '/humans/' | relative_url }}">Return to the project guide</a>

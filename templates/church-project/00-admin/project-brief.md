@@ -30,7 +30,7 @@
 
 ## Constraints
 
-- Timing:
+- Project timebox for discovery, build, and review:
 - Budget/procurement:
 - Platform/hosting:
 - Brand commitments:

@@ -326,6 +326,25 @@ Facts belong in DNA; strategic and design choices belong here.
 |---|---|---|---|---|---|---|---|
 ```
 
+### Optional audience and question map
+
+Use this during discovery and sitemap planning. Draft one row per priority question, using the existing strategy document. Track missing evidence through the coverage matrix and Open Questions. Use the [church and faith journeys](06-church-and-faith-journeys.md) to identify the website’s role. When the response leads to a conversation or ministry, record who receives the handoff and how you will verify it.
+
+| Audience and situation | Primary question | Desired outcome | Supporting questions | Response and placement | Evidence or owner | Completion test |
+|---|---|---|---|---|---|---|
+| Parent considering a first visit | Can I attend with my toddler? | Choose a service and know where to check in | Which service, age range, entrance, and check-in procedure apply? | Visit section, with a Kids link if needed | Church contact or person who can verify family arrival details | A parent can identify a service and explain where to go upon arrival |
+
+### Optional interview-to-page worksheet
+
+Start with the [essential website map](07-essential-website-map.md). Use this worksheet in the site strategy or a page brief. Reuse approved DNA and source references wherever the same answer appears. Carry missing answers into the existing coverage and question records.
+
+| Page and section | Question or required answer | Verified answer or follow-up | Source, ledger/DNA, and approval owner |
+|---|---|---|---|
+| Home and Visit · gathering details | When and where can someone attend? | [Verified times and addresses, or question for the service owner] | [Source location, canonical DNA, approver] |
+| Visit · arrival | Where does a first-time guest park and enter? | [Specific directions, or follow-up for the host] | [Source location, canonical DNA, approver] |
+| About · identity | How does the church describe itself? | [Approved identity and supporting example, or follow-up] | [Source location, canonical DNA, approver] |
+| Contact · public route | Who receives a message, and what happens next? | [Verified destination and confirmed follow-up] | [Source location, canonical DNA, approver] |
+
 ## 7. Page brief template
 
 ```markdown
@@ -344,7 +363,7 @@ dna_sources:
 # [Page title] — Brief
 
 ## Page job
-[One sentence.]
+[For this audience and situation, answer this primary question so they can achieve this outcome. State how you would tell whether it worked.]
 
 ## Visitor state
 - Arrives knowing:
@@ -561,7 +580,7 @@ Create atomic internal DNA documents from the approved fact ledger and supplied 
 
 RULES
 - Use CONFIRMED ledger items only in canonical content.
-- Preserve all relevant confirmed meaning; remove conversational filler and duplication.
+- Preserve all relevant confirmed meaning. Write a clear internal account in language the church recognizes. Keep characteristic phrases and distinctions where they carry meaning. Remove conversational filler and duplication.
 - Do not add facts, interpretations, theological conclusions, promises, or strategy.
 - Give each subject one canonical home. In other documents, reference its DNA ID instead of repeating it.
 - Place NEEDS_CONFIRMATION, DECISION_REQUIRED, CONTRADICTED, and ASPIRATIONAL items in Open Questions, clearly labeled. Never blend them into the main narrative.
@@ -618,7 +637,7 @@ You may condense, reorder, clarify, and remove jargon while preserving meaning. 
 REQUIREMENTS
 - Fulfill the page's single job for its named audience.
 - Answer the required visitor questions in the approved hierarchy.
-- Use the approved voice.
+- Use the approved voice. Cut generic lead-ins and repeated wording. Keep useful specifics, necessary conditions, and the words that make the church sound like itself.
 - Use outsider-friendly language; explain necessary church terms.
 - Keep one primary CTA.
 - Mark any optional headline or CTA alternatives as PROPOSAL.

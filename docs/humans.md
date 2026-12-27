@@ -78,7 +78,7 @@ The interview is a conversation, not a form-reading exercise. Begin with the hig
 <div class="interview-callout">
   <div>
     <strong>A useful default</strong>
-    <p>Two conversations of roughly 90 minutes, followed by a shorter verification call. Smaller projects may need less; complex projects may need more.</p>
+    <p>For a small site, start with one 60–120 minute discovery conversation. Cover identity, beliefs, the first visit, and how to reach someone. Use a workshop or additional sessions when the scope needs them. <a href="https://github.com/Digital-Deacon/church-website-blueprint/blob/main/playbook/07-essential-website-map.md#choose-a-project-timebox">Compare project timeboxes</a>.</p>
   </div>
   <a class="button primary" href="{{ '/interviews/' | relative_url }}">Open the interview guide</a>
 </div>
@@ -131,21 +131,21 @@ Use the approved foundation to decide:
 6. which existing URLs must remain or redirect;
 7. how success will be measured.
 
-The site should help visitors understand the church, determine whether it may be a good fit, plan a first visit, and take the next appropriate step without digging through unnecessary information.
+Start with the Website Foundation. Help people find the church, understand who it is and what it believes, plan a visit, and know how to ask a question or come again. For a redesign, agree which useful routes the new site needs to carry forward. Add groups, serving, and other next steps as the scope and the church’s real practices support them.
 
 ## 9. Write, design, and build from approved material
 
-Create a brief for each page before writing it. Then turn approved DNA into concise public copy, keeping a source map for important claims.
+Create a brief for each page before writing it. Turn the church’s approved answers into concise public copy that sounds like the church. Keep a source map for important claims.
 
-Create a `design.md` that records the visual direction, typography, color, imagery, layout patterns, components, responsive behavior, accessibility, and platform constraints. Use real church photography when it is available and approved.
+For pages that need layout exploration, arrange the real copy in a simple grayscale wireframe. Check what reads first on a phone and where someone can take the next step. Then apply the church’s logo, colors, typography, and approved imagery. Record the visual decisions in `design.md`.
 
 AI may propose copy, structure, and design. A responsible person must still review theological wording, factual claims, privacy, visual direction, and the final implementation.
 
 <a class="inline-cta" href="https://github.com/Digital-Deacon/church-website-blueprint/blob/main/playbook/02-templates-and-prompts.md">Open the page, DNA, design, and AI templates ↗</a>
 
 <div class="b1-note">
-  <strong>Optional platform: B1.church</strong>
-  <p>The framework works with any suitable website platform. If you do not have one, B1.church offers a free hosted website builder alongside a member portal, giving, groups, sermons, livestreaming, forms, people, attendance, and check-in. Its authenticated API and MCP server can also let a properly authorized agent build and maintain pages.</p>
+  <strong>Our primary build platform is B1.church</strong>
+  <p>We use B1.church as our primary build platform. Design the public site for people discovering the church and for information anyone can use. Route recurring member tasks to the app where it fits. B1 supports both experiences, and the same planning process works with other suitable platforms.</p>
   <p><a href="https://www.b1.church/">Explore B1.church ↗</a> <a href="https://support.churchapps.org/docs/developer/api/mcp/">See the agent/MCP documentation ↗</a></p>
   <small>B1 is not required or bundled with Church Website Blueprint. Standard payment-processor fees apply to online gifts even though B1 adds no platform fee.</small>
 </div>

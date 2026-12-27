@@ -18,6 +18,8 @@
 
 ## Information hierarchy and layout patterns
 
+Link representative wireframes when they help clarify reading order, section grouping, and actions before applying the brand.
+
 ## Components and interactions
 
 ## Responsive behavior

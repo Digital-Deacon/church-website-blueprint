@@ -8,11 +8,13 @@ Private project workspace generated from Church Website Blueprint {{WORKFLOW_VER
 2. Complete `00-admin/project-brief.md` through a launch conversation.
 3. Keep `00-admin/project-state.md` and `00-admin/coverage-matrix.md` current.
 4. Store raw evidence in `01-sources/`.
-5. Do not write public copy before the relevant DNA documents are approved.
+5. Use approved Church DNA for each ready page. Keep material gaps in `00-admin/open-questions.md` and continue work that has the evidence and approvals it needs.
 
 ## Privacy
 
 This workspace may contain transcripts, internal decisions, personal information, and account details. Keep the repository private and limit access to authorized participants.
+
+The website builder sets up the [shared source archive](01-sources/README.md), gives the church contact access, and prepares the archive for church ownership at handoff. A public site repository is optional. Include only approved release files and media cleared for that distribution.
 
 ## Project map
 

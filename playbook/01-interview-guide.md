@@ -2,11 +2,13 @@
 
 ## Recommended format
 
-Use two 90-minute recorded interviews and one 30–45 minute verification session as a planning default, not a rigid program. The core interview works best with one facilitator and one or two church representatives who can speak for both identity and operations. Invite a specialist only for the relevant section when necessary.
+For a small launch, start with one 60–120 minute conversation. Use the [project timeboxes](07-essential-website-map.md#choose-a-project-timebox) to decide whether a workshop or several conversations fit the scope. A facilitator and one knowledgeable church representative can begin. Bring in another person if a specific question needs their knowledge or approval.
 
 This file is the **master question library**. The human facilitator normally uses a shorter Conversation Brief generated from current project state, existing-site findings, prior transcripts, and uncovered gaps. A person may begin with no preparation beyond knowing the church and the reason for the project.
 
 Do not treat the guide as a questionnaire to rush through. Ask the main question, listen for the subject's own language, then use the probes to make the answer complete and unambiguous.
+
+For a typical launch, use the [essential website map](07-essential-website-map.md#interview-toward-the-answers) to choose interview prompts and see which page sections those answers will fill.
 
 ## How a dynamic interview works
 
@@ -17,7 +19,7 @@ Each topic has four layers:
 3. **Optional probes** — used only when the answer leaves a meaningful gap.
 4. **Completion test** — the information needed before the subject may be marked covered.
 
-The Conversation Brief should contain 5–8 opening questions for a typical session. It may include concise probes, but it should not expose the facilitator to every possible sub-question at once.
+A typical full Conversation Brief can contain 5–8 opening questions. Use fewer when fewer answers are needed. It may include concise probes, but it should not expose the facilitator to every possible sub-question at once.
 
 ### Priority order for choosing the next questions
 
@@ -127,6 +129,15 @@ For a redesign, ask:
 6. Should the website publish the full statement, a summary, a link, or some combination?
 7. Who must approve any edited or summarized theological language?
 
+For a belief or practice that may matter to someone visiting, considering baptism, or exploring membership, follow up:
+
+1. What does the church affirm? Is this an adopted position, a teaching emphasis, or an area where members may differ?
+2. What would someone actually see or do here because of it? Does that vary by gathering or setting?
+3. Who would benefit from knowing this before taking a step? Would a brief mention help, or would someone need a fuller explanation?
+4. Which wording and source can the church approve for public use?
+
+Record the approved position and the observed practice together where they inform each other. Use the [beliefs placement guidance](05-page-planning.md#decide-where-beliefs-belong) to turn the answers into web content.
+
 Never ask AI to synthesize a missing doctrine from sermons or denominational assumptions. Flag the gap for the theology approver.
 
 ### 7. Voice and language
@@ -143,14 +154,14 @@ Never ask AI to synthesize a missing doctrine from sermons or denominational ass
 
 ### 8. Service facts
 
-For each service or campus, capture separately:
+Start by asking when and where the church gathers for worship. For a church with one regular service, capture it once and move on. If the church has multiple public worship gatherings, use the same questions for each, including services on other days, at different campuses, or in different formats. Distinguish weekly, periodic, and seasonal gatherings:
 
 1. What is its public name?
-2. What day and time does it meet?
+2. What day and time does it meet, and how often?
 3. What is the exact address and entrance?
 4. Is it in person, online, or both?
 5. Does the schedule change seasonally?
-6. What style, language, or congregation does it serve?
+6. What type of gathering is it, and how does its format, worship style, or language differ from other services? Do children’s arrangements, accessibility, or arrival instructions vary?
 7. How long does it normally last?
 8. Where is the authoritative schedule maintained?
 9. Who must update the website when it changes?

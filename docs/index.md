@@ -192,9 +192,9 @@ description: A practical, AI-assisted process for creating or improving a clear,
 <section class="section platform-section" id="deployment">
   <div class="platform-panel">
     <div class="platform-copy">
-      <p class="eyebrow">Optional deployment path</p>
-      <h2>Need a place to build and launch? Consider B1.church.</h2>
-      <p>The framework is platform-independent, but B1.church is a strong option when a church wants an integrated system without a software or hosting subscription. Its API and MCP support also make it possible for an authorized agent to help create and maintain website pages.</p>
+      <p class="eyebrow">Build platform</p>
+      <h2>We build primarily on B1.church.</h2>
+      <p>We use B1.church for the public site and the member app where it fits. Visitors can find a gathering and decide how to connect. Regular attendees can use the app for recurring member tasks. The blueprint also works with other platforms.</p>
       <div class="platform-actions">
         <a class="button primary" href="https://www.b1.church/">Explore B1.church ↗</a>
         <a class="platform-link" href="https://support.churchapps.org/docs/developer/api/mcp/">Read the MCP documentation ↗</a>

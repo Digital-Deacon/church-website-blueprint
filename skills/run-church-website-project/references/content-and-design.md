@@ -13,9 +13,13 @@ Each DNA document must be:
 - owned and reviewable;
 - clear about public and private use.
 
-Keep unresolved items in Open Questions. Reference related DNA documents instead of duplicating them.
+Distill the church’s confirmed point of view in recognizable language. Keep characteristic wording and distinctions where they carry meaning. Remove transcript filler and synthesize repeated answers, with source pointers for consequential claims.
+
+Reuse the relevant approved DNA for downstream work. Return to original material when evidence is new, disputed, or needs verification. Keep unresolved items in Open Questions. Reference related DNA documents instead of duplicating them.
 
 ## Site strategy
+
+Use the [page planning reference](../../../playbook/05-page-planning.md) to map priority questions to audiences, desired outcomes, and supporting answers. Then choose a page, section, form, maintained destination, or deferral.
 
 After foundation approval, define:
 
@@ -33,9 +37,11 @@ Recommendations are allowed here but must be labeled and approved.
 
 Create a brief before prose. Include page job, visitor state, required questions, hierarchy, DNA sources, modules, CTA, media, SEO/accessibility, and gaps.
 
-Draft public copy only from approved DNA and decisions. Condense and clarify without creating new meaning. Provide source mapping for consequential claims and label editorial alternatives as proposals.
+Draft public copy only from approved DNA and decisions. Order it around the visitor’s questions. Cut words that add no meaning or help, while preserving the church’s voice, necessary context, and any conditions that affect the action. Provide source mapping for consequential claims and label editorial alternatives as proposals.
 
 ## Design handoff
+
+When layout needs exploration, wireframe representative pages in grayscale using the real copy. Confirm mobile reading order, section grouping, action placement, and the purpose of any image. Then apply the church’s approved brand and check the hierarchy at both mobile and desktop sizes.
 
 Create `06-design/design.md` from approved strategy, copy, brand evidence, asset inventory, references, and constraints.
 

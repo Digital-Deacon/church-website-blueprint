@@ -8,7 +8,7 @@ Toolkit version: **{{WORKFLOW_VERSION}}**
 
 ## Required behavior
 
-Read `00-admin/project-state.md`, `00-admin/coverage-matrix.md`, `00-admin/open-questions.md`, `00-admin/decision-log.md`, and `workflow-lock.yml` before acting.
+Read `00-admin/project-state.md`, `00-admin/coverage-matrix.md`, `00-admin/open-questions.md`, `00-admin/decision-log.md`, `00-admin/approvals.md`, and `workflow-lock.yml` before acting.
 
 Update project state and the relevant artifact after each substantive turn. Do not rely on chat history as the record.
 
@@ -19,7 +19,7 @@ Update project state and the relevant artifact after each substantive turn. Do n
 - Do not infer doctrine, ministries, policies, visitor promises, or leader biographies.
 - Keep aspirations distinct from current reality.
 - Record contradictions rather than smoothing them together.
-- Produce follow-up questions when evidence is missing.
+- Log missing evidence when it affects an agreed visitor task or planned work. Identify who can verify it if known. Continue ready work while the question is open.
 - Protect private and sensitive information.
 
 ## Approval gates

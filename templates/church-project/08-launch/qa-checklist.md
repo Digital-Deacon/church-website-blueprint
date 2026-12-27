@@ -16,7 +16,8 @@
 
 - [ ] Keyboard navigation and focus states work.
 - [ ] Headings, contrast, forms, and alt text are appropriate.
-- [ ] Forms, embeds, maps, giving, events, and sermons work.
+- [ ] In-scope forms, embeds, maps, giving, events, and sermons work.
+- [ ] Agreed routes from the previous site work or have an approved replacement or redirect.
 - [ ] Mobile layouts and performance are acceptable.
 
 ## Governance

@@ -20,7 +20,7 @@ If a project exists, read these files before acting:
 - `00-admin/decision-log.md`
 - `00-admin/approvals.md`
 
-Use the project's pinned toolkit version. Do not silently migrate it.
+Use the project’s pinned toolkit version. If running a separately installed copy of this skill, resolve playbook references in the pinned toolkit checkout. Do not silently migrate the project.
 
 ## Preserve the central boundary
 
@@ -32,6 +32,10 @@ AI may organize, clarify, condense, compare, and propose. It may not invent chur
 - Preserve source attribution for consequential claims.
 - Turn missing evidence into a question.
 - Keep research-based recommendations labeled and separate from church-source truth.
+
+## Start from the next available input
+
+When a human hands over an authorized transcript, route to discovery, save and index it in the private project, and continue through each ready task up to the next genuine evidence or approval dependency. Follow the [agent handoff contract](../../playbook/04-adaptive-skill-architecture.md#one-workflow-one-or-more-agents) when splitting tasks. A human-supplied artifact can enter at the same handoff after checking its sources, scope, and approval status.
 
 ## Route by current need
 

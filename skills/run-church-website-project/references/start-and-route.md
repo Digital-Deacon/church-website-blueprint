@@ -25,13 +25,17 @@ Capture live:
 - desired change;
 - knowledgeable participants;
 - content, theology, design, technical, and launch approvers;
-- existing domain, brand, platform, timing, budget, privacy, staffing, and other constraints;
+- existing domain, brand, platform, budget, privacy, staffing, and other constraints;
+- project timebox for interviews, production, and review, using the [essential website map](../../../playbook/07-essential-website-map.md#choose-a-project-timebox);
+- separately, which ministries and channels are active, which systems maintain current information, and who owns updates for the public site and member experience;
 - available source materials, brand assets, and photography;
 - private workspace location;
 - recording and transcription approach;
 - one next action.
 
 Incomplete answers are acceptable. Mark them unknown.
+
+Have the website builder set up a private shared archive and give a named church contact access. Choose a service the builder can set up quickly and the church can take over. Record the archive location, current administrator, intended church administrator, and handoff method. Put the source index where the church contact can use it to find originals and review materials. Record any unresolved setup in Open Questions.
 
 ## Routing
 

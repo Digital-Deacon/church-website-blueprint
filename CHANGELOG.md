@@ -6,7 +6,39 @@ The project follows semantic versioning.
 
 ## [Unreleased]
 
+### Added
+
+- Mapped the Website Foundation to Find, Come, and Return, and added separate assessment results for each congregational step.
+
+- Added passing checks for explaining beliefs and offering a working contact route, with guidance on how beliefs show up in local practice.
+- Added a first-visit assessment checklist covering gathering choices, arrival, worship, dress, children, accessibility, and participation expectations.
+
+- Documented first-visit navigation labels from live church examples and a per-area assessment progression for recordings, archives, and livestreams.
+- Added a pre-visit media check that prioritizes representative recordings and makes existing livestreams easy to reach.
+
+- Documented online giving as a strong recommendation and the need to carry working giving routes forward in a redesign.
+
+- Clarified that website assessments start from shared expectations with documented exceptions, and that an essential visitor-task failure blocks a pass while independent strengths remain visible.
+
+- Configured project agent skills and added a shared glossary for the Website Foundation, launch scope and readiness, Good / Better / Best, the church and faith journeys, and the three content layers.
+
+- Added an essential website map with Good / Better / Best page guidance, interview prompts mapped to page sections, and a reusable worksheet for verified answers.
+- Documented the congregational journey and the walk with Christ, with discovery questions and ways to decide what the website can deliver, support, or hand off to the church.
+- Added a live-example-informed page planning guide with an audience and question hierarchy, a question-mapping template, and launch minimums and expansion criteria for individual church website pages.
+
 ### Changed
+
+- Aligned the published guide, agent workflow, and project templates with the agreed launch scope, interview timeboxes, open-question handling, and B1 public and member experience.
+
+- Clarified that verified work can proceed during discovery, with focused open questions, follow-up routed to someone who can verify the answer, and launch blockers limited to material gaps. Separated link checks from decisions about which routes a redesign needs to preserve.
+- Simplified website assessment to evidence-backed task findings and distinguished website improvements from church ministry or operations opportunities.
+- Clarified that Church DNA can be reused across publishing formats, with web copy as this blueprint’s focus.
+
+- Documented transcript-driven agent handoffs, discovery and build timeboxes, and the public website and member experience on B1.church.
+
+- Clarified the workflow from launch scope and interviews to voice-faithful DNA, web copy, grayscale layout, and brand application.
+
+- Documented builder-managed setup and church handoff for shared source archives, participant access to call transcripts through normal follow-up, and optional public repositories for approved site releases.
 
 - Polished and distilled the interview runbook UI so the default starting point and later-stage options are always visible, the seven-step path is consistent, and the active section is identified while scrolling.
 - Rebuilt the public interview guide as a facilitator-ready runbook with entry routing, preflight checks, ordered questions, progressive topic modules, completion tests, persistent progress, post-interview processing, and a verification agenda.

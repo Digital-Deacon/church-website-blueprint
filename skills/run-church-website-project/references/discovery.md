@@ -4,7 +4,13 @@
 
 Read current state, coverage, sources, existing-site findings, prior transcripts, open questions, decisions, and the next participant's role.
 
-Select 5–8 opening questions using this priority:
+Use the [page planning reference](../../../playbook/05-page-planning.md) to identify the audience, its priority questions, and what someone should be able to understand or do. Ask what evidence or operational details are needed for that outcome. Treat candidate pages as provisional and log missing launch-critical answers in the existing coverage and question records.
+
+Use the [church and faith journeys](../../../playbook/06-church-and-faith-journeys.md) to ask how people connect with the congregation and how it accompanies them in faith. Ask what happens today, which parts the site can deliver, and who follows through when a person reaches out.
+
+For a typical launch, use the [essential website map](../../../playbook/07-essential-website-map.md) to target missing launch answers. Map verified answers to the relevant page sections using the existing strategy or page brief.
+
+For a scheduled interview, choose up to 5–8 opening questions. Use fewer when fewer answers are needed. Prioritize:
 
 1. accuracy, safety, privacy, or launch blockers;
 2. scope and sitemap dependencies;
@@ -60,7 +66,14 @@ After extraction:
 3. choose the best action for each gap: interview, specialist answer, document request, decision, verification, deferral, or not applicable;
 4. create What We Heard + Open Questions;
 5. generate the next Conversation Brief only if another interview is the right action;
-6. update state.
+6. when the transcript is ready, give the people who participated in the call access to that transcript and include its link in the usual follow-up. Use participant-scoped permissions;
+7. update state.
 
-Stop discovery when launch-critical topics are confirmed, intentionally deferred, or not applicable. Do not continue merely because unused questions remain.
+## Build alongside open questions
+
+Move approved, ready work forward while discovery continues on the rest. Record only gaps that affect a planned page, an approved claim, or an agreed visitor task in `00-admin/open-questions.md`. Add a focused question, what depends on the answer, and who can verify it if known. When the right person is unclear, ask the current contact who can confirm it. Combine overlapping questions and check existing sources before adding new ones. Share the few questions someone can act on now in the next follow-up.
+
+A gap blocks only the work that depends on it. Block launch if an unresolved answer prevents an essential task, makes the public content inaccurate or unsafe, or prevents delivery of the agreed launch scope. For example, if the church offers kids' check-in and the arrival instructions are missing, keep drafting the verified service details and ask the current contact to confirm the arrival instructions or point you to someone who can. Avoid spinning up optional questions about history or leader bios when those are outside scope.
+
+Close discovery when the needed answers are confirmed or the church agrees to defer or exclude the dependent work. Additional interview prompts can stay in the library until there is a reason to use them.
 

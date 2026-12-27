@@ -10,6 +10,16 @@ For church project work, read `skills/run-church-website-project/SKILL.md` compl
 
 For framework development, read `README.md`, `VERSIONING.md`, and the affected playbook or skill files before editing.
 
+## Agent skills
+
+### Issue tracker
+
+Use GitHub Issues for public toolkit work. See `docs/agents/issue-tracker.md`.
+
+### Domain docs
+
+Use the root `GLOSSARY.md` and relevant decisions in `docs/adr/`. See `docs/agents/domain.md`.
+
 ## Public/private boundary
 
 This repository is intended to be public. Never write church-specific transcripts, personal contact information, credentials, counseling or benevolence information, unpublished theological disagreements, internal decisions, analytics exports, or account details into it.

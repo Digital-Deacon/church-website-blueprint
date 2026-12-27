@@ -18,6 +18,8 @@
 
 ## Launch scope
 
+Start with the Website Foundation. For a redesign, record the useful tasks and routes that need to carry forward.
+
 ## Deferred scope
 
 ## Dynamic content and ownership

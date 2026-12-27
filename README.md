@@ -19,11 +19,13 @@ The framework synthesizes recurring church-website guidance about visitor questi
 
 The church supplies the facts, beliefs, practices, and decisions. The framework helps communicate them clearly so an outside visitor can understand the church, determine whether it may be a good fit, and take an appropriate next step. The goal is truthful clarity, not persuasion through generic promises.
 
+The [church and faith journeys](playbook/06-church-and-faith-journeys.md) describe how a website helps people connect with a church and how it can support the church’s work of accompanying people as they follow Jesus.
+
 ## Start here
 
 ### I want to understand the human process
 
-Read the [human-facing assets](playbook/00-human-facing-assets.md), then use the [interview guide](playbook/01-interview-guide.md). The published guide in `docs/` presents the same process as a walk-through.
+Start with [the flow from conversation to website](playbook/README.md#from-conversation-to-website) and the [essential website map](playbook/07-essential-website-map.md). For facilitation, use the [human-facing assets](playbook/00-human-facing-assets.md) and the [interview guide](playbook/01-interview-guide.md).
 
 ### I want to connect my AI agent
 
@@ -35,6 +37,8 @@ Example:
 
 You can paste that without adding a church name or website URL. The agent will ask for the church name, project type, current site, goals, people, source materials, constraints, workspace location, and interview setup as part of initialization.
 
+When the church has completed an interview, hand the agent the authorized transcript in the private project. Use the [agent handoff contract](playbook/04-adaptive-skill-architecture.md#one-workflow-one-or-more-agents) to carry it through review, copy, and layout. Any stage can also be done or revised by a person.
+
 ### I want to create a private church workspace
 
 ```bash
@@ -43,7 +47,7 @@ node scripts/create-church-project.mjs \
   --out ../grace-church-website
 ```
 
-The resulting directory contains the project state, coverage matrix, source folders, DNA library, strategy, copy, design, build, and launch structure. Initialize that directory as a separate private repository.
+The resulting directory contains the project state, coverage matrix, source folders, DNA library, strategy, copy, design, build, and launch structure. If you use Git, keep the working repository private.
 
 ## Public toolkit, private projects
 
@@ -56,6 +60,14 @@ another-church-website/       Separate private project
 ```
 
 Each generated project records the toolkit version used to create it. Framework improvements are proposed here; church-specific work stays in that church's workspace.
+
+### Give the church access to its working files
+
+The website builder sets up a private shared archive at kickoff and gives a named church contact access during the project. Choose a service where the builder can set up the workspace quickly and hand over administration and the complete archive to the church. Use the church’s existing service if it fits. Keep a source index there so the church can find original photos, shared documents, and transcripts alongside the drafts and approvals it needs to review. If you also use a private Git repository, link to the archive from the project notes.
+
+At handoff, verify that the church contact can manage access and retrieve and export the files independently of the builder’s account. If the setup uses GitHub Projects or another project board, check where the original files live and include that storage in the handoff.
+
+Give each call participant access to that call’s transcript when it is ready. Share the link in the usual follow-up and scope access to the people on that call. Keep a public site repository optional. If the church wants one, publish only approved release files, including media cleared for distribution through the repository.
 
 ## Repository map
 
