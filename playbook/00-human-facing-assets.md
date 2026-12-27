@@ -173,7 +173,7 @@ Their response updates the ledger and coverage matrix, then drives the next Conv
 
 Request approval in bounded, understandable units. Never ask someone to “review the website project” as one enormous task.
 
-### Packet A — Foundation/DNA
+### Packet A — Church DNA
 
 The approver receives:
 

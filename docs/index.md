@@ -53,7 +53,7 @@ description: A practical, AI-assisted process for creating or improving a clear,
   <div class="outcome-grid" aria-label="What the process is designed to improve">
     <div><strong>Visitor clarity</strong><span>People can quickly understand the church, decide whether it may fit, and know what to do next.</span></div>
     <div><strong>Search readiness</strong><span>Pages have clear jobs, useful information, sensible structure, and content that answers real questions.</span></div>
-    <div><strong>Truthful content</strong><span>Copy comes from approved interviews and source material instead of generic church language.</span></div>
+    <div><strong>Truthful content</strong><span>Web copy draws on approved Church DNA, distilled from interviews and other source material.</span></div>
     <div><strong>Long-term ownership</strong><span>The process names who maintains service details, ministries, forms, events, and other changing information.</span></div>
   </div>
 </section>

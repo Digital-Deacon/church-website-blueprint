@@ -19,6 +19,9 @@ A person’s relationship with a particular church, described through Find, Come
 **Walk with Christ**:
 A person’s faith journey, described in the blueprint through Encounter, Explore, Respond, Grow, and Disciple. It can unfold alongside the **Congregational journey**.
 
+**Launch blocker**:
+An unresolved issue that prevents publication within the agreed **Minimum launch scope**, such as an essential blocker, a broken route the church needs to preserve, or a missing required approval.
+
 **Launch readiness**:
 The state in which the agreed launch scope has been verified, approved, and tested for publication.
 

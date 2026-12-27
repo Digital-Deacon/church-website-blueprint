@@ -26,7 +26,11 @@ The project follows semantic versioning.
 - Documented the congregational journey and the walk with Christ, with discovery questions and ways to decide what the website can deliver, support, or hand off to the church.
 - Added a live-example-informed page planning guide with an audience and question hierarchy, a question-mapping template, and launch minimums and expansion criteria for individual church website pages.
 
+- Documented the T3 kickoff for private church repositories, client email intake, and handoff between threads.
+
 ### Changed
+
+- Distinguished the Website Foundation from Church DNA approval, and clarified how essential blockers relate to launch blockers.
 
 - Aligned the published guide, agent workflow, and project templates with the agreed launch scope, interview timeboxes, open-question handling, and B1 public and member experience.
 

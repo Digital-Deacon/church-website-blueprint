@@ -21,7 +21,7 @@ Reuse the relevant approved DNA for downstream work. Return to original material
 
 Use the [page planning reference](../../../playbook/05-page-planning.md) to map priority questions to audiences, desired outcomes, and supporting answers. Then choose a page, section, form, maintained destination, or deferral.
 
-After foundation approval, define:
+After approval of the relevant Church DNA, define:
 
 - primary and secondary audiences;
 - top outcomes;

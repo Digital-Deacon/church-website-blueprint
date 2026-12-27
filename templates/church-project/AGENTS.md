@@ -27,7 +27,7 @@ Update project state and the relevant artifact after each substantive turn. Do n
 Do not treat a layer as final until its approval is recorded in `00-admin/approvals.md`:
 
 1. Project direction
-2. DNA foundation
+2. Church DNA
 3. Visitor strategy and sitemap
 4. Public copy
 5. Visual direction

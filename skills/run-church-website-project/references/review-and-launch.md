@@ -4,7 +4,7 @@
 
 Ask for one bounded approval at a time:
 
-- **Foundation:** Is the DNA accurate and complete for its subject?
+- **Church DNA:** Is the internal record accurate and complete for its subject?
 - **Visitor strategy:** Does the structure help intended visitors understand fit and act?
 - **Copy:** Is it faithful, understandable, and safe to publish?
 - **Visual direction:** Does the design feel truthful and help the content work?

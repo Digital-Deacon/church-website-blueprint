@@ -39,6 +39,8 @@ You can paste that without adding a church name or website URL. The agent will a
 
 When the church has completed an interview, hand the agent the authorized transcript in the private project. Use the [agent handoff contract](playbook/04-adaptive-skill-architecture.md#one-workflow-one-or-more-agents) to carry it through review, copy, and layout. Any stage can also be done or revised by a person.
 
+Using T3 Code? Follow the [T3 project kickoff](playbook/README.md#t3-project-kickoff) for the private Git workspace, client email intake, and handoff between threads.
+
 ### I want to create a private church workspace
 
 ```bash

@@ -111,7 +111,7 @@ The output should tell you:
 
 After every interview, send participants a short **What We Heard + Open Questions** summary. They should not need to review raw transcripts or the entire internal file tree.
 
-## 7. Approve the foundation before writing the website
+## 7. Approve Church DNA before writing web copy
 
 Organize confirmed material into focused DNA documents: church identity, beliefs, Sunday experience, service details, ministries, next steps, leadership, giving, contact and care, brand, technology, and ownership.
 
@@ -121,7 +121,7 @@ Approve the relevant DNA before turning it into public page copy.
 
 ## 8. Plan the visitor experience
 
-Use the approved foundation to decide:
+Use approved Church DNA to decide:
 
 1. who the website must serve first;
 2. what those visitors need to understand;

@@ -77,7 +77,7 @@ For each relevant question, record whether someone can answer it or take the nex
 
 Assess how accurately the website represents the church's current practices and opportunities. A church that connects people through a conversation after worship can communicate that as clearly as a church with a group directory. If the church would need to create or change a ministry or process to offer something more, raise that separately only when useful to the project. Assess the clarity and accuracy of what it offers today.
 
-### Use the church journey as a lens
+### Use the congregational journey as a lens
 
 | Step | What to assess |
 |---|---|

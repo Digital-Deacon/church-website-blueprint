@@ -252,7 +252,7 @@ The orchestrator should surface one milestone at a time:
 
 1. **Project understood** — path, scope, roles, constraints.
 2. **Discovery sufficient** — evidence supports the next work in scope. Track remaining material gaps, and resolve launch blockers before publication.
-3. **Foundation approved** — DNA is canonical and source-faithful.
+3. **Church DNA approved** — the internal record is canonical and source-faithful.
 4. **Visitor strategy approved** — audience, journeys, sitemap, pages, CTA.
 5. **Copy approved** — public wording is faithful and understandable.
 6. **Design approved** — visual system supports the content and identity.
