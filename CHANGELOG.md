@@ -8,6 +8,10 @@ The project follows semantic versioning.
 
 ### Added
 
+- Made topic maps and focused notes the default Church DNA structure, with sparse evidence visible as a coverage signal and contextual Markdown links between related notes.
+
+- Defined Church DNA as a comprehensive, living internal record by topic and added source-coverage checks before public copy is distilled.
+
 - Brought page copy templates into interview preparation and transcript coverage checks so section-level gaps can be found during discovery.
 
 - Applied the page audit across all nine Diakonos layouts, including fixes for keyboard focus, enlarged text, and media fallbacks.

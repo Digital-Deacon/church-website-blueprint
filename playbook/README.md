@@ -23,14 +23,14 @@ This is a website point of view, not an ecclesial one. The workflow does not ran
 
 1. **Scope the smallest useful site.** Start with the [essential website map](07-essential-website-map.md). Choose launch questions and a provisional sitemap. Use the [project timebox](07-essential-website-map.md#choose-a-project-timebox) to decide what can be gathered, built, and reviewed. Confirm separately what the church actually does, who keeps its information current, and which steps belong on the [public site or member experience](07-essential-website-map.md#public-website-and-member-experience). A church that connects people through conversation may only need a clear invitation and a reliable contact.
 2. **Gather and verify.** Check what already exists, then interview around the gaps. Use the ledger to retain source references and the coverage matrix to identify which answers still need an owner or decision.
-3. **Distill the church’s answers into DNA.** Write a clear internal account of each subject in language the church recognizes. Keep its characteristic phrases, distinctions, and concrete examples. Remove repetition and conversational detours. The church approves meaning, accuracy, and public-use boundaries.
+3. **Organize the church’s evidence into Church DNA.** Capture everything relevant to each subject in language the church recognizes. Preserve distinctive wording, reasons, examples, operational details, and exceptions. Remove filler, irrelevant detours, and true repetition. The church reviews accuracy, meaning, and public-use boundaries.
 4. **Write the web copy.** Confirm the sitemap and give each page a job. Use its brief to order the visitor’s questions. Draft a headline, the shortest helpful answers, and a clear next action from approved DNA. Keep the source map outside the public copy.
 5. **Lay it out in grayscale.** Use real draft copy to decide what appears first on a phone, what belongs together, and where the primary action goes. A reusable wireframe establishes reading order, emphasis, and space for useful images before brand styling.
 6. **Apply the church’s brand and launch.** Inventory logo, colors, type, and photography during discovery. Apply the approved visual system to the layout, revisit it where typography or imagery changes the hierarchy, and check the result on mobile and desktop. Build, test the visitor tasks and handoffs, and assign ongoing ownership.
 
 The church leads the interview and approves its facts, voice, and decisions. The [agent workflow](04-adaptive-skill-architecture.md#one-workflow-one-or-more-agents) takes over from the transcript and routes the work through the same steps a human can perform or revise. Build from verified answers while tracking material gaps in Open Questions. A gap holds up the work that depends on it. Launch waits on unresolved gaps that affect accuracy, safety, an essential visitor task, or the agreed launch scope. Copy and layout can be refined together. If a revision changes the meaning or adds a public claim, check it against the approved source and return it for review.
 
-The three content layers are **Source material → Church DNA → Web copy**. Keep the original evidence and the fact ledger for verification. Distill a subject once into concise Church DNA, then reuse the relevant approved document for new pages and revisions. The same material can also support emails, social posts, and other formats. In this blueprint, the output is writing tailored to a web page and the person using it. Return to the source material when resolving discrepancies, checking a consequential claim, or incorporating new evidence.
+The three content layers are **Source material → Church DNA → Web copy**. Keep the original evidence and the fact ledger for verification. Use a single living Church DNA document for each subject. Update it as new sources add or revise relevant details, then reuse its approved material for new pages and revisions. The same material can also support emails, social posts, and other formats. In this blueprint, the output is writing tailored to a web page and the person using it. Return to the source material when resolving discrepancies, checking a consequential claim, or incorporating new evidence.
 
 Each layer has a different job:
 
@@ -115,24 +115,26 @@ church-website/
 │   ├── fact-ledger.md
 │   └── contradictions.md
 ├── 03-dna/
-│   ├── DNA-00-church-profile.md
-│   ├── DNA-01-audiences-and-outcomes.md
-│   ├── DNA-02-mission-vision-values.md
-│   ├── DNA-03-church-story.md
-│   ├── DNA-04-beliefs.md
-│   ├── DNA-05-sunday-experience.md
-│   ├── DNA-06-services-and-locations.md
-│   ├── DNA-07-ministries-index.md
+│   ├── README.md                    # Topic map
+│   ├── identity/
+│   │   ├── README.md
+│   │   ├── mission-and-values.md
+│   │   └── church-story.md
+│   ├── beliefs/
+│   │   ├── README.md
+│   │   ├── scripture.md
+│   │   ├── baptism.md
+│   │   └── communion.md
+│   ├── gatherings/
+│   │   ├── sunday-worship.md
+│   │   └── bible-study.md
 │   ├── ministries/
-│   ├── DNA-08-next-steps.md
-│   ├── DNA-09-leadership-and-governance.md
-│   ├── DNA-10-sermons-and-media.md
-│   ├── DNA-11-events.md
-│   ├── DNA-12-giving-and-stewardship.md
-│   ├── DNA-13-contact-and-care.md
-│   ├── DNA-14-brand-voice-and-assets.md
-│   ├── DNA-15-technology-and-integrations.md
-│   └── DNA-16-content-governance.md
+│   │   └── children-and-families.md
+│   ├── next-steps/
+│   │   └── membership.md
+│   └── operations/
+│       ├── giving.md
+│       └── media.md
 ├── 04-strategy/
 │   ├── site-strategy.md
 │   ├── sitemap.md
@@ -153,7 +155,7 @@ church-website/
     └── maintenance-plan.md
 ```
 
-Not every church needs every DNA document. Create a file only when the subject exists, but do not combine unrelated subjects simply to reduce file count.
+The DNA tree is an example. Use the [interview guide](01-interview-guide.md) to consider other subjects, including leadership, voice, care, technology, and ongoing ownership. Map distinct topics even when evidence is sparse. Add an uncovered topic when there is a reason to look for it, and leave unrelated topics out.
 
 ## Status vocabulary
 
@@ -311,30 +313,40 @@ A DNA document is:
 
 - **canonical** — it is the authoritative home for its subject;
 - **atomic** — it covers one coherent subject;
-- **complete** — it contains all approved source material needed for that subject;
+- **complete** — it represents all relevant source material for that subject, including details outside the current page scope;
 - **internal** — it is clear and thorough, not optimized for public scanning;
 - **traceable** — important statements map back to ledger rows and sources;
 - **reusable** — page copy, proposals, emails, and future assets can draw from it.
 
+### Coverage and status
+
+Review the source passages alongside the ledger. Check that explanations, examples, exceptions, and other details a future writer may need are represented. Confirmed facts belong in the canonical account. Keep relevant reported, disputed, changing, or aspirational material visibly attributed and classified, directly or by reference. Use restricted records for sensitive material. Update the same topic as new evidence arrives and preserve earlier accounts where they explain changes.
+
 ### Atomicity rule
 
-A fact has one canonical home. Other DNA documents should reference that document rather than repeat its full content. For example:
+A fact has one canonical home. Link to that home at the point where a related note needs it. Name the relationship in the surrounding sentence so readers know what they’ll find when they follow the link.
 
-> The church's doctrinal position is maintained in `DNA-04-beliefs.md`; this ministry operates within that approved statement.
+For example, a Baptism note could link to Membership where the church connects the two. The Membership note can link back where it addresses baptism as part of joining. These are illustrative linking patterns. Use the relationships supported by the church’s own evidence.
+
+```markdown
+<!-- In beliefs/baptism.md -->
+See [how baptism relates to joining the church](../next-steps/membership.md#baptism-and-membership).
+
+<!-- In next-steps/membership.md -->
+See [the church’s teaching and practice on baptism](../beliefs/baptism.md).
+```
+
+Use relative Markdown links by default. Link to a heading when the reader needs one part of a longer note. Add a link in both directions when each link answers a useful question. Topic maps give each note a place in the library, and related notes can link across those branches. If a destination is uncovered, point to its real coverage or open-question entry until the note exists. When moving or renaming a note, check its incoming links and heading anchors.
 
 Public pages may repeat critical facts such as service times, address, and primary calls to action. That is presentation reuse, not a second canonical source.
 
-### When to split a DNA document
+### Topic maps and focused notes
 
-Split when a section:
+Use `03-dna/README.md` as the library’s topic map. A broader subject can have its own map with an overview, links to the church’s authoritative sources, and links to focused notes. For example, the Beliefs map points to Baptism and Communion. Sunday Worship and Membership can link back to those same notes where relevant.
 
-- has a different approver or maintenance owner;
-- changes on a different schedule;
-- is substantial enough to be reused independently;
-- would cause duplication elsewhere;
-- contains privacy restrictions different from the parent document.
+Give a subject its own note when it answers a distinct question, has a distinct meaning or practice, or provides a stable place for evidence to accumulate. Differences in ownership, update cadence, and access permissions are further reasons to separate topics. A note can start with one sourced fact and an open question. Its length reflects how much the church has shared so far.
 
-Ministries are the common example: maintain an index plus one DNA file per significant ministry.
+Keep coverage visible on the topic map by linking to the relevant coverage or open-question record. Distinguish topics with partial or missing evidence from practices the church has confirmed it does not offer. A thin note can reveal a useful follow-up. Put that question in the next conversation only when the answer matters to the church’s work or agreed page scope.
 
 **Gate 4:** content and theology owners approve the DNA library; all non-confirmed material remains visibly flagged or excluded.
 

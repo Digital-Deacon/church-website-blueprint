@@ -2,20 +2,24 @@
 
 ## DNA documents
 
-Create canonical internal documents only from confirmed evidence and recorded decisions.
+Create a living internal record for each subject from the original sources, the fact ledger, and recorded decisions. Use the ledger to trace and classify evidence. Read the original source passages to recover relevant material the ledger may have missed.
+
+Start from the [topic map](../../../playbook/README.md#topic-maps-and-focused-notes). Give distinct subjects a stable note even when only a little source material is available. Link related notes and use the existing coverage and open-question records to show what remains thin or unverified.
 
 Each DNA document must be:
 
 - atomic: one coherent subject;
 - canonical: the single authoritative home;
-- complete for its approved scope;
+- complete for its subject, including relevant material beyond the current website scope;
 - source-mapped;
 - owned and reviewable;
 - clear about public and private use.
 
-Distill the church’s confirmed point of view in recognizable language. Keep characteristic wording and distinctions where they carry meaning. Remove transcript filler and synthesize repeated answers, with source pointers for consequential claims.
+Organize what was said by meaning and topic. Preserve relevant factual detail, how things work, examples, reasons, exceptions, characteristic wording, and changes over time. Remove transcription artifacts, irrelevant detours, and true repetition. Use headings and cross-references to make a fuller record easy to navigate. Reserve audience selection and shortening for web copy.
 
-Reuse the relevant approved DNA for downstream work. Return to original material when evidence is new, disputed, or needs verification. Keep unresolved items in Open Questions. Reference related DNA documents instead of duplicating them.
+Keep confirmed material in the canonical account. Preserve relevant reported, pending, aspirational, and conflicting material with attribution and a visible status or a link to its exact record. Keep sensitive details in their authorized private records. Record source IDs and timestamps or document locations. Public-use approval remains separate from evidence that a person said something.
+
+Reuse the relevant approved DNA for downstream work. As new calls or documents arrive, update the same topic’s record and source map. Keep earlier accounts when they explain a change, flag contradictions for resolution, and put any needed decision or question in the existing project records. Use [contextual links between DNA notes](../../../playbook/README.md#atomicity-rule) where subjects depend on one another. Link directly to the source of truth using a relative Markdown path, and verify links when a note moves.
 
 ## Site strategy
 

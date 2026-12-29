@@ -15,7 +15,7 @@ A human usually leads and records the interview. Start processing when an author
 | Job | Ready when | Handoff and completion |
 |---|---|---|
 | Extract and assess gaps | Transcript or source is indexed and scope is known | Ledger with source locations, coverage updates, and a concise What We Heard + Open Questions. Every launch question has evidence, a follow-up, or a recorded scope decision. |
-| Distill DNA | Usable evidence exists for a topic | Source-mapped internal writing in the church’s voice, ready for the church to approve. Capture unavailable or disputed information in project records. |
+| Organize Church DNA | Usable evidence exists for a topic | Complete, source-mapped topic record in the church’s voice, with unresolved material clearly classified and later sources integrated. |
 | Plan and write | Relevant DNA and strategy are approved for the task | Page brief and source-mapped public copy, ready for the copy reviewer. Parallel page writers can use the same approved facts. |
 | Wireframe | Page job and representative draft copy are available | Editable mobile and desktop grayscale layouts with real copy, clear reading order, and the next action. Mark any copy or sections still under review. |
 | Apply brand and build | Layout, approved copy, brand direction, and platform access are available | Branded views and an authorized staging implementation, or an implementation-ready handoff when access is pending. Keep listing data in its maintained source where practical. |
@@ -46,7 +46,7 @@ No skill should rely only on chat memory. A project may span people, agents, and
 | `church-site-interview` | Discovery gaps exist | Prepare the next best conversation for the human facilitator | Conversation Brief + human-provided transcript |
 | `church-site-extract` | New transcript/source arrives | Convert evidence to atomic classified claims | Updated fact ledger |
 | `church-site-gaps` | After extraction | Update coverage and select the correct next action | What We Heard + gap report |
-| `church-site-dna` | Topic coverage sufficient | Build or update canonical DNA documents | DNA drafts + source maps |
+| `church-site-dna` | Topic coverage sufficient or new evidence arrives | Cross-check original sources against the ledger and build or update comprehensive canonical topic documents | DNA drafts + source maps |
 | `church-site-strategy` | DNA approved | Define audience, outcomes, sitemap, page jobs, and CTA | Strategy review packet |
 | `church-site-copy` | Page brief approved | Create source-faithful public copy | Page-copy review packet |
 | `church-site-wireframe` | Page job and representative copy ready | Arrange real copy in grayscale mobile and desktop layouts | Editable wireframes |

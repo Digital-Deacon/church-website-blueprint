@@ -45,7 +45,7 @@ Throughout the conversation distinguish:
 
 ## Extract evidence
 
-Break transcript content into atomic claims. Record claim, topic, status, public scope, source, owner, and notes.
+Break transcript content into atomic claims and record relevant context, examples, rationale, qualifications, and changes. Preserve material that may matter to the subject beyond the current website plan. Record claim, topic, status, public scope, source, owner, and notes. Use the [DNA topic map](../../../playbook/README.md#topic-maps-and-focused-notes) to give each distinct subject a stable home. Check sparse topics against the page templates after extraction to see whether the remaining gaps matter for the agreed scope.
 
 Statuses:
 

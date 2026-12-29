@@ -210,16 +210,19 @@ privacy: internal | mixed | public-source
 [What this document owns, and what belongs elsewhere.]
 
 ## Canonical content
-[Complete, organized account using only confirmed source material.]
+[Complete, organized account of all confirmed material relevant to this subject. Preserve reasons, examples, qualifications, and characteristic wording.]
 
 ## Operational details
 [Current processes, owners, systems, dates, or rules relevant to this subject.]
+
+## Reported, pending, or historical context
+[Relevant attributed positions, prior practices, aspirations, or contradictions, visibly classified. Link to the exact ledger or decision record where it holds the detail. Reference restricted material without copying it.]
 
 ## Public-use guidance
 [What may be published, what requires care, and what must remain private.]
 
 ## Related documents
-- [Reference other DNA documents instead of duplicating them.]
+- [Related topic](relative/path.md#relevant-heading) — [why this topic belongs in the reading path].
 
 ## Open questions
 - [NEEDS_CONFIRMATION / DECISION_REQUIRED items]
@@ -240,8 +243,8 @@ privacy: internal | mixed | public-source
 - Is it the single canonical home for that subject?
 - Is every factual statement sourced?
 - Are conflicting, aspirational, private, and undecided statements handled correctly?
-- Has filler been removed without changing meaning?
-- Are related subjects referenced instead of copied?
+- Has filler been removed while preserving all relevant context, examples, and exceptions, including details outside the current publishing scope?
+- Do related-subject links resolve and explain why the destination matters?
 - Is ownership and review cadence clear?
 - Can a page writer use it without returning to the raw transcript?
 
@@ -576,20 +579,21 @@ Do not write polished DNA documents or public copy yet.
 ## 12. Prompt — Fact ledger to DNA documents
 
 ```text
-Create atomic internal DNA documents from the approved fact ledger and supplied sources.
+Create atomic internal DNA documents by reading the supplied original sources alongside the fact ledger. Check for relevant passages missing from the ledger and add traceable claims as needed.
 
 RULES
 - Use CONFIRMED ledger items only in canonical content.
-- Preserve all relevant confirmed meaning. Write a clear internal account in language the church recognizes. Keep characteristic phrases and distinctions where they carry meaning. Remove conversational filler and duplication.
+- Preserve all relevant detail for the subject. Organize it under clear headings in language the church recognizes. Keep characteristic phrases, examples, rationales, practical details, and qualifications. Cut filler and true duplication. Leave audience selection and shortening to the public-copy step.
 - Do not add facts, interpretations, theological conclusions, promises, or strategy.
-- Give each subject one canonical home. In other documents, reference its DNA ID instead of repeating it.
-- Place NEEDS_CONFIRMATION, DECISION_REQUIRED, CONTRADICTED, and ASPIRATIONAL items in Open Questions, clearly labeled. Never blend them into the main narrative.
+- Give each subject one canonical home. In related documents, use a descriptive relative Markdown link where the reader needs that subject. Link back when that direction helps too.
+- Preserve relevant NEEDS_CONFIRMATION, DECISION_REQUIRED, CONTRADICTED, and ASPIRATIONAL material in labeled context or by exact reference. Put follow-up decisions and questions in the existing project records. Keep these items out of the confirmed account.
+- Update the existing topic as new evidence arrives. Keep useful earlier accounts and document what changed, when, and which source supports the change.
 - Exclude PRIVATE details from public-use guidance and explain the restriction without exposing unnecessary sensitive content.
 - Include a source map from substantive sections to ledger IDs and original source locations.
 - If there is insufficient information for a document, create a gap report rather than padding it.
 
 For each document use the supplied DNA template. Then provide:
-1. a proposed DNA index;
+1. a topic map linking existing and proposed subject notes, with pointers to coverage and open questions for thin topics;
 2. possible boundary/duplication problems;
 3. documents requiring specialist approval;
 4. unresolved questions that block website copy.
@@ -602,14 +606,14 @@ Audit this DNA library for source fidelity and atomicity.
 
 Check for:
 - unsupported factual claims;
-- dropped confirmed information;
+- relevant detail missing from either the fact ledger or DNA when compared with original sources;
 - duplicated canonical content;
 - contradictions hidden by smooth prose;
 - aspirations presented as current reality;
 - private information exposed;
 - theological paraphrases that exceed approved language;
 - missing owners, sources, or verification dates;
-- subjects that should be split or merged.
+- distinct subjects that lack a clear home, including thin topics that may reveal missing evidence.
 
 Return a table with severity, document, finding, evidence, and exact recommended correction. Do not rewrite the documents unless requested.
 ```
