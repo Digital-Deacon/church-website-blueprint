@@ -342,11 +342,19 @@ We're a small country church. Families and retirees from neighboring communities
 The church contact reviews this description when the congregation’s makeup changes.
 ```
 
-Keep the footnote markers visible so readers can follow the evidence. The description should stand on its own without requiring anyone to read the notes. If a sentence only explains who provided the information or how it was verified, move it to the notes.
+Keep the footnote markers visible so readers can follow the evidence. Review the description by itself: it should make sense to someone encountering those words on a church website, while retaining the full depth of the internal record. Move interview narration, editorial instructions, placeholders, verification tasks, and draft or approval status into Evidence, Review and Updates, metadata, or Open Questions. Keep real conditions and practical limits in the description when they change what a person should expect. If an unresolved claim cannot be stated accurately, leave that claim in the review notes and keep the supported description readable.
 
 For a fictional example, an interview note might read “The pastor said newcomers can join Wednesday Bible study at any time, including when the group is partway through a book.” The DNA can read “You’re welcome to join Wednesday Bible study at any point, even if the group is partway through a book.” Attach the interview reference to the sentence and retain its review status.
 
-Keep attribution in the prose when it changes the meaning. A leader’s proposed wording, a disputed date, or a recollection belongs in labeled context with the speaker identified. Draft DNA may sound like the church while still awaiting review and public-use approval.
+Write mission, vision, and values in the church’s voice. When the church has no formal statement and that fact matters, state it plainly and describe the church’s purpose from the evidence. Use an ordinary topic heading. Record the wording’s status in Review and Updates or document metadata, and record who supplied it in Evidence. Add a draft label outside the description only when it helps reviewers distinguish competing versions or avoid mistaking a proposal for an adopted statement.
+
+For example:
+
+> **Our mission**
+>
+> We don’t have a formal mission statement. Our mission is to share the gospel with our community and support one another.
+
+Use a separate labeled account for a disputed claim or a personal recollection when identifying the speaker is part of the meaning. Keep prospective aims in language that conveys what the church hopes to do. Draft wording stays out of approved public copy until reviewed.
 
 ### Evidence citations in Church DNA
 

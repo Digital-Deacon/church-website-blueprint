@@ -208,6 +208,9 @@ privacy: internal | mixed | public-source
 
 [Write the full description in the church’s voice. Keep the reasons, examples, qualifications, and distinctive wording supplied by the church. Use descriptive subheadings for practical details as needed. Attach visible footnote markers directly to the sentences or paragraphs they support.]
 
+## Mission, vision, or values
+[Optional. Describe the church’s purpose in its own voice. State plainly that there is no formal statement when supported and relevant. Attach an evidence marker. Record any proposed wording status and review needs separately in Review and Updates or metadata, and who supplied it in Evidence.]
+
 ## Evidence
 [Use footnotes or a claim-level source map. Link directly to the exact passage when possible. Otherwise link to the source file and provide a precise locator: speaker and elapsed timestamp for a transcript, page and heading for a document, or a short searchable phrase where useful. Add the exact ledger claim ID when available. An exact ledger entry can serve as the citation when it contains the original locator. Keep commentary about how the information was gathered here.]
 
@@ -226,7 +229,7 @@ privacy: internal | mixed | public-source
 
 - Does the document cover one coherent subject?
 - Is it the single canonical home for that subject?
-- Does the description read as the church describing itself, with visible markers linking to separate evidence? Move standalone source and process sentences into source or review notes. Preserve attribution only when needed to distinguish an unresolved, proposed, or personal account in labeled context.
+- Would the description make sense if someone encountered it on the church website? Move placeholder text, source commentary, verification tasks, and approval caveats to the appropriate notes. Keep substantive conditions in the description. Do the visible markers link to separate evidence? Move standalone source and process sentences into source or review notes. Do mission, vision, and values also read in the church’s voice, with any draft status recorded separately? Keep accounts of disputed facts and personal recollections attributed where needed.
 - Can a reader follow each citation directly to the evidence or retrieve it from the linked file using the exact timestamp, page, heading, search phrase, or ledger claim ID? Replace any citation that sends the reader to search for a topic.
 - Are conflicting, aspirational, private, and undecided statements handled correctly?
 - Has filler been removed while preserving all relevant context, examples, and exceptions, including details outside the current publishing scope?
@@ -575,7 +578,7 @@ RULES
 - Preserve relevant NEEDS_CONFIRMATION, DECISION_REQUIRED, CONTRADICTED, and ASPIRATIONAL material in labeled context or by exact reference. Put follow-up decisions and questions in the existing project records. Keep these items out of the confirmed account.
 - Update the existing topic as new evidence arrives. Keep useful earlier accounts and document what changed, when, and which source supports the change.
 - Exclude PRIVATE details from public-use guidance and explain the restriction without exposing unnecessary sensitive content.
-- Use direct church-voice prose in canonical and operational sections. Move all source commentary to footnotes or a claim-level source map with exact original locators or exact ledger entries that carry them. Include both when available. Anchor markers to the substantive church description. A sentence such as “This reflects the pastor’s observations” belongs in the note even if the sentence itself has a footnote. Keep attribution in labeled material when it distinguishes a recollection, proposed wording, or a disputed account.
+- Use direct church-voice prose in canonical and operational sections. Move all source commentary to footnotes or a claim-level source map with exact original locators or exact ledger entries that carry them. Include both when available. Anchor markers to the substantive church description. A sentence such as “This reflects the pastor’s observations” belongs in the note even if the sentence itself has a footnote. Ghostwrite mission, vision, and values in the church’s voice. Distinguish an adopted statement from a description of the church’s purpose where it matters. Keep status in Review and Updates or metadata and the proposer in Evidence. Retain speaker attribution in labeled context for personal recollections and disputed claims when it affects meaning.
 - If there is insufficient information for a document, create a gap report rather than padding it.
 
 For each document use the supplied DNA template. Then provide:
@@ -592,7 +595,8 @@ Audit this DNA library for source fidelity and atomicity.
 
 Check for:
 - unsupported factual claims;
-- interview narration or standalone evidence commentary in canonical prose, including sentences already carrying a footnote;
+- interview narration, standalone evidence commentary, draft or approval caveats, placeholders, and editorial or verification instructions inside descriptive prose;
+- passages that would sound like internal notes if read on their own by a website visitor;
 - relevant detail missing from either the fact ledger or DNA when compared with original sources;
 - duplicated canonical content;
 - contradictions hidden by smooth prose;

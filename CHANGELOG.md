@@ -8,6 +8,8 @@ The project follows semantic versioning.
 
 ### Added
 
+- Clarified that draft mission, vision, and values also use the church’s voice, with ordinary topic headings and any review status kept separately. Added a standalone read-through to catch placeholder and approval language in DNA descriptions.
+
 - Clarified that Church DNA should read in the church’s voice, with source and approval commentary separate from the description, and standardized exact evidence citations.
 
 - Made topic maps and focused notes the default Church DNA structure, with sparse evidence visible as a coverage signal and contextual Markdown links between related notes.
