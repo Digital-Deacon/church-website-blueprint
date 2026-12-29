@@ -206,31 +206,16 @@ privacy: internal | mixed | public-source
 
 # [Title]
 
-## Purpose and boundary
-[What this document owns, and what belongs elsewhere.]
+[Write the full description in the church’s voice. Keep the reasons, examples, qualifications, and distinctive wording supplied by the church. Use descriptive subheadings for practical details as needed. Attach visible footnote markers directly to the sentences or paragraphs they support.]
 
-## Canonical content
-[Ghostwrite a complete, organized account of the confirmed material in the church’s own voice. State the facts and practices directly. Preserve reasons, examples, qualifications, and characteristic wording. Put evidence pointers in footnotes or the source map.]
+## Evidence
+[Use footnotes or a claim-level source map. Link directly to the exact passage when possible. Otherwise link to the source file and provide a precise locator: speaker and elapsed timestamp for a transcript, page and heading for a document, or a short searchable phrase where useful. Add the exact ledger claim ID when available. An exact ledger entry can serve as the citation when it contains the original locator. Keep commentary about how the information was gathered here.]
 
-## Operational details
-[Current processes, owners, systems, dates, or rules relevant to this subject.]
-
-## Reported, pending, or historical context
-[Relevant attributed positions, prior practices, aspirations, or contradictions, visibly classified. Link to the exact ledger or decision record where it holds the detail. Reference restricted material without copying it.]
-
-## Public-use guidance
-[What may be published, what requires care, and what must remain private.]
+## Review and updates
+[Optional. Note what needs confirmation, who can confirm it, what may be published, and when to revisit the note. Keep relevant reported, unresolved, or historical context visibly classified here or in a separate labeled section. Link to Open Questions and restricted records as appropriate.]
 
 ## Related documents
-- [Related topic](relative/path.md#relevant-heading) — [why this topic belongs in the reading path].
-
-## Open questions
-- [NEEDS_CONFIRMATION / DECISION_REQUIRED items]
-
-## Source map
-| Section/claim | Ledger IDs | Source notes |
-|---|---|---|
-| [Claim] | F-0001, F-0002 | [Transcript timestamps or documents] |
+[Optional. Link to the notes that own related subjects.]
 
 ## Change log
 | Date | Change | Approved by |
@@ -241,8 +226,8 @@ privacy: internal | mixed | public-source
 
 - Does the document cover one coherent subject?
 - Is it the single canonical home for that subject?
-- Does the canonical account sound like the church speaking directly, with evidence in footnotes or the source map and attribution in the prose where it affects meaning?
-- Is every factual statement sourced?
+- Does the description read as the church describing itself, with visible markers linking to separate evidence? Move standalone source and process sentences into source or review notes. Preserve attribution only when needed to distinguish an unresolved, proposed, or personal account in labeled context.
+- Can a reader follow each citation directly to the evidence or retrieve it from the linked file using the exact timestamp, page, heading, search phrase, or ledger claim ID? Replace any citation that sends the reader to search for a topic.
 - Are conflicting, aspirational, private, and undecided statements handled correctly?
 - Has filler been removed while preserving all relevant context, examples, and exceptions, including details outside the current publishing scope?
 - Do related-subject links resolve and explain why the destination matters?
@@ -590,7 +575,7 @@ RULES
 - Preserve relevant NEEDS_CONFIRMATION, DECISION_REQUIRED, CONTRADICTED, and ASPIRATIONAL material in labeled context or by exact reference. Put follow-up decisions and questions in the existing project records. Keep these items out of the confirmed account.
 - Update the existing topic as new evidence arrives. Keep useful earlier accounts and document what changed, when, and which source supports the change.
 - Exclude PRIVATE details from public-use guidance and explain the restriction without exposing unnecessary sensitive content.
-- Use direct church-voice prose in canonical and operational sections. Move routine speaker attribution to footnotes or a claim-level source map with ledger IDs and exact source locations. Keep attribution in labeled material when it distinguishes a recollection, proposed wording, or a disputed account.
+- Use direct church-voice prose in canonical and operational sections. Move all source commentary to footnotes or a claim-level source map with exact original locators or exact ledger entries that carry them. Include both when available. Anchor markers to the substantive church description. A sentence such as “This reflects the pastor’s observations” belongs in the note even if the sentence itself has a footnote. Keep attribution in labeled material when it distinguishes a recollection, proposed wording, or a disputed account.
 - If there is insufficient information for a document, create a gap report rather than padding it.
 
 For each document use the supplied DNA template. Then provide:
@@ -607,7 +592,7 @@ Audit this DNA library for source fidelity and atomicity.
 
 Check for:
 - unsupported factual claims;
-- canonical statements written as interview narration when a source note can carry the attribution;
+- interview narration or standalone evidence commentary in canonical prose, including sentences already carrying a footnote;
 - relevant detail missing from either the fact ledger or DNA when compared with original sources;
 - duplicated canonical content;
 - contradictions hidden by smooth prose;

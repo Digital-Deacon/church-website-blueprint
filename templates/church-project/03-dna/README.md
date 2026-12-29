@@ -2,7 +2,7 @@
 
 DNA documents are canonical, atomic, internal, source-faithful, and reusable. Each subject has one authoritative home. Organize all relevant source material here, including details beyond current website scope. Keep attributed context, rationale, examples, conditions, and changes with precise source pointers. Label unresolved material and link restricted records as appropriate. Update the same topic when new evidence arrives. Other documents reference it rather than duplicating it.
 
-Ghostwrite confirmed facts, beliefs, and practices in the church’s voice. Keep routine speaker attribution in footnotes or the source map. Attribute proposals, disputed accounts, and personal recollections wherever the distinction matters.
+Ghostwrite confirmed facts, beliefs, and practices in the church’s voice. Keep speaker attribution and explanations of how we know something in footnotes or the source map. Attach the marker directly to the description. Cite the source ID and exact passage, or cite the exact fact-ledger claim when it gives that passage. Link straight to the passage or ledger entry when possible. Otherwise give the linked file and a precise locator: speaker and elapsed timestamp for a call, page or heading for a document, or a short searchable phrase where helpful. Put approval commentary in a separate review section. Attribute proposals, disputed accounts, and personal recollections wherever the distinction matters.
 
 Use the DNA template supplied by the Church Website Blueprint. Record owner, approver, sources, status, review cadence, open questions, and change history.
 

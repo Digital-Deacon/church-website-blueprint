@@ -324,11 +324,44 @@ Review the source passages alongside the ledger. Check that explanations, exampl
 
 ### Write in the church’s voice
 
-Write the canonical account as if ghostwriting for the church. State what it is, believes, and does directly. Keep the conditions and exceptions that make the statement accurate. Use a footnote or a source map for the speaker, original wording when useful, ledger ID, and exact source location.
+Write the canonical account as if ghostwriting for the church. State what it is, believes, and does directly. Keep the conditions and exceptions that make the statement accurate. Use a footnote or a source map for the speaker, original wording when useful, ledger ID, and exact source location. Attach the marker directly to the description. A separate sentence such as “These descriptions reflect the pastor’s observations of the congregation” belongs in the source note. Use a separate review section for approval status.
+
+Start with the topic heading and the full description. Add descriptive subheadings where they help readers navigate. Put evidence after the description, with a visible callout on the sentence or paragraph it supports. Add a separate review section when there is something to verify, approve, or update. A fictional note could read:
+
+```markdown
+# Our Congregation
+
+We're a small country church. Families and retirees from neighboring communities worship with us, and people come from a range of church backgrounds.[^community]
+
+## Evidence
+
+[^community]: [S02 · Discovery transcript](../01-sources/transcripts/S02.md) · Pastor · 00:12:40–00:13:18 elapsed · “families and retirees” · F12.
+
+## Review and updates
+
+The church contact reviews this description when the congregation’s makeup changes.
+```
+
+Keep the footnote markers visible so readers can follow the evidence. The description should stand on its own without requiring anyone to read the notes. If a sentence only explains who provided the information or how it was verified, move it to the notes.
 
 For a fictional example, an interview note might read “The pastor said newcomers can join Wednesday Bible study at any time, including when the group is partway through a book.” The DNA can read “You’re welcome to join Wednesday Bible study at any point, even if the group is partway through a book.” Attach the interview reference to the sentence and retain its review status.
 
 Keep attribution in the prose when it changes the meaning. A leader’s proposed wording, a disputed date, or a recollection belongs in labeled context with the speaker identified. Draft DNA may sound like the church while still awaiting review and public-use approval.
+
+### Evidence citations in Church DNA
+
+Attach each citation to the sentence or group of sentences it supports. Link to the exact supporting passage or ledger entry when a stable anchor exists. If the file has no usable anchor, link to the file and give a locator that lets a reader jump or search directly to the passage. For a transcript, use a narrow elapsed timestamp or range and the speaker. Add a short searchable phrase when timestamps are missing, imprecise, or difficult to navigate. For a document, use a page, heading, paragraph, or short searchable phrase as needed. Use actual anchors from the destination.
+
+A citation such as “Pastor’s observations from discovery. See the congregation entries in the fact ledger” leaves the reader to find the evidence again. Cite the exact claim ID with a link to its entry when available, or cite the original passage. A brief search cue is enough when it helps; the source text stays in its original file.
+
+| Evidence used | What to cite | Example notation |
+|---|---|---|
+| Interview or call | Link to the passage or transcript, source ID, speaker, elapsed timestamp or range, and short search cue when useful | `S02 · Pastor · 00:12:40–00:13:18 elapsed · “families and retirees”` |
+| Supplied document | Source ID, document title or link, and page, heading, paragraph, or position | `S05 · Statement of Faith · p. 2, “Baptism,” paragraph 1` |
+| Other resource | Source ID, exact item or link, and the part that supports the claim | `S09 · Sunday bulletin, June 7 · “This Week,” Wednesday entry` |
+| Fact ledger | Exact claim ID and a direct link to the entry when available; otherwise link to the ledger and give the exact ID to search | `Fact ledger · F12` |
+
+Prefer the original locator. Add the exact ledger ID when one exists so an editor can see the claim’s verification and publication status. Citing the ledger alone is sufficient when the exact entry contains the precise path back to the original evidence. If several passages support different parts of a paragraph, cite each at the relevant statement. Keep protected source references in the authorized project workspace. During review, follow the citation and check that it retrieves the supporting passage or exact ledger claim without another topic search.
 
 ### Atomicity rule
 

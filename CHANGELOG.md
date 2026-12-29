@@ -8,7 +8,7 @@ The project follows semantic versioning.
 
 ### Added
 
-- Clarified that Church DNA should read in the church’s voice, with routine attribution in footnotes or source maps.
+- Clarified that Church DNA should read in the church’s voice, with source and approval commentary separate from the description, and standardized exact evidence citations.
 
 - Made topic maps and focused notes the default Church DNA structure, with sparse evidence visible as a coverage signal and contextual Markdown links between related notes.
 
