@@ -95,3 +95,9 @@ Use the church’s actual care process and avoid asking for sensitive details on
 For a church with a membership process, use **Explore membership** · Come to [class or conversation] to learn [what it covers]. **[See the next date / Ask about membership]** → [actual first step].
 
 Apply the same pattern to a real group signup, Bible study, or ministry opportunity when it serves a distinct action. Before publishing, follow every destination and confirm that a person, form, or service can receive the request. See the [filled Diakonos example](example.json).
+
+## Finished wireframe
+
+For a long grouped page, give visitors an early route to each group, especially prayer and pastoral care. Verify each action’s recipient and follow-through. A distinct email subject only helps when someone monitors and routes that inbox.
+
+When the page offers enough choices to benefit from sections, group them by what the visitor is looking for, as in the Diakonos example. Keep the cards within a group distinct. A first decision to follow Christ, returning to faith, and baptism each need their own language and destination. Keep a direct route to pastoral care and a general office contact for people unsure how to start.

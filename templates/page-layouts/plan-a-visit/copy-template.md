@@ -149,3 +149,7 @@ Use gathering schedule and family arrival instructions from approved Church DNA 
 - **[End time or transition]** · [Pickup, dismissal, or where to meet someone].
 
 Use a timeline when the order changes what visitors need to do. Identify the gathering if the timeline applies to only one service.
+
+## Finished wireframe
+
+Describe the worship sequence in one paragraph and name what changes between gatherings. Give families a section of their own. Make it easy to see whether children can stay in worship, who can use the nursery, and how check-in and pickup work. When linking to that section from Home, assign its group a stable section ID such as `visit-families` in the layout data.

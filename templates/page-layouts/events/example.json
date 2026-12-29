@@ -1,13 +1,62 @@
 {
   "church": "Diakonos Church",
   "title": "Events",
-  "intro": "Join us for Sunday worship, drop into Wednesday Bible study, or find a date for an upcoming gathering.",
+  "intro": "See which gatherings are coming up, when to arrive, and how to take part.",
   "calendar": {
-    "text": "See all public gatherings, including recurring events and any schedule changes.",
+    "text": "For additional dates and schedule changes, check the full calendar.",
     "link": {
       "label": "View the full calendar",
       "url": "https://example.org/diakonos/calendar"
-    }
+    },
+    "heading": "Selected January dates",
+    "items": [
+      {
+        "date": "2027-01-06",
+        "day": "Wed, Jan 6",
+        "time": "6:30 p.m.",
+        "link": {
+          "label": "Bible study",
+          "url": "#wednesday-study"
+        }
+      },
+      {
+        "date": "2027-01-10",
+        "day": "Sun, Jan 10",
+        "time": "9 and 11 a.m.",
+        "link": {
+          "label": "Sunday worship",
+          "url": "#sunday-worship"
+        }
+      },
+      {
+        "date": "2027-01-10",
+        "day": "Sun, Jan 10",
+        "time": "12:15 p.m.",
+        "link": {
+          "label": "Lunch for newcomers",
+          "url": "#newcomer-lunch"
+        }
+      },
+      {
+        "date": "2027-01-13",
+        "day": "Wed, Jan 13",
+        "time": "6:30 p.m.",
+        "link": {
+          "label": "Bible study",
+          "url": "#wednesday-study"
+        }
+      },
+      {
+        "date": "2027-01-17",
+        "day": "Sun, Jan 17",
+        "time": "Before both services",
+        "link": {
+          "label": "Neighborhood pantry collection",
+          "url": "#pantry-collection"
+        }
+      }
+    ],
+    "jumpLabel": "See selected January dates"
   },
   "events": [
     {
@@ -16,11 +65,12 @@
       "day": "Sunday, January 10",
       "time": "12:15–1:15 p.m.",
       "location": "Fellowship hall",
-      "text": "Meet a few people over lunch and ask questions about Diakonos. Lunch is free. RSVP by Friday so we know how many seats to set.",
+      "text": "New to Diakonos? Meet a few people over a free lunch and bring your questions. RSVP by Friday, January 8.",
       "link": {
         "label": "RSVP for lunch",
         "url": "https://example.org/diakonos/newcomer-lunch"
-      }
+      },
+      "id": "newcomer-lunch"
     },
     {
       "title": "Neighborhood pantry collection",
@@ -28,11 +78,7 @@
       "day": "Sunday, January 17",
       "time": "Before both services",
       "location": "Church entry",
-      "text": "Bring unopened shelf-stable groceries to the collection table if you would like to contribute.",
-      "link": {
-        "label": "See how to serve",
-        "url": "connect.html"
-      },
+      "text": "Bring unopened, shelf-stable groceries to the collection table.",
       "id": "pantry-collection"
     }
   ],
@@ -56,7 +102,7 @@
         "text": "Adults can drop in. Meet in the community room and read and discuss a passage together.",
         "link": {
           "label": "Ask about Bible study",
-          "url": "contact.html"
+          "url": "mailto:hello@example.org?subject=Wednesday%20Bible%20study"
         }
       }
     ]

@@ -1,33 +1,31 @@
 {
   "church": "Diakonos Church",
   "title": "Watch and listen",
-  "intro": "Watch Sunday worship live, catch up on a full service, or listen to a sermon.",
+  "intro": "Watch a Sunday gathering, catch up on a sermon, or listen in your podcast app.",
   "live": {
-    "heading": "Sunday livestream",
+    "heading": "Watch Sunday worship live",
     "time": "Sundays at 11 a.m. Central",
-    "text": "The 11 a.m. service is streamed in full. Between services, watch the latest replay below.",
     "link": {
-      "label": "Watch live",
+      "label": "Open the livestream page",
       "url": "live.html"
     }
   },
   "featured": {
     "title": "A table with room",
-    "format": "Full service replay",
     "date": "December 20, 2026",
-    "text": "Includes singing and prayer from Sunday’s 11 a.m. gathering. Morgan Reed teaches on Jesus’ story of the great banquet.",
+    "text": "The 11 a.m. gathering includes worship music and prayer. Morgan Reed teaches on Jesus’ parable of the great banquet.",
     "link": {
       "label": "Watch the full service",
       "url": "https://example.org/diakonos/replay"
     },
     "speaker": "Morgan Reed",
     "scripture": "Luke 14:15–24",
-    "duration": "62 min"
+    "duration": "62 min",
+    "heading": "Latest full service"
   },
   "library": [
     {
       "title": "Full services",
-      "text": "Find past recordings of entire worship gatherings.",
       "link": {
         "label": "Browse service replays",
         "url": "https://example.org/diakonos/services"
@@ -35,15 +33,17 @@
     },
     {
       "title": "Sermon videos",
-      "text": "Find sermon videos by series. Each entry lists the speaker, Scripture, and date.",
       "link": {
-        "label": "Browse messages",
+        "label": "See recent sermons",
+        "url": "#watch-recordings"
+      },
+      "fallbackLink": {
+        "label": "Browse all sermon videos",
         "url": "https://example.org/diakonos/messages"
       }
     },
     {
       "title": "Sermon audio",
-      "text": "Listen to the Sunday sermon audio in your podcast app.",
       "link": {
         "label": "Follow the podcast",
         "url": "https://example.org/diakonos/podcast"
@@ -52,7 +52,7 @@
   ],
   "next": {
     "heading": "Join us in person",
-    "text": "See worship times, directions, and what to expect before you come.",
+    "text": "Find Sunday times, directions, and what to expect.",
     "link": {
       "label": "Plan a visit",
       "url": "visit.html"
@@ -60,10 +60,52 @@
   },
   "prayer": {
     "heading": "Would you like prayer?",
-    "text": "Ask the church office to connect you with someone to pray with.",
+    "text": "Share how the church can pray for you.",
     "link": {
-      "label": "Ask about prayer",
-      "url": "mailto:hello@example.org?subject=Prayer"
+      "label": "Request prayer",
+      "url": "mailto:prayer@example.org?subject=Prayer%20request"
     }
+  },
+  "recordings": {
+    "heading": "Recent sermons",
+    "link": {
+      "label": "Browse all sermon videos",
+      "url": "https://example.org/diakonos/messages"
+    },
+    "items": [
+      {
+        "title": "A table with room",
+        "date": "December 20, 2026",
+        "speaker": "Morgan Reed",
+        "scripture": "Luke 14:15–24",
+        "duration": "26 min",
+        "link": {
+          "label": "Watch the sermon",
+          "url": "https://example.org/diakonos/messages/a-table-with-room"
+        }
+      },
+      {
+        "title": "Peace for the waiting",
+        "date": "December 13, 2026",
+        "speaker": "Morgan Reed",
+        "scripture": "Luke 2:22–38",
+        "duration": "31 min",
+        "link": {
+          "label": "Watch the sermon",
+          "url": "https://example.org/diakonos/messages/peace-for-the-waiting"
+        }
+      },
+      {
+        "title": "A song of hope",
+        "date": "December 6, 2026",
+        "speaker": "Morgan Reed",
+        "scripture": "Luke 1:46–55",
+        "duration": "28 min",
+        "link": {
+          "label": "Watch the sermon",
+          "url": "https://example.org/diakonos/messages/a-song-of-hope"
+        }
+      }
+    ]
   }
 }

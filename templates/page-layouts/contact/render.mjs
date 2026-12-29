@@ -11,6 +11,10 @@ const page = JSON.parse(await readFile(inputPath, "utf8"));
 const css = await readFile(new URL("./layout.css", import.meta.url), "utf8");
 const action = (link) => `<a href="${linkTarget(link.url)}">${escape(link.label)}</a>`;
 
+const hours = page.office ? `<div class="contact-availability">
+  <h3>${escape(page.officeHeading ?? "Office hours")}</h3><p>${escape(page.office)}</p>
+</div>` : "";
+
 const body = `<main id="main" class="contact-flow">
   <header class="contact-intro">
     <h1>${escape(page.heading)}</h1>
@@ -21,23 +25,27 @@ const body = `<main id="main" class="contact-flow">
       <h2 id="contact-channels">${escape(page.channelsHeading ?? "Get in touch")}</h2>
       <dl>${page.channels.map(({ label, value, url }) => `<div>
         <dt>${escape(label)}</dt><dd><a href="${linkTarget(url)}">${escape(value)}</a></dd></div>`).join("")}</dl>
-      ${page.office ? `<p>${escape(page.office)}</p>` : ""}
+      ${page.location ? "" : hours}
       ${page.reply ? `<p class="contact-reply">${escape(page.reply)}</p>` : ""}
     </section>
     ${page.location ? `<section class="contact-location" aria-labelledby="contact-place">
-      <h2 id="contact-place">Find us</h2>
+      <h2 id="contact-place">${escape(page.location.heading ?? "Find us")}</h2>
       <address>${page.location.address.map(escape).join("<br>")}</address>
       ${page.location.note ? `<p>${escape(page.location.note)}</p>` : ""}
+      ${hours}
       ${page.location.directions ? action(page.location.directions) : ""}
       ${page.location.mailingAddress?.length ? `<h3>Mailing address</h3><address>${page.location.mailingAddress.map(escape).join("<br>")}</address>` : ""}
     </section>` : ""}
   </div>
-  ${page.routes?.length ? `<section class="contact-routes" aria-labelledby="contact-routes">
-    <h2 id="contact-routes">Find the right next step</h2>
-    <div class="contact-choices">${page.routes.map(({ heading, text, link }) => `<section>
-      <h3>${escape(heading)}</h3><p>${escape(text)}</p>${action(link)}
-    </section>`).join("")}</div>
-  </section>` : ""}
+  ${page.routes?.length ? `<div class="contact-routes">${page.routes.map(({ heading, text, link }, index) => `
+    <section aria-labelledby="contact-route-${index}">
+      <div>
+        <h2 id="contact-route-${index}">${escape(heading)}</h2>
+        ${text ? `<p>${escape(text)}</p>` : ""}
+      </div>
+      ${action(link)}
+    </section>`).join("")}
+  </div>` : ""}
 </main>`;
 
 await writeFile(outputPath, renderPage({ page, css, body }), { flag: "wx" });

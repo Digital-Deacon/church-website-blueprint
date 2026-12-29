@@ -17,10 +17,6 @@ const body = `<main id="main" class="home-flow">
     <header class="home-intro">
       <h1>${escape(page.heading)}</h1>
       <p>${escape(page.intro)}</p>
-      <div class="home-actions">
-        ${page.visit ? action(page.visit, "home-primary") : ""}
-        ${page.watch ? action(page.watch) : ""}
-      </div>
     </header>
     <section class="home-schedule" aria-labelledby="home-schedule">
       <div>
@@ -28,6 +24,10 @@ const body = `<main id="main" class="home-flow">
         <ul>${page.gatherings.map((time) => `<li>${escape(time)}</li>`).join("")}</ul>
       </div>
       <address>${page.address.map(escape).join("<br>")}${page.directions ? `<br>${action(page.directions)}` : ""}</address>
+      ${page.visit || page.watch ? `<div class="home-actions">
+        ${page.visit ? action(page.visit, "home-primary") : ""}
+        ${page.watch ? action(page.watch) : ""}
+      </div>` : ""}
     </section>
     ${page.image?.src ? `<figure class="home-image"><img src="${linkTarget(page.image.src)}" alt="${escape(page.image.alt)}"></figure>` : ""}
   </div>
@@ -35,15 +35,15 @@ const body = `<main id="main" class="home-flow">
     <h2 id="home-identity">${escape(page.identity.heading)}</h2>
     <div><p>${escape(page.identity.text)}</p>${page.identity.link ? action(page.identity.link) : ""}</div>
   </section>` : ""}
+  ${page.feature ? `<section class="home-section home-feature" aria-labelledby="home-feature">
+    <h2 id="home-feature">${escape(page.feature.heading)}</h2>
+    <div><p>${escape(page.feature.text)}</p>${action(page.feature.link)}</div>
+  </section>` : ""}
   ${page.paths?.length ? `<section class="home-section" aria-labelledby="home-links">
     <h2 id="home-links">Explore the church</h2>
     <div class="home-paths">${page.paths.map(({ heading, text, link }) => `<section>
       <h3>${escape(heading)}</h3><p>${escape(text)}</p>${action(link)}
     </section>`).join("")}</div>
-  </section>` : ""}
-  ${page.feature ? `<section class="home-section home-feature" aria-labelledby="home-feature">
-    <h2 id="home-feature">${escape(page.feature.heading)}</h2>
-    <div><p>${escape(page.feature.text)}</p>${action(page.feature.link, "home-primary")}</div>
   </section>` : ""}
 </main>`;
 

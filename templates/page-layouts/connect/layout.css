@@ -33,12 +33,19 @@
 .connect-help p { color: inherit; }
 .connect-help a:focus-visible { outline-color: currentColor; }
 
+.connect-paths {
+  display: grid;
+  align-items: start;
+  gap: 1rem clamp(1.5rem, 4vw, 3rem);
+  border-top: 1px solid var(--page-line);
+  padding-top: clamp(1rem, 3vw, 1.75rem);
+}
 .connect-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
   padding: 0;
-  margin: 1.25rem 0 0;
+  margin: 0;
   list-style: none;
 }
 .connect-card {
@@ -47,16 +54,19 @@
   flex-direction: column;
   align-items: flex-start;
   min-width: 0;
-  padding: clamp(1.2rem, 3vw, 1.6rem);
+  padding: clamp(.9rem, 2vw, 1.35rem);
   border: 1px solid var(--page-line);
   border-radius: var(--page-radius);
   background: var(--page-surface);
 }
-.connect-card p { margin-bottom: 1rem; }
+.connect-card p { margin-bottom: .5rem; }
+@media (max-width: 36rem) {
+  .connect-grid { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
+}
 .connect-link, .connect-card-link {
   display: inline-flex;
   align-items: center;
-  gap: .6rem;
+  min-height: 2.75rem;
   color: inherit;
   font-weight: 650;
   text-underline-offset: .2em;
@@ -71,5 +81,15 @@
 .connect-card:focus-within { outline: 2px solid var(--page-ink); outline-offset: 3px; }
 .connect-card:hover .connect-card-link { text-decoration-thickness: 2px; }
 @media (min-width: 46rem) {
+  .connect-paths { grid-template-columns: minmax(10rem, 1fr) minmax(0, 3fr); }
   .connect-help { grid-template-columns: minmax(0, 1fr) auto; }
+}
+@media (min-width: 64rem) {
+  .connect-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.connect-jumps ul { display: flex; flex-wrap: wrap; column-gap: 1.25rem; list-style: none; margin: .85rem 0 0; padding: 0; }
+@media (max-width: 36rem) {
+  .connect-flow { gap: 1.8rem; }
+  .connect-card { padding-block: .65rem; }
 }

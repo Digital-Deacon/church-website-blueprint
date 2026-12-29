@@ -26,7 +26,7 @@ Use approved Church DNA and verified media destinations to fill the blanks. Star
 
 *Show Live now only when a trusted signal supplies that state. Between broadcasts, offer a playable replay. Include an off-air fallback or direct provider link if the platform supports it.*
 
-### Latest recording
+### [Latest full service / Latest sermon]
 
 > **[Message or service title]**  
 > [Speaker, if appropriate] · [Date] · [Full service / Sermon / Audio message]  
@@ -35,7 +35,7 @@ Use approved Church DNA and verified media destinations to fill the blanks. Star
 
 *For a recordings-first site, this can be the opening feature. Label the format according to what viewers will actually get.*
 
-### More to watch or listen to
+### Browse by format
 
 **Full replays**
 
@@ -44,15 +44,14 @@ Use approved Church DNA and verified media destinations to fill the blanks. Star
 
 **Messages and series**
 
-> Find [recent sermons / current series] by [supported categories such as series, Scripture, or speaker].  
-> [Browse messages or series] → [maintained archive]
+> [See recent sermons / Browse sermon videos] → [on-page list or maintained archive]
 
 **Podcast**
 
 > Listen to [what the podcast actually publishes]. [Mention its current cadence only if verified.]  
 > [Follow the podcast in relevant app] → [approved feed or app destination]
 
-*Combine archive options when they point to the same library. Drop formats and filters the archive does not support.*
+*Use image or description space for information that changes a choice. A named destination is sufficient for familiar formats. Show the title, timing, and actual playback action on each sermon entry so the list works by itself.*
 
 ### Connect or visit
 
@@ -79,3 +78,9 @@ Use recording metadata and playback links from approved Church DNA or current op
 [Speaker and Scripture, if supplied]. [One sentence about what the recording covers.] **[Watch / Listen]** → [specific recording].
 
 Keep a replay reachable between streams. Label browsing links by format and add filters only when the archive has reliable metadata.
+
+## Finished wireframe
+
+If the recent sermons section is omitted, use a maintained archive link. In the renderer, a format entry can provide a `fallbackLink` for its local `#watch-recordings` action. Omit that action when neither destination is available.
+
+When the church has a maintained archive, show a few actual recent recordings in the wireframe with title, date, format, and any reliable speaker, Scripture, or runtime. Use separate playback links and a route to browse the rest.

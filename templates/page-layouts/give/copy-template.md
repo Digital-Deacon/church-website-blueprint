@@ -1,14 +1,12 @@
 # Give copy template
 
-Choose the variant that matches how people can give today. Verify the primary destination with the church and verify any published address, recipient, fund wording, or contact. Keep payment collection with the authorized giving provider.
+This page helps someone give to the church and understand what their gift supports. Choose the variant that matches how people can give to the church today. Verify the primary destination with the church and verify any published address, recipient, fund wording, or contact. Keep payment collection with the authorized giving provider.
 
 ## Page copy to fill in
 
-### Give
+### Give to [church name]
 
-> Your gifts support [specific verified ministry, church operations, or local work].
-
-*One sentence can explain the purpose. If the church has approved more context, use a short paragraph under “What your giving supports.”*
+*Use the page heading to name the recipient. Add an opening sentence only when it adds information someone needs before choosing a giving method. Use the purpose section to describe what gifts support.*
 
 ### [Give online / Ways to give]
 
@@ -16,7 +14,7 @@ Choose the variant that matches how people can give today. Verify the primary de
 
 > Give through [provider or church portal name]. [One-time gifts / one-time and recurring gifts] are available.
 
-**Give online** → [verified giving destination]
+**[Give online / Give to church name]** → [verified church giving destination]
 
 **Giving account link, when the provider supports it**
 
@@ -40,7 +38,9 @@ Use only supported methods and keep instructions close to their heading.
 
 **By mail**
 
-> Make your check payable to [approved legal payee]. Send it to [verified mailing address]. [Include memo instructions if needed.]
+> Make your check payable to [approved legal payee]. [Include memo instructions if needed.]
+
+Show the verified mailing address on separate lines so people can copy it onto an envelope.
 
 **By text**
 

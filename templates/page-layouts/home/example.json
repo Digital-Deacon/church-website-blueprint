@@ -1,15 +1,11 @@
 {
   "church": "Diakonos Church",
   "title": "Home",
-  "heading": "Worship with us in Sampletown.",
-  "intro": "Diakonos Church gathers in Sampletown to worship Jesus, learn from Scripture, and serve our neighbors. You’re welcome to come for either Sunday service.",
+  "heading": "Sunday worship in Sampletown",
+  "intro": "We’re Diakonos Church. On Sundays we sing, pray, and hear a message from Scripture. You’re welcome at either gathering.",
   "visit": {
     "label": "Plan a visit",
     "url": "visit.html"
-  },
-  "watch": {
-    "label": "Watch a service",
-    "url": "watch.html"
   },
   "gatherings": [
     "9 a.m. · Traditional worship with hymns",
@@ -28,8 +24,8 @@
     "alt": "Fictional white church with a path to its front doors"
   },
   "identity": {
-    "heading": "Faith we practice together",
-    "text": "We gather around Scripture, pray for one another, and serve our neighbors. Once a month, volunteers at Diakonos pack groceries with the Sampletown food pantry.",
+    "heading": "From a Bible study to a church",
+    "text": "Diakonos started with a Wednesday Bible study. We still read Scripture together and make time for questions about how it shapes daily life. Each month, volunteers also help the Sampletown food pantry pack groceries for local households.",
     "link": {
       "label": "About Diakonos",
       "url": "about.html"
@@ -40,21 +36,21 @@
       "heading": "Bring your family",
       "text": "Children can stay in either service. Nursery care is available at 11 a.m.",
       "link": {
-        "label": "Sunday details",
-        "url": "visit.html"
+        "label": "See nursery and family details",
+        "url": "visit.html#visit-families"
       }
     },
     {
-      "heading": "Meet people",
-      "text": "Find a Bible study or ask about serving with the pantry team.",
+      "heading": "Join the Wednesday Bible study",
+      "text": "Adults can drop in to read and discuss a passage together.",
       "link": {
-        "label": "Explore next steps",
-        "url": "connect.html"
+        "label": "See Bible study times and location",
+        "url": "events.html#wednesday-study"
       }
     },
     {
       "heading": "See what’s coming up",
-      "text": "Find dates and details for upcoming gatherings and volunteer days.",
+      "text": "Find dates for newcomer lunches, pantry collections, and other church gatherings.",
       "link": {
         "label": "See events",
         "url": "events.html"
@@ -63,8 +59,8 @@
   ],
   "gatheringHeading": "Sunday worship",
   "feature": {
-    "heading": "Get a feel for Sunday",
-    "text": "Watch “A table with room,” a full recording from our 11 a.m. gathering, including music, prayers, and the message.",
+    "heading": "See what Sunday is like",
+    "text": "“A table with room” includes the music, prayers, and message from an 11 a.m. gathering.",
     "link": {
       "label": "Watch the full service",
       "url": "watch.html#featured-heading"

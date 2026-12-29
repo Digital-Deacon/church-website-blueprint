@@ -11,14 +11,16 @@ const page = JSON.parse(await readFile(inputPath, "utf8"));
 const css = await readFile(new URL("./layout.css", import.meta.url), "utf8");
 
 function actionLink(action, className = "give-link") {
-  return action ? `<a class="${className}" href="${linkTarget(action.url)}">${escape(action.label)} <span aria-hidden="true">↗</span></a>` : "";
+  return action ? `<a class="${className}" href="${linkTarget(action.url)}">${escape(action.label)}</a>` : "";
 }
 
 const methods = page.methods?.length ? `
   <section class="give-band" aria-labelledby="give-methods">
     <h2 id="give-methods">${page.primary ? "Other ways to give" : "Ways to give"}</h2>
     <dl class="give-methods">
-      ${page.methods.map(({ heading, text }) => `<div><dt>${escape(heading)}</dt><dd>${escape(text)}</dd></div>`).join("")}
+      ${page.methods.map(({ heading, text, address }) => `<div>
+        <dt>${escape(heading)}</dt><dd>${escape(text)}${address?.length ? `<address>${address.map(escape).join("<br>")}</address>` : ""}</dd>
+      </div>`).join("")}
     </dl>
   </section>` : "";
 
@@ -41,7 +43,7 @@ const body = `<main id="main" class="give-flow">
   <div class="give-lead">
     <header>
       <h1>${escape(page.title)}</h1>
-      <p>${escape(page.intro)}</p>
+      ${page.intro ? `<p>${escape(page.intro)}</p>` : ""}
     </header>
     ${page.primary ? `<section class="give-provider" aria-labelledby="give-primary">
       <h2 id="give-primary">${escape(page.primary.heading)}</h2>

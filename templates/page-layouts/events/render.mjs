@@ -10,6 +10,9 @@ if (!inputPath || !outputPath) {
 const page = JSON.parse(await readFile(inputPath, "utf8"));
 const css = await readFile(new URL("./layout.css", import.meta.url), "utf8");
 const events = page.events ?? [];
+const calendar = page.calendar;
+const previewCalendar = Boolean(calendar?.items?.length);
+const calendarSection = previewCalendar || Boolean(calendar?.text && (events.length || page.recurring));
 
 function action(link) {
   return link ? `<a class="events-action" href="${linkTarget(link.url)}">${escape(link.label)}</a>` : "";
@@ -38,15 +41,19 @@ function eventRow(event, index) {
 const body = `<main id="main" class="events-page">
   <header class="events-intro">
     <h1>${escape(page.title)}</h1>
-    <p>${escape(page.intro)}</p>
-    ${page.calendar ? action(page.calendar.link) : ""}
+    ${page.intro ? `<p>${escape(page.intro)}</p>` : ""}
+    ${calendarSection ? action({ label: calendar.jumpLabel ?? "Jump to the calendar", url: "#full-calendar" }) : action(calendar?.link)}
+    ${!calendarSection && calendar?.text ? `<p>${escape(calendar.text)}</p>` : ""}
   </header>
   ${events.length ? `<section class="events-agenda" aria-labelledby="upcoming">
-    <h2 id="upcoming">Coming up</h2>
+    <h2 id="upcoming">Upcoming highlights</h2>
     <ul>${events.map(eventRow).join("")}</ul>
   </section>` : ""}
   ${page.emptyText && !events.length ? `<p>${escape(page.emptyText)}</p>` : ""}
-  ${page.calendar && page.calendar.text ? `<section class="events-panel" aria-labelledby="full-calendar">
+  ${previewCalendar ? `<section class="events-panel events-calendar" aria-labelledby="full-calendar">
+    <div><h2 id="full-calendar">${escape(calendar.heading ?? "Full calendar")}</h2>${calendar.text ? `<p>${escape(calendar.text)}</p>` : ""}${action(calendar.link)}</div>
+    <ul>${calendar.items.map(item => `<li><div>${dateLabel(item)}<span>${escape(item.time)}</span></div>${action(item.link)}</li>`).join("")}</ul>
+  </section>` : calendarSection ? `<section class="events-panel" aria-labelledby="full-calendar">
     <div><h2 id="full-calendar">Full calendar</h2><p>${escape(page.calendar.text)}</p></div>
     ${action(page.calendar.link)}
   </section>` : ""}

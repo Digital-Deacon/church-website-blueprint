@@ -2,26 +2,52 @@
   "church": "Diakonos Church",
   "title": "Watch worship live",
   "schedule": "Sundays at 11 a.m. Central",
-  "intro": "Join the 11 a.m. gathering from wherever you are.",
   "stream": {
-    "heading": "Sunday livestream",
-    "text": "Between gatherings, catch up with a full service replay.",
-    "link": { "label": "Open the livestream on YouTube", "url": "https://example.org/diakonos/live" }
+    "heading": "We’re between services",
+    "link": {
+      "label": "Open YouTube livestream",
+      "url": "https://example.org/diakonos/live"
+    },
+    "state": "off-air",
+    "recovery": {
+      "label": "Ask the church for livestream help",
+      "url": "contact.html"
+    }
   },
   "replay": {
-    "heading": "Watching between services?",
-    "text": "Catch up with a full gathering, including music, prayer, and the message, or jump straight to a sermon.",
-    "service": { "label": "Watch the latest full service", "url": "watch.html#featured-heading" },
-    "sermons": { "label": "Browse sermon videos", "url": "https://example.org/diakonos/messages" }
+    "heading": "Service replays and sermons",
+    "service": {
+      "label": "Find the latest full service",
+      "url": "watch.html#featured-heading"
+    },
+    "sermons": {
+      "label": "Browse sermon videos",
+      "url": "https://example.org/diakonos/messages"
+    },
+    "archive": {
+      "label": "Browse full service replays",
+      "url": "https://example.org/diakonos/services"
+    }
   },
   "next": {
-    "heading": "Take a next step",
-    "text": "Let us know how we can pray for you, or find a way to get involved from wherever you’re watching.",
+    "heading": "Connect with Diakonos",
     "links": [
-      { "label": "Request prayer", "url": "mailto:hello@example.org?subject=Prayer%20request" },
-      { "label": "Give", "url": "give.html" },
-      { "label": "Find your next step", "url": "connect.html" },
-      { "label": "Plan a visit", "url": "visit.html" }
+      {
+        "label": "Request prayer",
+        "url": "mailto:prayer@example.org?subject=Prayer%20request"
+      },
+      {
+        "label": "Give",
+        "url": "give.html"
+      },
+      {
+        "label": "Explore next steps",
+        "url": "connect.html"
+      },
+      {
+        "label": "Plan a visit",
+        "url": "visit.html"
+      }
     ]
   }
 }

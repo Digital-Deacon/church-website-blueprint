@@ -24,7 +24,7 @@ One simple invitation is enough. Say who hears the message before asking for per
 
 **If the church uses a web form:** label the link by what happens, such as “Send a question.” Name the receiver and next step in one or two sentences. Keep a monitored email or telephone option when one exists. Use only the details the follow-up needs.
 
-## Find us
+## Visit the office or find a mailing address
 
 > [Building or office name if needed]  
 > [Street address]  
@@ -54,3 +54,9 @@ If you reach us outside [staffed hours], [leave a message / email us]. [Confirme
 [What to include or what the person can help with]. **[Action]** → [monitored destination].
 
 Show a separate mailing address if people cannot send mail to the worship address.
+
+## Finished wireframe
+
+For prayer, confirm the authorized recipients and who will respond. The example uses a separate prayer inbox. Invite a brief request and give people an alternative conversation route if the church offers one. Place in-person hours and entry instructions alongside the address.
+
+Lead with the monitored phone or inbox, followed by office hours and a practical note about visiting. Use the name of the actual building or entrance when it differs from the worship entrance. Put a prayer or other supported request in its own short section so people can see where that message goes.

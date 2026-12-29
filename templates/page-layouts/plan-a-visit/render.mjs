@@ -23,18 +23,25 @@ function renderDetails(items, level) {
       </section>`).join("");
 }
 
-const groups = (page.groups ?? []).filter(({ items }) => items.length > 0);
+const groups = (page.groups ?? [])
+  .filter(({ items }) => items.length > 0)
+  .map((group, index) => ({ ...group, id: group.id ?? `visit-group-${index}` }));
 const sectionLinks = groups.length >= 3 ? `
       <nav class="visit-section-links" aria-label="On this page">
-        <ul>${groups.map(({ heading }, index) => `<li><a href="#visit-group-${index}">${escape(heading)}</a></li>`).join("")}</ul>
+        <ul>${groups.map(({ heading, id }) => `<li><a href="#${escape(id)}">${escape(heading)}</a></li>`).join("")}</ul>
       </nav>` : "";
+const timeline = page.timeline?.items.length ? `<section class="visit-timeline" aria-labelledby="visit-timeline">
+      <h2 id="visit-timeline">${escape(page.timeline.heading)}</h2>
+      <ol>${page.timeline.items.map(({ label, text }) => `<li><strong>${escape(label)}</strong><span>${escape(text)}</span></li>`).join("")}</ol>
+    </section>` : "";
+const timelineGroup = groups.find(({ id }) => id === page.timeline?.afterGroup);
 const details = groups.length > 0
-  ? groups.map(({ heading, items }, index) => `
-    <section class="visit-group" aria-labelledby="visit-group-${index}">
-      <h2 id="visit-group-${index}">${escape(heading)}</h2>
+  ? groups.map(({ heading, id, items }) => `
+    <section class="visit-group" aria-labelledby="${escape(id)}">
+      <h2 id="${escape(id)}">${escape(heading)}</h2>
       <div class="visit-group-details">${renderDetails(items, 3)}
       </div>
-    </section>`).join("")
+    </section>${timelineGroup?.id === id ? timeline : ""}`).join("")
   : renderDetails(page.details ?? [], 2);
 
 const body = `<main id="main" class="visit-flow">
@@ -48,14 +55,12 @@ const body = `<main id="main" class="visit-flow">
         <ul>${page.gatherings.map((item) => `<li>${escape(item)}</li>`).join("")}</ul>
         <address>${page.address.map(escape).join("<br>")}</address>${page.directionsUrl ? `
         <a class="visit-action" href="${linkTarget(page.directionsUrl)}">Get directions <span aria-hidden="true">↗</span></a>` : ""}
+        ${page.arrivalNote ? `<p class="visit-arrival-note">${escape(page.arrivalNote)}</p>` : ""}
       </section>${sectionLinks}
       ${media}
     </div>
-    ${page.timeline?.items.length ? `<section class="visit-timeline" aria-labelledby="visit-timeline">
-      <h2 id="visit-timeline">${escape(page.timeline.heading)}</h2>
-      <ol>${page.timeline.items.map(({ label, text }) => `<li><strong>${escape(label)}</strong><span>${escape(text)}</span></li>`).join("")}</ol>
-    </section>` : ""}
     ${details}
+    ${timelineGroup ? "" : timeline}
   </main>`;
 
 await writeFile(outputPath, renderPage({ page, css, body }), { flag: "wx" });

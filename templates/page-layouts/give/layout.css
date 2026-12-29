@@ -15,7 +15,7 @@
   text-wrap: balance;
 }
 
-.give-flow h1 { font-size: clamp(3.5rem, 9vw, 7rem); letter-spacing: -.045em; }
+.give-flow h1 { font-size: clamp(2.75rem, 6.5vw, 5.5rem); letter-spacing: -.04em; max-width: 20ch; overflow-wrap: anywhere; }
 .give-flow h2 { font-size: clamp(1.65rem, 3vw, 2.65rem); letter-spacing: -.025em; }
 .give-flow p { max-width: 56ch; margin: .75rem 0 0; }
 .give-lead { display: grid; gap: 1.5rem clamp(2rem, 6vw, 6rem); }
@@ -30,9 +30,9 @@
   border-radius: var(--page-radius);
 }
 
-.give-provider .give-link { display: table; }
-.give-provider a:focus-visible { outline-color: currentColor; }
-.give-action, .give-link { display: inline-flex; align-items: center; gap: .6rem; font-weight: 650; }
+.give-provider .give-link { display: flex; width: fit-content; }
+.give-provider a:focus-visible { outline-color: var(--page-action-ink); }
+.give-action, .give-link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 650; }
 .give-action {
   margin-top: 1.25rem;
   padding: .6rem .95rem;
@@ -58,6 +58,7 @@
 .give-methods > div { padding-bottom: .9rem; border-bottom: 1px solid var(--page-line); }
 .give-methods dt { font-weight: 700; }
 .give-methods dd { margin: .35rem 0 0; color: var(--page-muted); }
+.give-methods address { margin-top: .5rem; color: var(--page-ink); font-style: normal; }
 
 .give-help {
   padding: clamp(1.25rem, 3vw, 2rem);

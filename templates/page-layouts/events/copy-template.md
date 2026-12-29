@@ -10,7 +10,7 @@ Use approved Church DNA and the maintained events source to fill the blanks. Pri
 
 *Use one or two short sentences. Leave out the intro if the heading and listings already explain the page.*
 
-### Coming up
+### Upcoming highlights
 
 **Featured event, when a visitor needs extra context**
 
@@ -29,22 +29,24 @@ Use approved Church DNA and the maintained events source to fill the blanks. Pri
 
 *Use roughly 15–35 words of description when a title and date are insufficient. Put price, deadlines, accessibility, childcare, and what to bring on the detail page or mention them on the listing when they affect the first decision.*
 
-### Recurring gatherings
+### Calendar
 
-> **[Gathering name]**  
-> [Day and cadence] at [time] · [Location or format]  
-> [Who can come and how to take part.]  
-> [Learn about the gathering / Ask about joining] → [working route]
-
-*Use this block for a routine series people actually look for. Include clear exceptions and explain how to check for updates when the schedule varies.*
-
-### Full calendar
-
-> View [the full church calendar / calendar by ministry] for [scope covered].  
-> [View the calendar] → [maintained calendar URL]  
+> **[Month or date range]**\
+> [Day and date] · [time] · [event name] → [event detail or registration]\
+> [Open the full calendar] → [maintained calendar URL]\
 > [Optional: Subscribe to [calendar name] → [the supported calendar feed].]
 
-*Keep a direct calendar link alongside any embedded version that may be awkward on a phone. Keep rental or building availability separate from public event registration.*
+*When the page includes an agenda, let the opening calendar action jump to it. Give the agenda its own link to the maintained calendar. Reserve the highlight descriptions for what someone needs to know to attend, such as what to bring or when to RSVP.*
+
+### Weekly gatherings
+
+Use current recurring schedule and destination from approved Church DNA or current operational sources.
+
+**[Recurring gathering name]** · [Days or cadence], [time]
+
+[Who can come, location, and whether people can drop in.] **[Ask about the gathering / See details]** → [stable destination].
+
+Use a stable URL or section link for recurring gatherings. Put exceptions and one-off dates in the calendar.
 
 ### Calendar-only or temporarily quiet
 
@@ -62,12 +64,8 @@ Use approved Church DNA and the maintained events source to fill the blanks. Pri
 
 See the [real-site research notes](research-notes.md) for the patterns behind these blocks.
 
-## Recurring gathering
+## Finished wireframe
 
-Use current recurring schedule and destination from approved Church DNA or current operational sources.
+Name a short agenda as selected dates and put its full-calendar link beside its heading. For a calendar-only page, send the reader directly to the maintained calendar.
 
-**[Recurring gathering name]** · [Days or cadence], [time]
-
-[Who can come, location, and whether people can drop in.] **[Ask about the gathering / See details]** → [stable destination].
-
-Use a stable URL or section link for recurring gatherings. Put exceptions and one-off dates in the calendar.
+When an upcoming-events list and a calendar both serve a purpose, show both in review. Use several dated agenda entries from the maintained calendar, including recurring gatherings, and link entries to the real details or signup.

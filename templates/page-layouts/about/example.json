@@ -1,8 +1,8 @@
 {
   "church": "Diakonos Church",
   "title": "About",
-  "heading": "A church learning to serve.",
-  "intro": "Diakonos Church is a congregation in Sampletown. We gather to worship Jesus, learn from Scripture, and practice caring for one another and our neighbors.",
+  "heading": "About Diakonos Church",
+  "intro": "We’re a congregation in Sampletown learning to follow Jesus together through worship, Scripture, and service to our neighbors.",
   "mission": {
     "heading": "Faith we practice together",
     "items": [
@@ -18,19 +18,56 @@
   },
   "beliefs": {
     "heading": "What we believe",
-    "summary": "We believe Jesus Christ is Lord. We teach from the Bible, pray together, and look to the life, death, and resurrection of Jesus as the center of our faith.",
+    "summary": "We believe in one God, Father, Son, and Holy Spirit. Jesus Christ is Lord. Through his death and resurrection, God offers forgiveness and new life. We look to Scripture to guide us and depend on the Holy Spirit as we learn to love God, care for our neighbors, and help others follow Jesus.",
     "link": {
-      "label": "Ask about our beliefs",
-      "url": "contact.html"
+      "label": "Read our statement of faith",
+      "url": "#about-statement"
     },
-    "topics": [
+    "statement": [
       {
-        "heading": "Scripture",
-        "text": "We look to the Bible to guide what we teach and how we live. On Wednesdays we read a passage together and make time for questions."
+        "id": "god",
+        "heading": "God",
+        "text": "We believe in one God, eternally Father, Son, and Holy Spirit. God made all things, sustains creation, and calls us to love him and our neighbors."
       },
       {
+        "id": "scripture",
+        "heading": "Scripture",
+        "text": "We receive the Old and New Testaments as God’s Word and trust them to guide what we believe and how we live."
+      },
+      {
+        "id": "jesus-christ",
+        "heading": "Jesus Christ",
+        "text": "Jesus Christ is fully God and fully human. He died for our sins, rose bodily, and reigns as Lord."
+      },
+      {
+        "id": "salvation",
+        "heading": "Salvation",
+        "text": "We receive forgiveness and new life by God’s grace through faith in Jesus Christ."
+      },
+      {
+        "id": "holy-spirit",
+        "heading": "The Holy Spirit",
+        "text": "The Holy Spirit gives life, helps us pray, and shapes us to become more like Jesus."
+      },
+      {
+        "id": "church",
+        "heading": "The Church",
+        "text": "The Church is the community of people who belong to Jesus. As a local congregation, we gather for worship, teaching, prayer, and care for one another."
+      },
+      {
+        "id": "baptism",
         "heading": "Baptism",
-        "text": "We baptize people who have decided to follow Jesus. If you’re considering baptism, you can start with a conversation with a pastor."
+        "text": "We baptize people who profess faith in Jesus. Baptism is a public expression of their trust in him."
+      },
+      {
+        "id": "discipleship",
+        "heading": "Discipleship",
+        "text": "We learn to follow Jesus together and help others do the same."
+      },
+      {
+        "id": "hope",
+        "heading": "Christian hope",
+        "text": "Jesus will return. We look forward to the resurrection and the renewal of all things under his reign."
       }
     ]
   },
@@ -40,11 +77,21 @@
   },
   "next": {
     "heading": "Come meet us",
-    "text": "Join us at 9 or 11 a.m. on Sunday. The visit guide has the address and what to expect when you arrive.",
+    "text": "Join us at 9 or 11 a.m. on Sunday.",
     "link": {
       "label": "Plan a visit",
       "url": "visit.html"
-    }
+    },
+    "topics": [
+      {
+        "heading": "Interested in baptism?",
+        "text": "A pastor can talk with you about what baptism means and how to prepare.",
+        "link": {
+          "label": "Ask about baptism",
+          "url": "mailto:hello@example.org?subject=Baptism"
+        }
+      }
+    ]
   },
   "leadership": {
     "heading": "Meet the people who lead",

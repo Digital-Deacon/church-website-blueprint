@@ -1,5 +1,5 @@
 .about-flow {
-  width: min(calc(100% - 2rem), 68rem);
+  width: min(calc(100% - clamp(2rem, 8vw, 7rem)), 72rem);
   margin-inline: auto;
   padding-block: clamp(2rem, 6vw, 5rem);
 }
@@ -53,3 +53,31 @@
   margin-block: 1.15rem;
 }
 .about-topics section { border-top: 1px solid var(--page-line, #cccac6); padding-top: .85rem; }
+
+.about-statement-index ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding: 0;
+  margin: 1rem 0;
+  list-style: none;
+}
+.about-statement-index a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+.about-doctrines { display: grid; gap: 0; }
+.about-doctrines > section {
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--page-line);
+}
+.about-doctrines > section:first-child { padding-top: 0; }
+.about-doctrines h3 { scroll-margin-top: 1rem; }
+.about-doctrines p { margin-bottom: 0; }
+
+@media (min-width: 45rem) {
+  .about-statement-index ul { display: grid; }
+}
+
+.about-flow a { display: inline-flex; align-items: center; min-height: 2.75rem; }

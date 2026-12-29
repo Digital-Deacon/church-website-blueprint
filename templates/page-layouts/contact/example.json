@@ -1,58 +1,44 @@
 {
   "church": "Diakonos Church",
   "title": "Contact",
-  "heading": "Get in touch.",
-  "intro": "Questions about Sunday, accessibility, or getting involved? The church office can help you find the right person.",
+  "heading": "Contact Diakonos Church",
+  "intro": "Call or email the office, or find the address and hours for an in-person visit.",
   "channelsHeading": "Church office",
   "channels": [
     {
-      "label": "Email the office",
+      "label": "Email",
       "value": "hello@example.org",
       "url": "mailto:hello@example.org"
     },
     {
-      "label": "Call the office",
+      "label": "Phone",
       "value": "(202) 555-0142",
       "url": "tel:+12025550142"
     }
   ],
-  "office": "The office is open Tuesday to Thursday, 9 a.m. to noon.",
+  "office": "Tuesday to Thursday, 9 a.m. to noon",
   "location": {
     "address": [
       "12 Lantern Road",
       "Sampletown"
     ],
-    "note": "For office visits, use the west entrance.",
+    "note": "Enter through the west doors.",
     "directions": {
       "label": "Get directions",
       "url": "https://example.org/directions"
-    }
+    },
+    "heading": "Visit the office"
   },
   "routes": [
     {
-      "heading": "Coming on Sunday?",
-      "text": "Find worship times, parking, nursery details, and the step-free entrance.",
+      "heading": "Prayer requests",
+      "text": "Email a brief request and share only what you’re comfortable sending by email.",
       "link": {
-        "label": "Plan a visit",
-        "url": "visit.html"
-      }
-    },
-    {
-      "heading": "Looking for a way to get involved?",
-      "text": "See how to join a Bible study or help at the food pantry.",
-      "link": {
-        "label": "Explore next steps",
-        "url": "connect.html"
-      }
-    },
-    {
-      "heading": "Want someone to pray with you?",
-      "text": "Email the office to ask for a conversation about prayer. A short note is enough to get started.",
-      "link": {
-        "label": "Ask about prayer",
-        "url": "mailto:hello@example.org?subject=Prayer"
+        "label": "Send a prayer request",
+        "url": "mailto:prayer@example.org?subject=Prayer%20request"
       }
     }
   ],
-  "reply": "If you reach us outside office hours, leave a message so we know how to get back to you."
+  "reply": "Calling after hours? Leave your name and a callback number.",
+  "officeHeading": "Office hours"
 }

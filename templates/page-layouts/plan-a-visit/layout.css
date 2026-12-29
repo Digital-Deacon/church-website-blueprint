@@ -151,3 +151,17 @@ a:focus-visible { outline: 2px solid var(--visit-ink); outline-offset: 4px; }
   margin: 1.25rem 0 0;
 }
 .visit-timeline li { display: grid; align-content: start; gap: .4rem; padding-top: .65rem; border-top: 1px solid currentColor; }
+
+.visit-action, .visit-section-links a { min-block-size: 2.75rem; }
+.visit-section-links a { display: inline-flex; align-items: center; }
+.visit-detail:has(p) > h3 { max-width: 28ch; }
+.visit-group h2[id] { scroll-margin-block-start: 1rem; }
+.visit-timeline strong { font-variant-numeric: tabular-nums; }
+
+@media (min-width: 45rem) {
+
+  .visit-group-details > .visit-detail:first-child:nth-last-child(3) { grid-column: 1 / -1; }
+}
+
+.visit-arrival-note { margin: .65rem 0 0; }
+.visit-detail a { display: inline-flex; align-items: center; min-height: 2.75rem; }

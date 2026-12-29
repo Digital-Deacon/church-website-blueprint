@@ -8,6 +8,12 @@ The project follows semantic versioning.
 
 ### Added
 
+- Applied the page audit across all nine Diakonos layouts, including fixes for keyboard focus, enlarged text, and media fallbacks.
+
+- Refined the reading order and action labels of the nine Diakonos page layouts and gave distinct statement-of-faith subjects their own headings and links.
+
+- Documented copy length targets using live church comparisons and applied them to all nine Diakonos wireframes.
+
 - Added a dedicated livestream copy template and grayscale layout modeled on FEC Harlan’s player and replay and next-step cards.
 - Assessed all eight Diakonos page pairs against live examples and added fuller copy, layouts, and action handoffs.
 

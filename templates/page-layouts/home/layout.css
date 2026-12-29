@@ -73,3 +73,16 @@
   .home-feature { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2rem; }
   .home-feature p { margin-top: 0; }
 }
+
+.home-actions a { display: inline-flex; align-items: center; min-block-size: 2.75rem; }
+.home-schedule li + li { margin-block-start: .35rem; }
+.home-paths h3 + p { margin-block-start: .35rem; }
+.home-paths section { border-block-start: 1px solid var(--page-line, #cccac6); padding-block-start: .75rem; }
+
+@media (min-width: 45rem) {
+  .home-identity, .home-feature { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+}
+
+.home-flow h1 { overflow-wrap: anywhere; font-size: clamp(2.5rem, 6.2vw, 4.75rem); }
+.home-schedule .home-actions { grid-column: 1 / -1; margin-top: 0; }
+.home-flow a:not(.home-primary) { display: inline-flex; align-items: center; min-height: 2.75rem; }

@@ -46,11 +46,11 @@ Examples of shapes to adapt:
 - **Find a group.** [Name an actual group or category and how to see when it meets.]
 - **See what’s coming.** [Point to the maintained church calendar or a current event with a date that is still relevant.]
 
-Keep each path to about 12–25 words. Favor two or three useful routes over a list of everything the church offers.
+Keep each path to about 12–25 words. Favor two or three useful routes over a list of everything the church offers. Link to the section where someone can act, such as the family section of the visit page.
 
 ## Featured replay
 
-Use watch / listen or approved recording from approved Church DNA or current operational sources.
+Choose a verified representative recording. Use the same destination for the opening watch link and the featured replay when both point to that recording.
 
 **Get a feel for Sunday**
 
@@ -59,3 +59,7 @@ Watch [recording title], a [full service or sermon] from [gathering or date]. [I
 **[Watch the full service / Listen to the sermon]** → [working destination].
 
 Confirm the format and who owns updates before presenting the recording as the latest.
+
+## Finished wireframe
+
+Write the identity paragraph around something a visitor could recognize in person. Use the opening for the invitation, town, and gathering details.

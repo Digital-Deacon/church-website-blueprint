@@ -7,7 +7,7 @@
 
 .events-intro {
   max-width: 42rem;
-  margin-bottom: clamp(2.5rem, 7vw, 5.5rem);
+  margin-bottom: clamp(2rem, 5vw, 4rem);
 }
 
 .events-page h1, .events-page h2, .events-page h3 {
@@ -55,7 +55,9 @@
 }
 
 .events-day { font-weight: 750; }
-.events-location { color: var(--page-muted); }
+.events-location, .events-when { color: var(--page-muted); }
+.events-when { font-variant-numeric: tabular-nums; }
+.events-day { color: var(--page-ink); }
 .events-row .events-action { background: none; color: var(--page-ink); padding-inline: 0; }
 .events-panel {
   display: grid;
@@ -84,3 +86,14 @@
   list-style: none;
 }
 .events-rhythms li { background: var(--page-surface); border-radius: var(--page-radius); padding: 1.25rem; }
+
+.events-calendar { grid-template-columns: minmax(0, 1fr); margin-top: clamp(2rem, 5vw, 4rem); }
+.events-calendar ul { list-style: none; padding: 0; margin: 0; }
+.events-calendar li { display: grid; gap: .35rem 1rem; padding: .7rem 0; border-bottom: 1px solid var(--page-line); }
+.events-calendar time { font-weight: 700; }
+.events-calendar li span { display: block; }
+.events-calendar li .events-action { background: none; color: var(--page-ink); margin: 0; padding: 0; justify-self: start; }
+.events-rhythms .events-action { background: none; color: var(--page-ink); padding-inline: 0; }
+@media (min-width: 38rem) {
+  .events-calendar li { grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr); align-items: center; }
+}
