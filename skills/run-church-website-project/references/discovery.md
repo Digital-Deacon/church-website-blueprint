@@ -8,7 +8,9 @@ Use the [page planning reference](../../../playbook/05-page-planning.md) to iden
 
 Use the [church and faith journeys](../../../playbook/06-church-and-faith-journeys.md) to ask how people connect with the congregation and how it accompanies them in faith. Ask what happens today, which parts the site can deliver, and who follows through when a person reaches out.
 
-For a typical launch, use the [essential website map](../../../playbook/07-essential-website-map.md) to target missing launch answers. Map verified answers to the relevant page sections using the existing strategy or page brief.
+For a typical launch, use the [essential website map](../../../playbook/07-essential-website-map.md) to identify the Website Foundation and provisional launch scope. **Open the linked [copy templates](../../../templates/page-layouts/README.md#core-page-pairs) for the pages or sections in scope before preparing questions.** Use each template’s headings and fill-in fields to see what a visitor needs to learn or do. Start with the Foundation, then consult templates for additions the church already offers or has agreed to explore.
+
+In the existing strategy or page brief, note which sections have evidence, what still needs confirmation, and which sections are optional for this church. Check existing sources, the ledger, and Church DNA first. Use the populated examples to understand the finished page’s structure and level of detail. Church facts come from the church’s sources.
 
 For a scheduled interview, choose up to 5–8 opening questions. Use fewer when fewer answers are needed. Prioritize:
 
@@ -55,13 +57,19 @@ Statuses:
 - `PRIVATE`
 - `OUT_OF_SCOPE`
 
-Do not write public copy during extraction.
+Cross-check the extracted claims against the same in-scope copy templates before closing the transcript pass. Link each relevant section to existing evidence or the new ledger entries, preserving source IDs and locators. Point to canonical Church DNA when it exists. A single answer can support multiple pages. Map the sections in the existing strategy or page brief, using the optional [interview-to-page worksheet](../../../playbook/02-templates-and-prompts.md#optional-interview-to-page-worksheet) if helpful.
+
+For a section with missing evidence, identify what the visitor would be unable to understand or do. Check whether the gap needs a church answer, an existing document, a tested link, a decision, or an owner. For action sections such as Give, prayer, and registration, capture the real destination, who receives or maintains it, and what happens next. Ask only when the answer affects the agreed scope or a planned visitor task. Defer unsupported optional sections.
+
+For example, a call may confirm that children can stay in worship or join an optional lesson. Use that evidence for the family section. If the page will explain how to join the lesson and the call gave no location or timing, log one follow-up for those instructions. If directions are unclear, assign a map-link check instead of asking the church to repeat its address.
+
+Keep this pass at the level of evidence, section coverage, and follow-up. Public copy comes after review of the relevant Church DNA and decisions.
 
 ## Close the loop
 
 After extraction:
 
-1. update coverage;
+1. update coverage with the results of the template cross-check;
 2. identify missing, vague, conflicting, and private material;
 3. choose the best action for each gap: interview, specialist answer, document request, decision, verification, deferral, or not applicable;
 4. create What We Heard + Open Questions;

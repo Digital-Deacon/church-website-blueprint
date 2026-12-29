@@ -8,7 +8,7 @@ This file is the **master question library**. The human facilitator normally use
 
 Do not treat the guide as a questionnaire to rush through. Ask the main question, listen for the subject's own language, then use the probes to make the answer complete and unambiguous.
 
-For a typical launch, use the [essential website map](07-essential-website-map.md#interview-toward-the-answers) to choose interview prompts and see which page sections those answers will fill.
+For a typical launch, use the [essential website map](07-essential-website-map.md#interview-toward-the-answers) to choose interview prompts. Open the [copy templates](../templates/page-layouts/README.md#core-page-pairs) for the pages or sections in scope to see which details those answers need to cover. Use the same templates when reviewing the transcript. Bring forward existing evidence and ask only for what the visitor task still depends on.
 
 ## How a dynamic interview works
 

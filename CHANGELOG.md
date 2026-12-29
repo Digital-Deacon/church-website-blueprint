@@ -8,6 +8,8 @@ The project follows semantic versioning.
 
 ### Added
 
+- Brought page copy templates into interview preparation and transcript coverage checks so section-level gaps can be found during discovery.
+
 - Applied the page audit across all nine Diakonos layouts, including fixes for keyboard focus, enlarged text, and media fallbacks.
 
 - Refined the reading order and action labels of the nine Diakonos page layouts and gave distinct statement-of-faith subjects their own headings and links.

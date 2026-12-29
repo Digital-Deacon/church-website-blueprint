@@ -1,5 +1,7 @@
 # Reusable grayscale page layouts
 
+During [discovery](../../skills/run-church-website-project/references/discovery.md), use the relevant copy templates below to prepare interview questions and check which sections the transcript supports. Use the examples to judge the level of detail.
+
 Use a page layout after writing the page brief and mapping the copy to approved Church DNA. Populate it with real draft copy for a private review. Keep unresolved claims in the project’s open questions. The generated HTML is a review artifact and carries a no-index directive. Keep it in a private workspace.
 
 ## Core page pairs

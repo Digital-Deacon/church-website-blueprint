@@ -79,6 +79,8 @@ Treat the site as a clear, accurate window into church life. For each gathering,
 
 ## Fill the page slots from the answers
 
+Open the [copy templates for the pages in scope](../templates/page-layouts/README.md#core-page-pairs) during interview preparation and transcript review. Use their sections to identify the evidence needed for the agreed visitor tasks.
+
 Use the optional [interview-to-page worksheet](02-templates-and-prompts.md#optional-interview-to-page-worksheet) in the existing site strategy or page brief. The worksheet lists the content needed in each section. Map each answer to its source and canonical DNA, and turn missing details into a precise follow-up. Record each fact once in DNA, even when several pages need it. Draft public text from the approved answers.
 
 Here is a synthetic snippet showing one question filling several slots. The examples of source IDs and times below are fictional.

@@ -49,7 +49,7 @@ Read [existing-site.md](references/existing-site.md). Use it to inventory curren
 
 ### Prepare, conduct, or process discovery
 
-Read [discovery.md](references/discovery.md). Use it for Conversation Briefs, interviews, transcripts, fact extraction, coverage updates, and follow-up routing.
+Read [discovery.md](references/discovery.md). Use it for Conversation Briefs, interviews, transcripts, fact extraction, coverage updates, and follow-up routing. Consult the relevant page copy templates during interview prep and when checking extracted evidence for gaps.
 
 ### Build DNA, strategy, copy, or design artifacts
 
