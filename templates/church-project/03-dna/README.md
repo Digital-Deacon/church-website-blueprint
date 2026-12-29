@@ -16,7 +16,7 @@ Use this page to link to focused notes or folder maps. Give a distinct subject a
 
 ## Church history and leadership
 
-Give the church’s story, each supplied personal biography, and the church’s leadership and governance distinct topic homes. Church history can include a pastor’s arrival as a milestone and link to the biography for the personal story. Governance is an operational note for current roles and decision-making. It can link to the people who serve.
+Give the church’s story, each supplied personal biography, and the church’s leadership and governance distinct topic homes. In Church History, include the sourced sequence of pastors and transitions, with dates or approximate periods where known. Link to biographies for the personal stories. Governance is an operational note for current roles and decision-making. It can link to the people who serve.
 
 ## Links between topics
 

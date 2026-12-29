@@ -8,7 +8,7 @@ Impeccable is an **architectural reference only** for the critique concept. The 
 
 ## One workflow, one or more agents
 
-The portable `run-church-website-project` skill is the working entry point. The named jobs below describe how to split the work when the environment supports delegation. A single agent can run the same jobs in order. A human can supply or revise the output of any job using the same source, review, and completion criteria. This contract can guide an agent team today. It also provides a starting point for implementing a transcript-triggered runner.
+The portable `run-church-website-project` skill is the working entry point. Use the [delegated execution and review procedure](../skills/run-church-website-project/references/delegated-review.md) for substantive deliverables. Assign separate execution and review subagents when available, and revise against the same criteria before finalization. A single agent can run the same jobs in order when delegation is unavailable. A human can supply or revise the output of any job using the same source, review, and completion criteria. This contract can guide an agent team today. It also provides a starting point for implementing a transcript-triggered runner.
 
 A human usually leads and records the interview. Start processing when an authorized transcript arrives in the private workspace, along with participant roles and the project's launch scope. The coordinating agent runs the next ready job and prepares the next useful review or targeted question. It continues with work that has sufficient inputs while a blocked page or claim waits for evidence.
 

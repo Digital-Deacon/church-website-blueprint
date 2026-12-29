@@ -46,5 +46,7 @@
 
 ## Success measures
 
+Record what the church wants the website project to accomplish and how the team can tell. Keep proposed measures distinct from agreed measures. Link to Site Strategy for visitor outcomes and scope, and Project State for the next owned action.
+
 -
 

@@ -35,7 +35,9 @@ AI may organize, clarify, condense, compare, and propose. It may not invent chur
 
 ## Start from the next available input
 
-When a human hands over an authorized transcript, route to discovery, save and index it in the private project, and continue through each ready task up to the next genuine evidence or approval dependency. Follow the [agent handoff contract](../../playbook/04-adaptive-skill-architecture.md#one-workflow-one-or-more-agents) when splitting tasks. A human-supplied artifact can enter at the same handoff after checking its sources, scope, and approval status.
+When a human hands over an authorized transcript, route to discovery, save and index it in the private project, and continue through each ready task up to the next genuine evidence or approval dependency.
+
+In every mode, use the [delegated execution and review procedure](references/delegated-review.md) for substantive deliverables. Assign separate execution and review subagents when supported. The executor fixes findings and returns the revision to the review gate. Finalize and hand off the revision that passed. A human-supplied artifact can enter at the review gate. Keep church approvals in the existing approval record.
 
 ## Route by current need
 

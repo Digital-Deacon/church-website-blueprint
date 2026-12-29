@@ -560,7 +560,8 @@ OUTPUT
 1. A Markdown fact-ledger table with: ID, Topic, Claim, Status, Public?, Source, Owner, Notes.
 2. A contradictions section.
 3. A follow-up questions section, grouped by the person/role most likely to answer.
-4. A coverage note listing transcript portions that contained no website-relevant claims.
+4. A coverage note listing portions without relevant church or project information.
+5. Project findings with source locators and status, routed to the Project Brief for goals and success measures, Site Strategy for visitor outcomes and feature requests, or project records for decisions, questions, and owned actions. Keep these distinct from Church DNA.
 
 Do not write polished DNA documents or public copy yet.
 ```

@@ -45,6 +45,20 @@ Each layer has a different job:
 | `design.md` | Define approved brand application, visual language, and interaction rules | Yes | Yes |
 | Build | Implement approved copy and design | Technical choices only | Yes at staging |
 
+### Route discovery findings to the right record
+
+A single call can describe the church and set direction for the website. Preserve the original source once. During kickoff and each discovery pass, send each finding to the place where it will be used.
+
+| What the source tells us | Where it belongs |
+|---|---|
+| Who the church is, what it believes, what it does, or where its ministry hopes to go | Fact ledger and the relevant **Church DNA** topic. Keep future aims visibly distinct from current practice. |
+| Why the church is undertaking the website project, project constraints, and how the church will know it succeeded | **Project Brief** in `00-admin/project-brief.md`. Record stated goals and proposed success measures with their source. |
+| Who the website should serve, what it should help them do, requested features, and what belongs at launch or later | **Site Strategy** and sitemap in `04-strategy/`. Keep requests and proposed scope distinguishable from agreed scope. |
+| A decision, unresolved question, or action someone needs to take | **Decision Log**, **Open Questions**, or the existing project task list. Use **Project State** for the next action and its owner. Keep source pointers and approval status where material. |
+| Account setup, migration, publishing, or website handoff details | Existing build or launch records in `07-build/` or `08-launch/`. A church practice can link there if the website depends on it. |
+
+For example, the church’s current way of welcoming first-time guests belongs in DNA. Making first visits easier to plan is a website goal. Adding a visit page is a scope decision. Verifying the directions link is a task. One statement may support multiple records. Link to the authoritative note or decision so the site strategy can draw on the church’s context.
+
 ## Non-negotiable editorial rules
 
 AI may:
@@ -301,7 +315,7 @@ Each ledger row contains:
 | Field | Meaning |
 |---|---|
 | ID | Stable identifier such as `F-0042` |
-| Topic | The future DNA home |
+| Topic | The subject and the relevant DNA or project record |
 | Claim | One factual statement or expressed position |
 | Status | One of the approved statuses |
 | Public? | `YES`, `NO`, or `DECIDE` |
@@ -423,7 +437,9 @@ Give these subjects distinct homes when the church supplies material about them.
 | **Biography** | One person’s story: background, vocation, ministry experience, appointment, and details relevant to understanding that person. Give each person with biographical material a focused note. |
 | **Governance and leadership structure** | How the church operates today: roles, responsibilities, boards, decision authority, and how leaders are selected. Keep this in the operational records. Link to the current roster and individual biographies where they exist. |
 
-When a pastor’s arrival matters to both the congregation’s story and the pastor’s own story, tell what it meant for the church in Church History and link to the biography for the person’s path into the role. The biography can link back to the transition for institutional context. Cite the same evidence as appropriate and choose one note to own the detailed account. Preserve substantive details in the note where they answer the reader’s question.
+Church History owns the congregation’s pastoral timeline. Preserve the pastors and transitions the sources identify, in the order the evidence supports. Include founding, interim, and succeeding pastors where documented, along with known dates or periods and what changed for the congregation. A brief “Pastors over the years” section can make the sequence easy to find in a longer history. Preserve a known transition even when its exact date is unclear. Cite the original passage and flag any unresolved chronology separately.
+
+Link from Church History to the biography for the person’s path into the role. The biography can link back for congregational context. Governance owns current roles, responsibilities, and decision-making.
 
 **Gate 4:** content and theology owners approve the DNA library; all non-confirmed material remains visibly flagged or excluded.
 

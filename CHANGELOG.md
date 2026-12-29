@@ -8,6 +8,11 @@ The project follows semantic versioning.
 
 ### Added
 
+- Made separate execution and independent review the default for substantive agent work. Each revision returns to review before it can advance.
+- Added pastoral succession checks to discovery, Church History DNA, and independent review.
+
+- Clarified where discovery records church context, website goals and success measures, scope requests, decisions, and tasks.
+
 - Clarified separate Church DNA notes for congregational history, personal biographies, and leadership and governance, with links for shared milestones.
 
 - Made the full church-voice description the primary DNA deliverable, with brief review notes for remaining gaps.

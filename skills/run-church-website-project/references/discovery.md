@@ -47,6 +47,10 @@ Throughout the conversation distinguish:
 
 Break relevant information in transcripts, supplied documents, emails, and site captures into atomic claims. Record context, examples, rationale, qualifications, and changes. For historical sources, record what the source establishes for that date and verify present-day applicability separately. Preserve material that may matter to the subject beyond the current website plan. Record claim, topic, status, public scope, source, owner, and notes. Use the [DNA topic map](../../../playbook/README.md#topic-maps-and-focused-notes) to give each distinct subject a stable home. Check sparse topics against the page templates after extraction to see whether the remaining gaps matter for the agreed scope.
 
+Use the [discovery routing table](../../../playbook/README.md#route-discovery-findings-to-the-right-record) for website objectives, feature requests, success measures, scope, decisions, and tasks. Update those project records alongside the fact ledger. Preserve the source and current status of each item. A website wish is a proposed outcome or feature until agreed. A church ministry aspiration can belong in DNA when it describes the church’s own direction.
+
+For church history, capture mentions of former pastors and pastoral transitions wherever they appear, including in biographies, interviews about other topics, and dated site captures. Record the role, known sequence, dates or approximate periods, and transition details the source supports. Distinguish a first sermon, interim service, and a formal start when the sources do.
+
 Statuses:
 
 - `CONFIRMED`
