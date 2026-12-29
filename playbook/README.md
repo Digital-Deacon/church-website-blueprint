@@ -120,6 +120,10 @@ church-website/
 │   │   ├── README.md
 │   │   ├── mission-and-values.md
 │   │   └── church-story.md
+│   ├── leadership/
+│   │   ├── README.md
+│   │   └── people/
+│   │       └── pastor-name.md
 │   ├── beliefs/
 │   │   ├── README.md
 │   │   ├── scripture.md
@@ -133,6 +137,7 @@ church-website/
 │   ├── next-steps/
 │   │   └── membership.md
 │   └── operations/
+│       ├── governance.md
 │       ├── giving.md
 │       └── media.md
 ├── 04-strategy/
@@ -407,6 +412,18 @@ Use `03-dna/README.md` as the library’s topic map. A broader subject can have 
 Give a subject its own note when it answers a distinct question, has a distinct meaning or practice, or provides a stable place for evidence to accumulate. Differences in ownership, update cadence, and access permissions are further reasons to separate topics. A note can start with one sourced fact and an open question. Its length reflects how much the church has shared so far.
 
 Keep coverage visible on the topic map by linking to the relevant coverage or open-question record. Distinguish topics with partial or missing evidence from practices the church has confirmed it does not offer. A thin note can reveal a useful follow-up. Put that question in the next conversation only when the answer matters to the church’s work or agreed page scope.
+
+#### Church history, biographies, and governance
+
+Give these subjects distinct homes when the church supplies material about them. They can all inform an About page and can all be discussed in the same interview.
+
+| Note | What it owns |
+|---|---|
+| **Church history** | The congregation’s story over time: founding, milestones, moves, changes in ministry, and leadership transitions as events in the church’s life. |
+| **Biography** | One person’s story: background, vocation, ministry experience, appointment, and details relevant to understanding that person. Give each person with biographical material a focused note. |
+| **Governance and leadership structure** | How the church operates today: roles, responsibilities, boards, decision authority, and how leaders are selected. Keep this in the operational records. Link to the current roster and individual biographies where they exist. |
+
+When a pastor’s arrival matters to both the congregation’s story and the pastor’s own story, tell what it meant for the church in Church History and link to the biography for the person’s path into the role. The biography can link back to the transition for institutional context. Cite the same evidence as appropriate and choose one note to own the detailed account. Preserve substantive details in the note where they answer the reader’s question.
 
 **Gate 4:** content and theology owners approve the DNA library; all non-confirmed material remains visibly flagged or excluded.
 

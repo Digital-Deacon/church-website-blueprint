@@ -574,7 +574,7 @@ RULES
 - Use CONFIRMED ledger items only in canonical content.
 - Preserve all relevant detail for the subject. Organize it under clear headings in language the church recognizes. Keep characteristic phrases, examples, rationales, practical details, and qualifications. Cut filler and true duplication. Leave audience selection and shortening to the public-copy step.
 - Do not add facts, interpretations, theological conclusions, promises, or strategy.
-- Give each subject one canonical home. In related documents, use a descriptive relative Markdown link where the reader needs that subject. Link back when that direction helps too.
+- Give each subject one canonical home. Keep the congregation’s history, a person’s biography, and the church’s leadership and governance in distinct notes. Link shared milestones across notes. In related documents, use a descriptive relative Markdown link where the reader needs that subject. Link back when that direction helps too.
 - Preserve relevant NEEDS_CONFIRMATION, DECISION_REQUIRED, CONTRADICTED, and ASPIRATIONAL material in labeled context or by exact reference. Put follow-up decisions and questions in the existing project records. Keep these items out of the confirmed account.
 - Update the existing topic as new evidence arrives. Keep useful earlier accounts and document what changed, when, and which source supports the change.
 - Exclude PRIVATE details from public-use guidance and explain the restriction without exposing unnecessary sensitive content.

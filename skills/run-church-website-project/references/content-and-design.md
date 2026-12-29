@@ -4,7 +4,7 @@
 
 Create a living internal record for each subject from the original sources, the fact ledger, and recorded decisions. Use the ledger to trace and classify evidence. Use the source index to locate and read relevant original passages, including church-written histories and bios, emails and attachments, current or historical site copy, and transcripts. Before marking a topic covered, check what each relevant source contributes and whether its date, authority, or public-use status limits how it can be used. Reconcile differences through the fact ledger and existing review records, with precise locators for each account.
 
-Start from the [topic map](../../../playbook/README.md#topic-maps-and-focused-notes). Give distinct subjects a stable note even when only a little source material is available. Link related notes and use the existing coverage and open-question records to show what remains thin or unverified.
+Start from the [topic map](../../../playbook/README.md#topic-maps-and-focused-notes). Give distinct subjects a stable note even when only a little source material is available. Link related notes and use the existing coverage and open-question records to show what remains thin or unverified. Use [separate topic homes for church history, personal biographies, and governance](../../../playbook/README.md#church-history-biographies-and-governance). Treat governance as current operations. Link shared events such as a pastor’s arrival across the history and biography notes.
 
 Each DNA document must be:
 

@@ -8,6 +8,8 @@ The project follows semantic versioning.
 
 ### Added
 
+- Clarified separate Church DNA notes for congregational history, personal biographies, and leadership and governance, with links for shared milestones.
+
 - Made the full church-voice description the primary DNA deliverable, with brief review notes for remaining gaps.
 
 - Clarified how to index and use church-written histories, bios, email attachments, and archived site copy alongside transcripts when building Church DNA.

@@ -14,6 +14,10 @@ Use this page to link to focused notes or folder maps. Give a distinct subject a
 |---|---|---|
 | [Subject] | [Link when created] | [Coverage or question reference] |
 
+## Church history and leadership
+
+Give the church’s story, each supplied personal biography, and the church’s leadership and governance distinct topic homes. Church history can include a pastor’s arrival as a milestone and link to the biography for the personal story. Governance is an operational note for current roles and decision-making. It can link to the people who serve.
+
 ## Links between topics
 
 Use a relative Markdown link in the sentence where a relationship matters. If a church connects baptism with joining, the Baptism note can link to the relevant part of Membership and Membership can point back to the baptism practice. Use the actual destination and heading in this project. When moving notes, check the map, related notes, and any page briefs that link to them.
