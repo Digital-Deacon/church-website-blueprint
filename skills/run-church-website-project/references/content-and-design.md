@@ -2,7 +2,7 @@
 
 ## DNA documents
 
-Create a living internal record for each subject from the original sources, the fact ledger, and recorded decisions. Use the ledger to trace and classify evidence. Read the original source passages to recover relevant material the ledger may have missed.
+Create a living internal record for each subject from the original sources, the fact ledger, and recorded decisions. Use the ledger to trace and classify evidence. Use the source index to locate and read relevant original passages, including church-written histories and bios, emails and attachments, current or historical site copy, and transcripts. Before marking a topic covered, check what each relevant source contributes and whether its date, authority, or public-use status limits how it can be used. Reconcile differences through the fact ledger and existing review records, with precise locators for each account.
 
 Start from the [topic map](../../../playbook/README.md#topic-maps-and-focused-notes). Give distinct subjects a stable note even when only a little source material is available. Link related notes and use the existing coverage and open-question records to show what remains thin or unverified.
 
@@ -14,6 +14,8 @@ Each DNA document must be:
 - source-mapped;
 - owned and reviewable;
 - clear about public and private use.
+
+Write the main description first and give it the most attention. Read the relevant originals together and synthesize a cohesive account. For a church history, preserve the sequence, specific scenes, transitions, and distinctive storytelling. For beliefs and practices, explain the church’s position, what people do, and the reasons or examples supplied by the church. Keep supported context in that account even when a specific detail beside it remains uncertain. Keep review notes brief and limited to what still needs checking, approval, or development. Link to the existing record for lengthy follow-up.
 
 Organize what was said by meaning and topic. Preserve relevant factual detail, how things work, examples, reasons, exceptions, characteristic wording, and changes over time. Remove transcription artifacts, irrelevant detours, and true repetition. Use headings and cross-references to make a fuller record easy to navigate. Reserve audience selection and shortening for web copy.
 

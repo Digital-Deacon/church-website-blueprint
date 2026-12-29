@@ -206,7 +206,7 @@ privacy: internal | mixed | public-source
 
 # [Title]
 
-[Write the full description in the church’s voice. Keep the reasons, examples, qualifications, and distinctive wording supplied by the church. Use descriptive subheadings for practical details as needed. Attach visible footnote markers directly to the sentences or paragraphs they support.]
+[Write the fullest cohesive description the sources support in the church’s voice. This is the main deliverable. For a history, tell the story in a readable order with specific scenes and transitions. For a belief or practice, explain the position, how it works, and why it matters where supported. Keep the reasons, examples, qualifications, and distinctive wording supplied by the church. Use descriptive subheadings for practical details as needed. Attach visible footnote markers directly to the sentences or paragraphs they support.]
 
 ## Mission, vision, or values
 [Optional. Describe the church’s purpose in its own voice. State plainly that there is no formal statement when supported and relevant. Attach an evidence marker. Record any proposed wording status and review needs separately in Review and Updates or metadata, and who supplied it in Evidence.]
@@ -215,7 +215,7 @@ privacy: internal | mixed | public-source
 [Use footnotes or a claim-level source map. Link directly to the exact passage when possible. Otherwise link to the source file and provide a precise locator: speaker and elapsed timestamp for a transcript, page and heading for a document, or a short searchable phrase where useful. Add the exact ledger claim ID when available. An exact ledger entry can serve as the citation when it contains the original locator. Keep commentary about how the information was gathered here.]
 
 ## Review and updates
-[Optional. Note what needs confirmation, who can confirm it, what may be published, and when to revisit the note. Keep relevant reported, unresolved, or historical context visibly classified here or in a separate labeled section. Link to Open Questions and restricted records as appropriate.]
+[Optional and brief. After writing the complete description, note the remaining uncertainty, gaps, or approvals that matter. Keep the supported story and other substantive details in the description. Link to Open Questions, the contradictions ledger, or restricted records for longer follow-up.]
 
 ## Related documents
 [Optional. Link to the notes that own related subjects.]
@@ -594,6 +594,7 @@ For each document use the supplied DNA template. Then provide:
 Audit this DNA library for source fidelity and atomicity.
 
 Check for:
+- descriptions that reduce a rich source to a short summary or leave supported story details in review notes;
 - unsupported factual claims;
 - interview narration, standalone evidence commentary, draft or approval caveats, placeholders, and editorial or verification instructions inside descriptive prose;
 - passages that would sound like internal notes if read on their own by a website visitor;

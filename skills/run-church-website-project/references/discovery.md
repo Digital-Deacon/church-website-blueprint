@@ -2,7 +2,7 @@
 
 ## Generate the next conversation
 
-Read current state, coverage, sources, existing-site findings, prior transcripts, open questions, decisions, and the next participant's role.
+Read current state, coverage, the source index, existing-site findings, prior transcripts, open questions, decisions, and the next participant’s role. Check [written and historical sources](../../../playbook/README.md#index-and-use-written-and-historical-sources) for the topics in scope, including relevant emails and attachments, church histories, bios, and current or archived site copy. Use the original wording and details to prepare follow-ups that add or verify something.
 
 Use the [page planning reference](../../../playbook/05-page-planning.md) to identify the audience, its priority questions, and what someone should be able to understand or do. Ask what evidence or operational details are needed for that outcome. Treat candidate pages as provisional and log missing launch-critical answers in the existing coverage and question records.
 
@@ -45,7 +45,7 @@ Throughout the conversation distinguish:
 
 ## Extract evidence
 
-Break transcript content into atomic claims and record relevant context, examples, rationale, qualifications, and changes. Preserve material that may matter to the subject beyond the current website plan. Record claim, topic, status, public scope, source, owner, and notes. Use the [DNA topic map](../../../playbook/README.md#topic-maps-and-focused-notes) to give each distinct subject a stable home. Check sparse topics against the page templates after extraction to see whether the remaining gaps matter for the agreed scope.
+Break relevant information in transcripts, supplied documents, emails, and site captures into atomic claims. Record context, examples, rationale, qualifications, and changes. For historical sources, record what the source establishes for that date and verify present-day applicability separately. Preserve material that may matter to the subject beyond the current website plan. Record claim, topic, status, public scope, source, owner, and notes. Use the [DNA topic map](../../../playbook/README.md#topic-maps-and-focused-notes) to give each distinct subject a stable home. Check sparse topics against the page templates after extraction to see whether the remaining gaps matter for the agreed scope.
 
 Statuses:
 

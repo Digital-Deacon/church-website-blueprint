@@ -8,6 +8,10 @@ The project follows semantic versioning.
 
 ### Added
 
+- Made the full church-voice description the primary DNA deliverable, with brief review notes for remaining gaps.
+
+- Clarified how to index and use church-written histories, bios, email attachments, and archived site copy alongside transcripts when building Church DNA.
+
 - Clarified that draft mission, vision, and values also use the church’s voice, with ordinary topic headings and any review status kept separately. Added a standalone read-through to catch placeholder and approval language in DNA descriptions.
 
 - Clarified that Church DNA should read in the church’s voice, with source and approval commentary separate from the description, and standardized exact evidence citations.

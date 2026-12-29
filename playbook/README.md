@@ -226,7 +226,8 @@ Collect what exists:
 - bulletins, newcomer materials, membership materials, and ministry descriptions;
 - service times, addresses, contact details, staff list, office hours, and accessibility information;
 - sermon, livestream, event, giving, forms, and church-management links;
-- current website export or crawl;
+- relevant emails and attachments, including church-written history, pastor and staff bios, bulletins, and local accounts;
+- current website copy and dated copies or captures of former sites when available;
 - logos, fonts, colors, brand guide, photography, video, and illustration assets;
 - domain, DNS, hosting, analytics, Search Console, and platform details;
 - privacy, child safety, photo-use, counseling, and crisis-communication policies.
@@ -236,6 +237,14 @@ Create `asset-inventory.md` with each item's location, owner, rights/permission,
 Prepare a short gap list for the interview. The interview should confirm and deepen existing material, not waste time asking people to recite information already available.
 
 When a website already exists, run the [Existing-Site Visitor-Fit Assessment](./03-existing-site-assessment.md) before generating the main interview. Use it to prepopulate known claims, map current pages, identify contradictions and stale information, and select questions the site cannot answer.
+
+### Index and use written and historical sources
+
+Preserve originals or record a stable authorized location. In the project’s source index, give each source or batch an ID and note its title, author or sender, date or capture date, location, relevant DNA topics, and any access or publication limits. Identify individual attachments within a batch when citing them. Keep versions distinct and record whether each source has been reviewed, separately from whether it is approved for reuse.
+
+When preparing discovery, search the source index by topic and review the relevant material already available. A church-written history, supplied biography, prior webpage, or email can provide facts, firsthand language, examples, and chronology even if a call barely touches the topic. A dated website capture shows what was published then. Verify whether names, ministries, contact details, and other practices are current before using them as present-day facts. Preserve conflicting dates or accounts with both citations and a focused question.
+
+For each DNA topic, review its relevant written sources and transcript passages before marking the record complete for the sources available. Capture what each contributes, source it at the claim level, and verify any material difference. A source used for internal research may still need separate permission for public text or imagery.
 
 **Gate 1:** sources are indexed, obvious gaps are listed, and sensitive materials are marked.
 
@@ -326,7 +335,9 @@ Review the source passages alongside the ledger. Check that explanations, exampl
 
 Write the canonical account as if ghostwriting for the church. State what it is, believes, and does directly. Keep the conditions and exceptions that make the statement accurate. Use a footnote or a source map for the speaker, original wording when useful, ledger ID, and exact source location. Attach the marker directly to the description. A separate sentence such as “These descriptions reflect the pastor’s observations of the congregation” belongs in the source note. Use a separate review section for approval status.
 
-Start with the topic heading and the full description. Add descriptive subheadings where they help readers navigate. Put evidence after the description, with a visible callout on the sentence or paragraph it supports. Add a separate review section when there is something to verify, approve, or update. A fictional note could read:
+The main description is the deliverable. Read the relevant originals together and write the fullest cohesive account the sources support. For history, put events in a readable order, carry over the scenes and details that bring the story to life, and preserve the church’s distinctive storytelling voice. For beliefs and practices, explain what the church holds or does, how it works, and why it matters where the sources say so. A missing date or a disagreement about one detail does not keep the rest of an otherwise sourced story out of the description.
+
+Write and review the description first. Add descriptive subheadings where they help readers follow it. Put evidence after the description, with a visible callout on the sentence or paragraph it supports. Use a brief review note only for the remaining gaps, uncertainty, or approval decisions. Link to the existing project record for longer follow-up. If a review note holds relevant detail that can already be told accurately, work that detail into the account. A fictional note could read:
 
 ```markdown
 # Our Congregation
