@@ -35,7 +35,7 @@ The original evidence gathered during discovery, such as interview transcripts, 
 An index of individual claims in the **Source material**, with their provenance and verification status.
 
 **Church DNA**:
-A living, source-linked internal record of what the church has shared, organized by topic in language it recognizes. Each topic has one authoritative home for relevant facts, practices, context, examples, qualifications, and changes. Unresolved or restricted material keeps its status and access boundaries. Approved material can support web copy, emails, social posts, and other formats.
+A living, source-linked internal record of what the church has shared, organized by topic and written directly in the church’s voice, with evidence kept in source notes. Each topic has one authoritative home for relevant facts, practices, context, examples, qualifications, and changes. Unresolved or restricted material keeps its status and access boundaries. Approved material can support web copy, emails, social posts, and other formats.
 
 **Web copy**:
 Public-facing writing drawn from approved **Church DNA** and shaped around what someone needs to understand or do on a particular page.

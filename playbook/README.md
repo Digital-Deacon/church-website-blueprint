@@ -23,7 +23,7 @@ This is a website point of view, not an ecclesial one. The workflow does not ran
 
 1. **Scope the smallest useful site.** Start with the [essential website map](07-essential-website-map.md). Choose launch questions and a provisional sitemap. Use the [project timebox](07-essential-website-map.md#choose-a-project-timebox) to decide what can be gathered, built, and reviewed. Confirm separately what the church actually does, who keeps its information current, and which steps belong on the [public site or member experience](07-essential-website-map.md#public-website-and-member-experience). A church that connects people through conversation may only need a clear invitation and a reliable contact.
 2. **Gather and verify.** Check what already exists, then interview around the gaps. Use the ledger to retain source references and the coverage matrix to identify which answers still need an owner or decision.
-3. **Organize the church’s evidence into Church DNA.** Capture everything relevant to each subject in language the church recognizes. Preserve distinctive wording, reasons, examples, operational details, and exceptions. Remove filler, irrelevant detours, and true repetition. The church reviews accuracy, meaning, and public-use boundaries.
+3. **Organize the church’s evidence into Church DNA.** Capture everything relevant to each subject in direct prose the church would recognize as its own. Preserve distinctive wording, reasons, examples, operational details, and exceptions. Remove filler, irrelevant detours, and true repetition. The church reviews accuracy, meaning, and public-use boundaries.
 4. **Write the web copy.** Confirm the sitemap and give each page a job. Use its brief to order the visitor’s questions. Draft a headline, the shortest helpful answers, and a clear next action from approved DNA. Keep the source map outside the public copy.
 5. **Lay it out in grayscale.** Use real draft copy to decide what appears first on a phone, what belongs together, and where the primary action goes. A reusable wireframe establishes reading order, emphasis, and space for useful images before brand styling.
 6. **Apply the church’s brand and launch.** Inventory logo, colors, type, and photography during discovery. Apply the approved visual system to the layout, revisit it where typography or imagery changes the hierarchy, and check the result on mobile and desktop. Build, test the visitor tasks and handoffs, and assign ongoing ownership.
@@ -321,6 +321,14 @@ A DNA document is:
 ### Coverage and status
 
 Review the source passages alongside the ledger. Check that explanations, examples, exceptions, and other details a future writer may need are represented. Confirmed facts belong in the canonical account. Keep relevant reported, disputed, changing, or aspirational material visibly attributed and classified, directly or by reference. Use restricted records for sensitive material. Update the same topic as new evidence arrives and preserve earlier accounts where they explain changes.
+
+### Write in the church’s voice
+
+Write the canonical account as if ghostwriting for the church. State what it is, believes, and does directly. Keep the conditions and exceptions that make the statement accurate. Use a footnote or a source map for the speaker, original wording when useful, ledger ID, and exact source location.
+
+For a fictional example, an interview note might read “The pastor said newcomers can join Wednesday Bible study at any time, including when the group is partway through a book.” The DNA can read “You’re welcome to join Wednesday Bible study at any point, even if the group is partway through a book.” Attach the interview reference to the sentence and retain its review status.
+
+Keep attribution in the prose when it changes the meaning. A leader’s proposed wording, a disputed date, or a recollection belongs in labeled context with the speaker identified. Draft DNA may sound like the church while still awaiting review and public-use approval.
 
 ### Atomicity rule
 

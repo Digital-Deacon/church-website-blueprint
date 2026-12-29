@@ -210,7 +210,7 @@ privacy: internal | mixed | public-source
 [What this document owns, and what belongs elsewhere.]
 
 ## Canonical content
-[Complete, organized account of all confirmed material relevant to this subject. Preserve reasons, examples, qualifications, and characteristic wording.]
+[Ghostwrite a complete, organized account of the confirmed material in the church’s own voice. State the facts and practices directly. Preserve reasons, examples, qualifications, and characteristic wording. Put evidence pointers in footnotes or the source map.]
 
 ## Operational details
 [Current processes, owners, systems, dates, or rules relevant to this subject.]
@@ -241,6 +241,7 @@ privacy: internal | mixed | public-source
 
 - Does the document cover one coherent subject?
 - Is it the single canonical home for that subject?
+- Does the canonical account sound like the church speaking directly, with evidence in footnotes or the source map and attribution in the prose where it affects meaning?
 - Is every factual statement sourced?
 - Are conflicting, aspirational, private, and undecided statements handled correctly?
 - Has filler been removed while preserving all relevant context, examples, and exceptions, including details outside the current publishing scope?
@@ -589,7 +590,7 @@ RULES
 - Preserve relevant NEEDS_CONFIRMATION, DECISION_REQUIRED, CONTRADICTED, and ASPIRATIONAL material in labeled context or by exact reference. Put follow-up decisions and questions in the existing project records. Keep these items out of the confirmed account.
 - Update the existing topic as new evidence arrives. Keep useful earlier accounts and document what changed, when, and which source supports the change.
 - Exclude PRIVATE details from public-use guidance and explain the restriction without exposing unnecessary sensitive content.
-- Include a source map from substantive sections to ledger IDs and original source locations.
+- Use direct church-voice prose in canonical and operational sections. Move routine speaker attribution to footnotes or a claim-level source map with ledger IDs and exact source locations. Keep attribution in labeled material when it distinguishes a recollection, proposed wording, or a disputed account.
 - If there is insufficient information for a document, create a gap report rather than padding it.
 
 For each document use the supplied DNA template. Then provide:
@@ -606,6 +607,7 @@ Audit this DNA library for source fidelity and atomicity.
 
 Check for:
 - unsupported factual claims;
+- canonical statements written as interview narration when a source note can carry the attribution;
 - relevant detail missing from either the fact ledger or DNA when compared with original sources;
 - duplicated canonical content;
 - contradictions hidden by smooth prose;
