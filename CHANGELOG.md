@@ -8,6 +8,15 @@ The project follows semantic versioning.
 
 ### Added
 
+- Added a dedicated livestream copy template and grayscale layout modeled on FEC Harlan’s player and replay and next-step cards.
+- Assessed all eight Diakonos page pairs against live examples and added fuller copy, layouts, and action handoffs.
+
+- Modeled the Next Steps template on FEC Harlan’s specific actions, choice grid, and personal-contact fallback.
+
+- Added researched fill-in copy and grayscale layouts for Home, About, Contact, Give, Connect, Events, and Watch / Listen, with a linked Diakonos example set.
+
+- Added a reusable grayscale Plan a Visit layout and fill-in copy template, with a polished grayscale Diakonos Church example, responsive section shortcuts, and live-site research.
+
 - Mapped the Website Foundation to Find, Come, and Return, and added separate assessment results for each congregational step.
 
 - Added passing checks for explaining beliefs and offering a working contact route, with guidance on how beliefs show up in local practice.
@@ -59,6 +68,7 @@ The project follows semantic versioning.
 Experimental field-testing release. The full workflow has not yet been validated across a broad set of church projects.
 
 ### Added
+- Assessed all eight Diakonos page pairs against live examples and added fuller copy, layouts, and action handoffs.
 
 - Adaptive interview and discovery workflow.
 - Human-facing asset model.

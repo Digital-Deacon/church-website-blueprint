@@ -1,0 +1,95 @@
+{
+  "church": "Diakonos Church",
+  "title": "What’s your next step?",
+  "intro": "Ready to take a step, or wondering where to begin? Find a way to tell us what you’re looking for.",
+  "first": {
+    "heading": "New here?",
+    "text": "Introduce yourself so we can say hello and help you feel at home on Sunday.",
+    "action": {
+      "label": "Introduce yourself",
+      "url": "mailto:hello@example.org?subject=New%20to%20Diakonos"
+    }
+  },
+  "steps": [
+    {
+      "heading": "Request prayer",
+      "text": "Tell us what you’d like us to pray for.",
+      "action": {
+        "label": "Send a prayer request",
+        "url": "mailto:hello@example.org?subject=Prayer%20request"
+      }
+    },
+    {
+      "heading": "Get connected",
+      "text": "Tell us what you’d like to try, and we’ll help you meet someone from a group or ministry.",
+      "action": {
+        "label": "Help me get connected",
+        "url": "mailto:hello@example.org?subject=Get%20connected"
+      }
+    },
+    {
+      "heading": "Start serving",
+      "text": "Help welcome people on Sundays or pack groceries with our pantry team.",
+      "action": {
+        "label": "Ask about joining a team",
+        "url": "mailto:hello@example.org?subject=Serving"
+      }
+    },
+    {
+      "heading": "Start giving",
+      "text": "Give once or set up a regular gift to support the work of Diakonos.",
+      "action": {
+        "label": "See ways to give",
+        "url": "give.html"
+      }
+    },
+    {
+      "heading": "Get baptized",
+      "text": "Tell us you’re ready to be baptized, and we’ll arrange a conversation with a pastor.",
+      "action": {
+        "label": "Ask to be baptized",
+        "url": "mailto:hello@example.org?subject=Baptism"
+      }
+    },
+    {
+      "heading": "Wednesday Kids Club",
+      "text": "Register your elementary-aged children for Wednesday evenings of Bible stories, games, and activities.",
+      "action": {
+        "label": "Register for Kids Club",
+        "url": "https://example.org/diakonos/kids-club"
+      }
+    },
+    {
+      "heading": "Commit to Christ",
+      "text": "If you’ve decided to follow Jesus, tell us so we can help you get started.",
+      "action": {
+        "label": "Share my decision",
+        "url": "mailto:hello@example.org?subject=I%20decided%20to%20follow%20Jesus"
+      }
+    },
+    {
+      "heading": "Recommit to Christ",
+      "text": "If you’re returning to faith, reach out for prayer and a conversation about where to begin again.",
+      "action": {
+        "label": "Talk about recommitting",
+        "url": "mailto:hello@example.org?subject=Recommitting%20to%20Christ"
+      }
+    },
+    {
+      "heading": "Questions or pastoral care",
+      "text": "Ask us a question or request a conversation with a pastor.",
+      "action": {
+        "label": "Get in touch",
+        "url": "contact.html"
+      }
+    }
+  ],
+  "help": {
+    "heading": "Not sure where to start?",
+    "text": "Tell the church office what you’re looking for. We can help you find the right person to talk with.",
+    "action": {
+      "label": "Contact us",
+      "url": "contact.html"
+    }
+  }
+}

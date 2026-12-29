@@ -1,0 +1,73 @@
+{
+  "church": "Diakonos Church",
+  "title": "Home",
+  "heading": "Worship with us in Sampletown.",
+  "intro": "Diakonos Church gathers in Sampletown to worship Jesus, learn from Scripture, and serve our neighbors. You’re welcome to come for either Sunday service.",
+  "visit": {
+    "label": "Plan a visit",
+    "url": "visit.html"
+  },
+  "watch": {
+    "label": "Watch a service",
+    "url": "watch.html"
+  },
+  "gatherings": [
+    "9 a.m. · Traditional worship with hymns",
+    "11 a.m. · Contemporary worship with a band"
+  ],
+  "address": [
+    "12 Lantern Road",
+    "Sampletown"
+  ],
+  "directions": {
+    "label": "Get directions",
+    "url": "https://example.org/directions"
+  },
+  "image": {
+    "src": "./diakonos-exterior.webp",
+    "alt": "Fictional white church with a path to its front doors"
+  },
+  "identity": {
+    "heading": "Faith we practice together",
+    "text": "We gather around Scripture, pray for one another, and serve our neighbors. Once a month, volunteers at Diakonos pack groceries with the Sampletown food pantry.",
+    "link": {
+      "label": "About Diakonos",
+      "url": "about.html"
+    }
+  },
+  "paths": [
+    {
+      "heading": "Bring your family",
+      "text": "Children can stay in either service. Nursery care is available at 11 a.m.",
+      "link": {
+        "label": "Sunday details",
+        "url": "visit.html"
+      }
+    },
+    {
+      "heading": "Meet people",
+      "text": "Find a Bible study or ask about serving with the pantry team.",
+      "link": {
+        "label": "Explore next steps",
+        "url": "connect.html"
+      }
+    },
+    {
+      "heading": "See what’s coming up",
+      "text": "Find dates and details for upcoming gatherings and volunteer days.",
+      "link": {
+        "label": "See events",
+        "url": "events.html"
+      }
+    }
+  ],
+  "gatheringHeading": "Sunday worship",
+  "feature": {
+    "heading": "Get a feel for Sunday",
+    "text": "Watch “A table with room,” a full recording from our 11 a.m. gathering, including music, prayers, and the message.",
+    "link": {
+      "label": "Watch the full service",
+      "url": "watch.html#featured-heading"
+    }
+  }
+}

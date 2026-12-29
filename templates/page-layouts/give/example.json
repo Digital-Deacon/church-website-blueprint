@@ -1,0 +1,47 @@
+{
+  "church": "Diakonos Church",
+  "title": "Give",
+  "intro": "Your gifts help support worship, food pantry outreach, and the everyday work of the church.",
+  "primary": {
+    "heading": "Give online",
+    "text": "The giving portal opens on our provider’s site. You can make a one-time gift or set up recurring giving there.",
+    "action": {
+      "label": "Open the giving portal",
+      "url": "https://example.org/give"
+    },
+    "account": {
+      "label": "Manage recurring gifts",
+      "url": "https://example.org/giving-account"
+    }
+  },
+  "methods": [
+    {
+      "heading": "In person",
+      "text": "An offering box is beside the main worship room doors on Sundays."
+    },
+    {
+      "heading": "By mail",
+      "text": "Make your check payable to Diakonos Church and mail it to 12 Lantern Road, Sampletown."
+    }
+  ],
+  "purpose": {
+    "heading": "What your giving supports",
+    "text": "We give as part of our worship. At Diakonos, gifts support weekly gatherings and our partnership with the Sampletown food pantry."
+  },
+  "help": {
+    "heading": "Giving questions?",
+    "text": "The church office can help with a gift, recurring giving, or a statement.",
+    "action": {
+      "label": "Contact the church office",
+      "url": "contact.html"
+    }
+  },
+  "fund": {
+    "heading": "Support the winter pantry drive",
+    "text": "To help stock the food pantry this winter, choose “Winter pantry drive” in the giving portal. You can also bring unopened shelf-stable groceries on pantry collection Sunday.",
+    "action": {
+      "label": "See the pantry collection date",
+      "url": "events.html#pantry-collection"
+    }
+  }
+}

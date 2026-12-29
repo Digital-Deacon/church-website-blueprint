@@ -1,0 +1,27 @@
+{
+  "church": "Diakonos Church",
+  "title": "Watch worship live",
+  "schedule": "Sundays at 11 a.m. Central",
+  "intro": "Join the 11 a.m. gathering from wherever you are.",
+  "stream": {
+    "heading": "Sunday livestream",
+    "text": "Between gatherings, catch up with a full service replay.",
+    "link": { "label": "Open the livestream on YouTube", "url": "https://example.org/diakonos/live" }
+  },
+  "replay": {
+    "heading": "Watching between services?",
+    "text": "Catch up with a full gathering, including music, prayer, and the message, or jump straight to a sermon.",
+    "service": { "label": "Watch the latest full service", "url": "watch.html#featured-heading" },
+    "sermons": { "label": "Browse sermon videos", "url": "https://example.org/diakonos/messages" }
+  },
+  "next": {
+    "heading": "Take a next step",
+    "text": "Let us know how we can pray for you, or find a way to get involved from wherever you’re watching.",
+    "links": [
+      { "label": "Request prayer", "url": "mailto:hello@example.org?subject=Prayer%20request" },
+      { "label": "Give", "url": "give.html" },
+      { "label": "Find your next step", "url": "connect.html" },
+      { "label": "Plan a visit", "url": "visit.html" }
+    ]
+  }
+}

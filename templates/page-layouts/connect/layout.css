@@ -1,0 +1,75 @@
+.connect-flow {
+  width: min(calc(100% - clamp(2rem, 8vw, 7rem)), 68rem);
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 7vw, 6rem);
+  display: grid;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+
+.connect-flow h1,
+.connect-flow h2,
+.connect-flow h3 {
+  margin: 0;
+  font-family: var(--page-heading-font);
+  font-weight: 500;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.connect-flow h1 { font-size: clamp(2.8rem, 6vw, 5.25rem); letter-spacing: -.04em; }
+.connect-flow h2 { font-size: clamp(1.55rem, 3vw, 2.5rem); letter-spacing: -.025em; }
+.connect-flow h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
+.connect-flow p { max-width: 60ch; margin: .65rem 0 0; color: var(--page-muted); }
+.connect-intro p { font-size: clamp(1.05rem, 2vw, 1.3rem); }
+
+.connect-help {
+  display: grid;
+  gap: 1rem 2rem;
+  align-items: center;
+  border-radius: var(--page-radius);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: var(--page-action);
+  color: var(--page-action-ink);
+}
+.connect-help p { color: inherit; }
+.connect-help a:focus-visible { outline-color: currentColor; }
+
+.connect-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  list-style: none;
+}
+.connect-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding: clamp(1.2rem, 3vw, 1.6rem);
+  border: 1px solid var(--page-line);
+  border-radius: var(--page-radius);
+  background: var(--page-surface);
+}
+.connect-card p { margin-bottom: 1rem; }
+.connect-link, .connect-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  color: inherit;
+  font-weight: 650;
+  text-underline-offset: .2em;
+}
+.connect-card-link { margin-top: auto; }
+.connect-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--page-radius);
+}
+.connect-card:focus-within { outline: 2px solid var(--page-ink); outline-offset: 3px; }
+.connect-card:hover .connect-card-link { text-decoration-thickness: 2px; }
+@media (min-width: 46rem) {
+  .connect-help { grid-template-columns: minmax(0, 1fr) auto; }
+}

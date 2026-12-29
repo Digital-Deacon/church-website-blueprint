@@ -175,6 +175,8 @@ Give a person considering a visit a clear route to sample a recent sermon or, wh
 
 ## Starter page outlines
 
+After writing the copy, populate a [reusable grayscale page layout](../templates/page-layouts/README.md) when available. The layout carries reading order and emphasis into the review. Apply church-specific shape, type, color, and imagery in the branded pass.
+
 Copy a sequence into the page brief and adapt it to the approved site strategy. Each line gives a section and the evidence needed to write it. Use bracketed fields as drafting prompts and resolve them before publishing.
 
 ### Plan Your Visit

@@ -1,0 +1,86 @@
+.events-page {
+  width: min(69rem, calc(100% - clamp(2rem, 9vw, 8rem)));
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 6rem) 0;
+  color: var(--page-ink);
+}
+
+.events-intro {
+  max-width: 42rem;
+  margin-bottom: clamp(2.5rem, 7vw, 5.5rem);
+}
+
+.events-page h1, .events-page h2, .events-page h3 {
+  font-family: var(--page-heading-font);
+  line-height: 1.12;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.events-page h1 { font-size: clamp(2.75rem, 7.5vw, 6rem); letter-spacing: -.035em; }
+.events-page h2 { font-size: clamp(1.8rem, 4vw, 2.9rem); letter-spacing: -.02em; }
+.events-page h3 { font-size: clamp(1.45rem, 3.2vw, 2.15rem); }
+.events-page p { max-width: 58ch; margin: .6rem 0 0; }
+.events-intro p { font-size: clamp(1rem, 2vw, 1.25rem); margin-top: 1rem; }
+
+.events-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 1rem;
+  padding: .55rem 1rem;
+  border-radius: var(--page-radius);
+  text-decoration-thickness: .08em;
+  text-underline-offset: .2em;
+  background: var(--page-action);
+  color: var(--page-action-ink);
+  font-weight: 650;
+}
+
+.events-action:hover { text-decoration-thickness: .16em; }
+.events-action:focus-visible { outline: .15rem solid var(--page-ink); outline-offset: .25rem; }
+
+.events-agenda > ul {
+  list-style: none;
+  border-top: 1px solid var(--page-line);
+  padding: 0;
+  margin: 1.25rem 0 0;
+}
+
+.events-row {
+  display: grid;
+  gap: .9rem;
+  padding: clamp(1.35rem, 4vw, 2.65rem) 0;
+  border-bottom: 1px solid var(--page-line);
+}
+
+.events-day { font-weight: 750; }
+.events-location { color: var(--page-muted); }
+.events-row .events-action { background: none; color: var(--page-ink); padding-inline: 0; }
+.events-panel {
+  display: grid;
+  align-items: start;
+  gap: 1rem;
+  padding: clamp(1.4rem, 4vw, 2.8rem);
+  margin-top: 2rem;
+  background: var(--page-surface);
+  border-radius: var(--page-radius);
+}
+
+.events-panel .events-action { justify-self: start; }
+
+@media (min-width: 44rem) {
+  .events-row { grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr); gap: 2rem; }
+  .events-panel { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  .events-panel .events-action { margin-top: 0; }
+}
+
+.events-rhythms { margin-top: clamp(2rem, 5vw, 4rem); }
+.events-rhythms ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.events-rhythms li { background: var(--page-surface); border-radius: var(--page-radius); padding: 1.25rem; }

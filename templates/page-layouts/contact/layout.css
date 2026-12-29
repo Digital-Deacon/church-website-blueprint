@@ -1,0 +1,49 @@
+.contact-flow {
+  width: min(calc(100% - 2rem), 66rem);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 6vw, 5rem);
+}
+.contact-flow h1, .contact-flow h2, .contact-flow h3 {
+  margin: 0;
+  font-family: var(--page-heading-font, Georgia, serif);
+  font-weight: 500;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.contact-flow h1 { font-size: clamp(2.9rem, 7vw, 5.2rem); letter-spacing: -.035em; }
+.contact-flow h2 { font-size: clamp(1.65rem, 3.25vw, 2.4rem); letter-spacing: -.02em; }
+.contact-flow h3 { font-size: 1.3rem; }
+.contact-flow p { max-width: 56ch; margin: .65rem 0; color: var(--page-muted, #4b4b49); }
+.contact-flow a { color: inherit; text-underline-offset: .22em; }
+.contact-intro p { max-width: 42ch; font-size: clamp(1.05rem, 2.5vw, 1.25rem); }
+
+.contact-essentials { display: grid; gap: 1.25rem; margin-top: clamp(1.5rem, 4vw, 2.75rem); }
+.contact-essentials > * { min-width: 0; }
+.contact-channels {
+  background: var(--page-surface, #efefed);
+  padding: clamp(1.25rem, 4vw, 2.15rem);
+  border-radius: var(--page-radius, .65rem);
+}
+.contact-channels dl { display: grid; gap: .9rem; margin: 1.15rem 0; }
+.contact-channels dt { font-weight: 700; }
+.contact-channels dd { margin: .15rem 0 0; overflow-wrap: anywhere; }
+.contact-channels p { margin-bottom: 0; }
+.contact-location { padding: 1.15rem 0 .35rem; }
+.contact-location address { margin-top: .75rem; font-style: normal; }
+.contact-location > a { display: inline-block; margin-top: .35rem; }
+
+.contact-routes {
+  border-top: 1px solid var(--page-line, #cccac6);
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  padding-top: clamp(1.4rem, 3vw, 2.15rem);
+}
+.contact-choices { display: grid; gap: 1.3rem 2rem; margin-top: 1.1rem; }
+
+@media (min-width: 45rem) {
+  .contact-essentials:has(.contact-location) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(1.5rem, 5vw, 3.5rem); }
+  .contact-location { padding-top: 1.45rem; }
+  .contact-choices { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+}
+
+.contact-reply { color: var(--page-muted); }
+.contact-location h3 { margin-top: 1.5rem; }

@@ -1,0 +1,64 @@
+{
+  "church": "Diakonos Church",
+  "title": "About",
+  "heading": "A church learning to serve.",
+  "intro": "Diakonos Church is a congregation in Sampletown. We gather to worship Jesus, learn from Scripture, and practice caring for one another and our neighbors.",
+  "mission": {
+    "heading": "Faith we practice together",
+    "items": [
+      {
+        "heading": "Learn together",
+        "text": "In our midweek Bible study, we read a passage together and make room for questions about how it shapes ordinary life."
+      },
+      {
+        "heading": "Care for our neighbors",
+        "text": "Once a month, volunteers bring groceries to the Sampletown food pantry and work with its staff to pack food for local households."
+      }
+    ]
+  },
+  "beliefs": {
+    "heading": "What we believe",
+    "summary": "We believe Jesus Christ is Lord. We teach from the Bible, pray together, and look to the life, death, and resurrection of Jesus as the center of our faith.",
+    "link": {
+      "label": "Ask about our beliefs",
+      "url": "contact.html"
+    },
+    "topics": [
+      {
+        "heading": "Scripture",
+        "text": "We look to the Bible to guide what we teach and how we live. On Wednesdays we read a passage together and make time for questions."
+      },
+      {
+        "heading": "Baptism",
+        "text": "We baptize people who have decided to follow Jesus. If you’re considering baptism, you can start with a conversation with a pastor."
+      }
+    ]
+  },
+  "story": {
+    "heading": "Our story",
+    "text": "Diakonos began as a Wednesday Bible study in Sampletown. As more neighbors joined the group, the church began gathering on Sundays and took on a regular volunteer shift at the food pantry."
+  },
+  "next": {
+    "heading": "Come meet us",
+    "text": "Join us at 9 or 11 a.m. on Sunday. The visit guide has the address and what to expect when you arrive.",
+    "link": {
+      "label": "Plan a visit",
+      "url": "visit.html"
+    }
+  },
+  "leadership": {
+    "heading": "Meet the people who lead",
+    "items": [
+      {
+        "name": "Morgan Reed",
+        "role": "Pastor",
+        "text": "Morgan teaches on Sundays and meets with people who have questions about faith or baptism."
+      },
+      {
+        "name": "Avery Lane",
+        "role": "Pantry team coordinator",
+        "text": "Avery helps volunteers get started with our monthly pantry shift."
+      }
+    ]
+  }
+}

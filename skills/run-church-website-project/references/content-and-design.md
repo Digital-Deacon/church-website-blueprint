@@ -41,7 +41,7 @@ Draft public copy only from approved DNA and decisions. Order it around the visi
 
 ## Design handoff
 
-When layout needs exploration, wireframe representative pages in grayscale using the real copy. Confirm mobile reading order, section grouping, action placement, and the purpose of any image. Then apply the church’s approved brand and check the hierarchy at both mobile and desktop sizes.
+Start with a [reusable grayscale layout](../../../templates/page-layouts/README.md) when one matches the page job. Populate it with the real draft copy and adapt the arrangement where the church or visitor task needs it. Confirm mobile reading order, section grouping, action placement, and the purpose of any image. Then apply the church’s approved brand and check the hierarchy at both mobile and desktop sizes.
 
 Create `06-design/design.md` from approved strategy, copy, brand evidence, asset inventory, references, and constraints.
 

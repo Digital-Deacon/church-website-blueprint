@@ -1,0 +1,64 @@
+{
+  "church": "Diakonos Church",
+  "title": "Events",
+  "intro": "Join us for Sunday worship, drop into Wednesday Bible study, or find a date for an upcoming gathering.",
+  "calendar": {
+    "text": "See all public gatherings, including recurring events and any schedule changes.",
+    "link": {
+      "label": "View the full calendar",
+      "url": "https://example.org/diakonos/calendar"
+    }
+  },
+  "events": [
+    {
+      "title": "Lunch for newcomers",
+      "date": "2027-01-10",
+      "day": "Sunday, January 10",
+      "time": "12:15–1:15 p.m.",
+      "location": "Fellowship hall",
+      "text": "Meet a few people over lunch and ask questions about Diakonos. Lunch is free. RSVP by Friday so we know how many seats to set.",
+      "link": {
+        "label": "RSVP for lunch",
+        "url": "https://example.org/diakonos/newcomer-lunch"
+      }
+    },
+    {
+      "title": "Neighborhood pantry collection",
+      "date": "2027-01-17",
+      "day": "Sunday, January 17",
+      "time": "Before both services",
+      "location": "Church entry",
+      "text": "Bring unopened shelf-stable groceries to the collection table if you would like to contribute.",
+      "link": {
+        "label": "See how to serve",
+        "url": "connect.html"
+      },
+      "id": "pantry-collection"
+    }
+  ],
+  "recurring": {
+    "title": "Every week",
+    "items": [
+      {
+        "id": "sunday-worship",
+        "heading": "Sunday worship",
+        "when": "Sundays at 9 and 11 a.m.",
+        "text": "Find directions and see what to expect at either gathering.",
+        "link": {
+          "label": "Plan a visit",
+          "url": "visit.html"
+        }
+      },
+      {
+        "id": "wednesday-study",
+        "heading": "Wednesday Bible study",
+        "when": "Wednesdays, 6:30–7:30 p.m.",
+        "text": "Adults can drop in. Meet in the community room and read and discuss a passage together.",
+        "link": {
+          "label": "Ask about Bible study",
+          "url": "contact.html"
+        }
+      }
+    ]
+  }
+}

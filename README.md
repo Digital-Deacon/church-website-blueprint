@@ -27,6 +27,8 @@ The [church and faith journeys](playbook/06-church-and-faith-journeys.md) descri
 
 Start with [the flow from conversation to website](playbook/README.md#from-conversation-to-website) and the [essential website map](playbook/07-essential-website-map.md). For facilitation, use the [human-facing assets](playbook/00-human-facing-assets.md) and the [interview guide](playbook/01-interview-guide.md).
 
+Use the [page templates and Diakonos previews](templates/page-layouts/README.md) when turning approved Church DNA into copy and reviewing how the pages fit together.
+
 ### I want to connect my AI agent
 
 Point the agent to [AGENTS.md](AGENTS.md) and ask it to use [`$run-church-website-project`](skills/run-church-website-project/SKILL.md).

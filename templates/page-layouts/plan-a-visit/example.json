@@ -1,0 +1,96 @@
+{
+  "church": "Diakonos Church",
+  "title": "Plan a visit",
+  "intro": "Gather with us on Sunday. Here’s how to find your way from the parking lot to a seat.",
+  "gatherings": [
+    "Sunday at 9 a.m. · Traditional worship with hymns",
+    "Sunday at 11 a.m. · Contemporary worship with a band"
+  ],
+  "address": [
+    "12 Lantern Road",
+    "Sampletown"
+  ],
+  "directionsUrl": "https://example.org/directions",
+  "image": {
+    "src": "./diakonos-exterior.webp",
+    "alt": "Fictional white church with a path to its front doors under mature trees"
+  },
+  "groups": [
+    {
+      "heading": "Find your way",
+      "items": [
+        {
+          "heading": "From parking to the door",
+          "text": "Allow 10 minutes to park. Use the west lot and look for the glass doors. The welcome desk is just inside. For the 11 a.m. nursery, check in at the desk beside it before worship."
+        },
+        {
+          "heading": "Accessibility and language",
+          "text": "The west entrance is step-free. Ask at the welcome desk for a hearing-assistance receiver. Both gatherings are in English."
+        }
+      ]
+    },
+    {
+      "heading": "Your Sunday visit",
+      "items": [
+        {
+          "heading": "What to expect",
+          "text": "Worship lasts about an hour. We sing, pray, and hear a message from the Bible."
+        },
+        {
+          "heading": "Bringing children?",
+          "text": "Children can stay with you in either service. If you’d like to use the nursery at 11 a.m., check in before worship and return to the nursery door for pickup. There’s a quiet room beside the main entrance if you need to step out."
+        },
+        {
+          "heading": "What people wear",
+          "text": "Most people dress casually. Jeans and a sweater are common."
+        },
+        {
+          "heading": "Giving during worship",
+          "text": "If you’d like to give, there’s an offering box by the worship room doors. Guests are welcome to pass by it."
+        }
+      ]
+    },
+    {
+      "heading": "Before and after worship",
+      "items": [
+        {
+          "heading": "Get a feel for worship",
+          "text": "Watch a recent full service to see what Sunday is like.",
+          "link": {
+            "label": "Watch a recent service",
+            "url": "watch.html#featured-heading"
+          }
+        },
+        {
+          "heading": "After worship",
+          "text": "If you’d like to meet someone, stop by the welcome desk after the service. A volunteer can answer questions or tell you what’s coming up."
+        },
+        {
+          "heading": "Questions before Sunday?",
+          "text": "Email us if you want to talk through your visit.",
+          "link": {
+            "label": "Email the church",
+            "url": "mailto:hello@example.org"
+          }
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "heading": "How the 11 a.m. gathering flows",
+    "items": [
+      {
+        "label": "10:45 a.m.",
+        "text": "Arrive and check in if you plan to use the nursery."
+      },
+      {
+        "label": "11 a.m.",
+        "text": "Worship begins. Children can stay with you or attend nursery."
+      },
+      {
+        "label": "Around noon",
+        "text": "Pick up your children or stop by the welcome desk."
+      }
+    ]
+  }
+}
